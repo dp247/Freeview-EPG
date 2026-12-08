@@ -33,12 +33,12 @@
             "xmltv_id": "5Action.uk"
         },
         {
-            "icon_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-select-uk.png",
+            "icon_url": "https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/ef89decf316f42919c9dba4618d8ca03361ea0e5/TV/5DRAMA.png",
             "lang": "en",
-            "name": "5SELECT",
+            "name": "5Drama",
             "provider_id": "3028",
             "src": "sky",
-            "xmltv_id": "5Select.uk"
+            "xmltv_id": "5Drama.uk"
         },
         {
             "icon_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-star-uk.png",
