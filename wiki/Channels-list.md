@@ -1,4 +1,4 @@
-Channel list current as of 2026-11-07 15:39
+Channel list current as of 2026-12-08 22:07
 
 | Source | Language | XMLTV ID | Provider ID | Logo | Name |
 |---|---|---|---|---|---|
@@ -6,7 +6,7 @@ Channel list current as of 2026-11-07 15:39
 | sky | en | 5.uk | 4058 | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-5-uk.png" height="150px" /> | 5 HD |
 | sky | en | 5Plus1.uk | 1839 | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-5-plus-uk.png" height="150px" /> | 5+1 |
 | sky | en | 5Action.uk | 1036 | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-action-uk.png" height="150px" /> | 5ACTION |
-| sky | en | 5Select.uk | 3028 | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-select-uk.png" height="150px" /> | 5SELECT |
+| sky | en | 5Drama.uk | 3028 | <img src="https://raw.githubusercontent.com/dp247/mediaportal-uk-logos/ef89decf316f42919c9dba4618d8ca03361ea0e5/TV/5DRAMA.png" height="150px" /> | 5Drama |
 | sky | en | 5Star.uk | 3023 | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-star-uk.png" height="150px" /> | 5STAR |
 | sky | en | 5StarPlus1.uk | 3024 | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-star-plus-uk.png" height="150px" /> | 5STAR+1 |
 | sky | en | 5USA.uk | 3022 | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/5-usa-uk.png" height="150px" /> | 5 USA |
