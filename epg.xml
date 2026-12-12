@@ -3218,7 +3218,9 @@
   <programme channel="5.uk" start="20261215043000 +0000" stop="20261215044500 +0000">
     <title lang="en">Trucking Hell</title>
     <desc lang="en">Highlights from the series that follows experts who transport huge and unusual loads across the nation. (Ep1)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9ca0552f-1ce2-460f-a767-7e4be1eb1320/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c38a54ca-032a-4d3c-a8ea-7654e90bdc8e/cover"/>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="5.uk" start="20261215044500 +0000" stop="20261215051500 +0000">
     <title lang="en">**Visually Signed**The Wonderful..</title>
@@ -7558,7 +7560,9 @@
   <programme channel="5Plus1.uk" start="20261215053000 +0000" stop="20261215054500 +0000">
     <title lang="en">Trucking Hell</title>
     <desc lang="en">Highlights from the series that follows experts who transport huge and unusual loads across the nation. (Ep1)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9ca0552f-1ce2-460f-a767-7e4be1eb1320/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c38a54ca-032a-4d3c-a8ea-7654e90bdc8e/cover"/>
+    <episode-num system="xmltv_ns">0.0.0</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="5Plus1.uk" start="20261215054500 +0000" stop="20261215061400 +0000">
     <title lang="en">**Visually Signed**The Wonderful..</title>
@@ -8770,7 +8774,9 @@
   <programme channel="5Star.uk" start="20261212232000 +0000" stop="20261213012000 +0000">
     <title lang="en">2026 Uncensored: Winners &amp; Losers</title>
     <desc lang="en">Piers Morgan gives his unfiltered verdict on the heroes and villains that defined this extraordinary year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b2f4bc8-8918-479f-ae59-c9f2805c91a3/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/cc578019-111c-4909-99a7-9025bb6724de/cover"/>
+    <episode-num system="xmltv_ns">1.44.0</episode-num>
+    <episode-num system="onscreen">S2E45</episode-num>
   </programme>
   <programme channel="5Star.uk" start="20261213012000 +0000" stop="20261213021500 +0000">
     <title lang="en">Shoplifters: Caught Red Handed</title>
@@ -8785,7 +8791,9 @@
   <programme channel="5Star.uk" start="20261213030500 +0000" stop="20261213035500 +0000">
     <title lang="en">Traffic Cops</title>
     <desc lang="en">A teenage joyrider leads cops on a one hundred mile chase; officers pursue a stolen car being driven by a wanted prolific criminal.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/47cfeaab-cb4f-4a6e-876e-07fac0de9aa0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/07c2a21b-f4db-40eb-afe4-e7f6d4d3dde7/cover"/>
+    <episode-num system="xmltv_ns">10.1.0</episode-num>
+    <episode-num system="onscreen">S11E2</episode-num>
   </programme>
   <programme channel="5Star.uk" start="20261213035500 +0000" stop="20261213040000 +0000">
     <title lang="en">Entertainment News on 5</title>
@@ -9923,7 +9931,9 @@
   <programme channel="5StarPlus1.uk" start="20261213002000 +0000" stop="20261213022000 +0000">
     <title lang="en">2026 Uncensored: Winners &amp; Losers</title>
     <desc lang="en">Piers Morgan gives his unfiltered verdict on the heroes and villains that defined this extraordinary year.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3b2f4bc8-8918-479f-ae59-c9f2805c91a3/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/cc578019-111c-4909-99a7-9025bb6724de/cover"/>
+    <episode-num system="xmltv_ns">1.44.0</episode-num>
+    <episode-num system="onscreen">S2E45</episode-num>
   </programme>
   <programme channel="5StarPlus1.uk" start="20261213022000 +0000" stop="20261213031500 +0000">
     <title lang="en">Shoplifters: Caught Red Handed</title>
@@ -9938,7 +9948,9 @@
   <programme channel="5StarPlus1.uk" start="20261213040500 +0000" stop="20261213045500 +0000">
     <title lang="en">Traffic Cops</title>
     <desc lang="en">A teenage joyrider leads cops on a one hundred mile chase; officers pursue a stolen car being driven by a wanted prolific criminal.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/47cfeaab-cb4f-4a6e-876e-07fac0de9aa0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/07c2a21b-f4db-40eb-afe4-e7f6d4d3dde7/cover"/>
+    <episode-num system="xmltv_ns">10.1.0</episode-num>
+    <episode-num system="onscreen">S11E2</episode-num>
   </programme>
   <programme channel="5StarPlus1.uk" start="20261213045500 +0000" stop="20261213050000 +0000">
     <title lang="en">Entertainment News on 5</title>
@@ -11210,7 +11222,7 @@
   <programme channel="5USA.uk" start="20261214060000 +0000" stop="20261214090000 +0000">
     <title lang="en">Ideal World Shopping</title>
     <desc lang="en">Ideal World Shopping - For All Your Shopping Needs</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fee7cbe5-70ad-4e2f-ac68-f19a51d283ce/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8feb9021-63da-3aa2-bbb2-a3cc1d776c73/cover"/>
   </programme>
   <programme channel="5USA.uk" start="20261214090000 +0000" stop="20261214092500 +0000">
     <title lang="en">Cops</title>
@@ -12274,7 +12286,7 @@
   <programme channel="5USAPlus1.uk" start="20261214070000 +0000" stop="20261214100000 +0000">
     <title lang="en">Ideal World Shopping</title>
     <desc lang="en">Ideal World Shopping - For All Your Shopping Needs</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fee7cbe5-70ad-4e2f-ac68-f19a51d283ce/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8feb9021-63da-3aa2-bbb2-a3cc1d776c73/cover"/>
   </programme>
   <programme channel="5USAPlus1.uk" start="20261214100000 +0000" stop="20261214102500 +0000">
     <title lang="en">Cops</title>
@@ -18558,9 +18570,9 @@
   <programme channel="BBCAlba.uk" start="20261214203000 +0000" stop="20261214210000 +0000">
     <title lang="en">Mas Fhior</title>
     <desc lang="en">7/14. Quiz show with Niall Iain MacDonald. Taking on the Pretenders to win the cash prize we have Aileas and Orion, plus Hannah and Calum.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/89d29413-0e93-42a9-ad5d-7b665bceaa48/cover"/>
-    <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
+    <icon src="https://images.metadata.sky.com/pd-image/0c0991ce-1c28-438c-8c3c-b27c09dea597/cover"/>
+    <episode-num system="xmltv_ns">1.6.0</episode-num>
+    <episode-num system="onscreen">S2E7</episode-num>
   </programme>
   <programme channel="BBCAlba.uk" start="20261214210000 +0000" stop="20261214215500 +0000">
     <title lang="en">Marmalade le Gregor</title>
@@ -19101,9 +19113,9 @@
   <programme channel="BBCAlba.uk" start="20261218203000 +0000" stop="20261218210000 +0000">
     <title lang="en">Mas Fhior</title>
     <desc lang="en">7/14. Quiz show with Niall Iain MacDonald. Taking on the Pretenders to win the cash prize we have Aileas and Orion, plus Hannah and Calum.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/89d29413-0e93-42a9-ad5d-7b665bceaa48/cover"/>
-    <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
+    <icon src="https://images.metadata.sky.com/pd-image/0c0991ce-1c28-438c-8c3c-b27c09dea597/cover"/>
+    <episode-num system="xmltv_ns">1.6.0</episode-num>
+    <episode-num system="onscreen">S2E7</episode-num>
   </programme>
   <programme channel="BBCAlba.uk" start="20261218210000 +0000" stop="20261218223500 +0000">
     <title lang="en">Niteworks - Solas na Maidne</title>
@@ -19634,8 +19646,8 @@
     <title lang="en">Talking Pictures: Steven Spielberg</title>
     <desc lang="en">Celia Imrie guides us through Steven Spielberg's many appearances in the BBC archives, telling the story of his incredible career.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e4837d46-d9a7-461a-8a68-c0291ed34667/cover"/>
-    <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <episode-num system="onscreen">S1E9</episode-num>
+    <episode-num system="xmltv_ns">0.7.0</episode-num>
+    <episode-num system="onscreen">S1E8</episode-num>
   </programme>
   <programme channel="BBCFourHD.uk" start="20261217212500 +0000" stop="20261217232500 +0000">
     <title lang="en">Jaws</title>
@@ -19651,8 +19663,8 @@
     <title lang="en">Talking Pictures: Steven Spielberg</title>
     <desc lang="en">Celia Imrie guides us through Steven Spielberg's many appearances in the BBC archives, telling the story of his incredible career.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e4837d46-d9a7-461a-8a68-c0291ed34667/cover"/>
-    <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <episode-num system="onscreen">S1E9</episode-num>
+    <episode-num system="xmltv_ns">0.7.0</episode-num>
+    <episode-num system="onscreen">S1E8</episode-num>
   </programme>
   <programme channel="BBCFourHD.uk" start="20261218022500 +0000" stop="20261218030500 +0000">
     <title lang="en">Porridge Christmas Special</title>
@@ -37171,7 +37183,7 @@
   <programme channel="BBCParliament.uk" start="20261212020500 +0000" stop="20261212025000 +0000">
     <title lang="en">Senedd Cymru - Welsh Parliament...</title>
     <desc lang="en">...- Government Effectiveness Questions. Questions to government effectiveness and constitution minister Dafydd Trystan Davies.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b42c97a9-c1d4-4e11-8e76-957a9daf3b8d/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/47866ef0-235f-486d-98ac-9d5ce53080d8/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261212025000 +0000" stop="20261212034000 +0000">
     <title lang="en">Senedd Cymru - National...</title>
@@ -37186,7 +37198,7 @@
   <programme channel="BBCParliament.uk" start="20261212043500 +0000" stop="20261212052000 +0000">
     <title lang="en">Northern Ireland Assembly -...</title>
     <desc lang="en">...Executive Office Questions. Questions in Stormont to the Northern Ireland executive, with the deputy first minister, Emma Little-Pengelly, on Monday 7 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6d372a12-cf4f-40f4-8028-54ae061e95de/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9ed8e77d-3fed-453d-a030-6930c86c3c6f/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261212052000 +0000" stop="20261212060500 +0000">
     <title lang="en">Northern Ireland Assembly - Infrastructure Questions</title>
@@ -37226,7 +37238,7 @@
   <programme channel="BBCParliament.uk" start="20261212140500 +0000" stop="20261212145000 +0000">
     <title lang="en">Northern Ireland Assembly -...</title>
     <desc lang="en">...Executive Office Questions. Questions in Stormont to the Northern Ireland executive, with the deputy first minister, Emma Little-Pengelly, on Monday 7 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6d372a12-cf4f-40f4-8028-54ae061e95de/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9ed8e77d-3fed-453d-a030-6930c86c3c6f/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261212145000 +0000" stop="20261212155500 +0000">
     <title lang="en">Online Safety and Social Media Statement</title>
@@ -37236,7 +37248,7 @@
   <programme channel="BBCParliament.uk" start="20261212155500 +0000" stop="20261212163500 +0000">
     <title lang="en">Scottish Parliament - Social...</title>
     <desc lang="en">...Justice and Housing Questions. Coverage of questions in the Scottish Parliament to the cabinet secretary for social justice and housing, Shirley-Anne Somerville, from Wednesday 9 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0550c933-652c-45b2-b324-1d21cfa1ccbc/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/94832d2b-d119-4aee-a9c9-08d8e425d5de/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261212163500 +0000" stop="20261212172500 +0000">
     <title lang="en">Senedd Cymru - Welsh Parliament...</title>
@@ -37246,7 +37258,7 @@
   <programme channel="BBCParliament.uk" start="20261212172500 +0000" stop="20261212180500 +0000">
     <title lang="en">NI Assembly - Independent Area...</title>
     <desc lang="en">...Planning Commission Statement. Statement by education minister Paul Givan on the independent area planning commission.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7e71885d-3b4e-44fd-8b76-17a65c9aabcd/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c0b5d94a-5db6-4953-808e-cf04ed62779e/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261212180500 +0000" stop="20261212181500 +0000">
     <title lang="en">Ten Minute Rule Bill on...</title>
@@ -37256,7 +37268,7 @@
   <programme channel="BBCParliament.uk" start="20261212181500 +0000" stop="20261212201500 +0000">
     <title lang="en">Work and Pensions Committee on the Timms Review and PIP</title>
     <desc lang="en">Coverage of the Work and Pensions select committee session on the Timms review into personal independence payments (PIP), from Wednesday 9 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0c2d7ad0-ef04-4fc3-8f16-d64742d4cc8c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c284b3dc-95ec-4658-8379-1054cd8f9e16/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261212201500 +0000" stop="20261212221500 +0000">
     <title lang="en">Scottish Affairs Committee with Douglas Alexander</title>
@@ -37266,7 +37278,7 @@
   <programme channel="BBCParliament.uk" start="20261212221500 +0000" stop="20261212235000 +0000">
     <title lang="en">Home Affairs Committee on Police Reform</title>
     <desc lang="en">Coverage of the Home Affairs select committee session on police reform, from Tuesday 1 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b2b3cc3b-6d8f-4078-9234-de568b89a738/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c284b3dc-95ec-4658-8379-1054cd8f9e16/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261212235000 +0000" stop="20261213003500 +0000">
     <title lang="en">Prime Minister's Questions</title>
@@ -37336,7 +37348,7 @@
   <programme channel="BBCParliament.uk" start="20261213172000 +0000" stop="20261213181000 +0000">
     <title lang="en">Northern Ireland Assembly -...</title>
     <desc lang="en">...Executive Office Questions. Questions in Stormont to the Northern Ireland executive, with the deputy first minister, Emma Little-Pengelly, on Monday 7 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6d372a12-cf4f-40f4-8028-54ae061e95de/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9ed8e77d-3fed-453d-a030-6930c86c3c6f/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261213181000 +0000" stop="20261213202000 +0000">
     <title lang="en">Education and Health Joint...</title>
@@ -37346,7 +37358,7 @@
   <programme channel="BBCParliament.uk" start="20261213202000 +0000" stop="20261213223500 +0000">
     <title lang="en">Public Administration Committee on the Cabinet Office</title>
     <desc lang="en">Coverage of the Public Administration and Constitutional Affairs select committee session on the work of the Cabinet Office, from Tuesday 8 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5987cc43-74d5-466d-800e-f8a221e429a0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/37642e06-c026-4a56-a1c8-1861667bec62/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261213223500 +0000" stop="20261214003500 +0000">
     <title lang="en">Opposition Day Debate on...</title>
@@ -37401,7 +37413,7 @@
   <programme channel="BBCParliament.uk" start="20261214092000 +0000" stop="20261214100500 +0000">
     <title lang="en">Northern Ireland Assembly -...</title>
     <desc lang="en">...Executive Office Questions. Questions in Stormont to the Northern Ireland executive, with the deputy first minister, Emma Little-Pengelly, on Monday 7 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6d372a12-cf4f-40f4-8028-54ae061e95de/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9ed8e77d-3fed-453d-a030-6930c86c3c6f/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261214100500 +0000" stop="20261214111000 +0000">
     <title lang="en">Welsh First Minister's Questions</title>
@@ -37466,7 +37478,7 @@
   <programme channel="BBCParliament.uk" start="20261215113000 +0000" stop="20261215123000 +0000">
     <title lang="en">Live Justice Questions</title>
     <desc lang="en">Coverage of questions to justice secretary Alex Norris on Tuesday 15 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/80a24098-4bf9-42b7-b7a6-e37021ce1692/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/aa685488-8ad6-4887-8553-2cf952a66c8f/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261215123000 +0000" stop="20261215193000 +0000">
     <title lang="en">Live House of Commons</title>
@@ -37501,7 +37513,7 @@
   <programme channel="BBCParliament.uk" start="20261216070000 +0000" stop="20261216080000 +0000">
     <title lang="en">Justice Questions</title>
     <desc lang="en">Coverage of questions to justice secretary Alex Norris on Tuesday 15 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/80a24098-4bf9-42b7-b7a6-e37021ce1692/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/aa685488-8ad6-4887-8553-2cf952a66c8f/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261216080000 +0000" stop="20261216091500 +0000">
     <title lang="en">House of Commons</title>
@@ -37516,7 +37528,7 @@
   <programme channel="BBCParliament.uk" start="20261216113000 +0000" stop="20261216120000 +0000">
     <title lang="en">Live Women and Equalities Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 16 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2611aa9a-5e75-41f2-a195-c46562861bf3/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9f629365-6e10-4d60-9ce4-96c9298e49e1/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261216120000 +0000" stop="20261216123500 +0000">
     <title lang="en">Live Prime Minister's Questions</title>
@@ -37551,7 +37563,7 @@
   <programme channel="BBCParliament.uk" start="20261217070000 +0000" stop="20261217073000 +0000">
     <title lang="en">Women and Equalities Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 16 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2611aa9a-5e75-41f2-a195-c46562861bf3/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9f629365-6e10-4d60-9ce4-96c9298e49e1/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261217073000 +0000" stop="20261217080500 +0000">
     <title lang="en">Prime Minister's Questions</title>
@@ -37566,12 +37578,12 @@
   <programme channel="BBCParliament.uk" start="20261217093000 +0000" stop="20261217103000 +0000">
     <title lang="en">Live Digital, Culture, Media and Sport Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9c1d3aee-2b04-4826-a277-952e13c26997/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/177bf51c-6a70-41f5-a6fd-835862170642/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261217103000 +0000" stop="20261217113000 +0000">
     <title lang="en">Live Commons Business Questions</title>
     <desc lang="en">Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 17 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/17db2b00-1033-4f3e-b242-0f3e3c57bc09/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/22ea92d1-db4c-4956-9a12-3805793d3acd/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261217113000 +0000" stop="20261217173000 +0000">
     <title lang="en">Live House of Commons</title>
@@ -37596,12 +37608,12 @@
   <programme channel="BBCParliament.uk" start="20261218020000 +0000" stop="20261218030000 +0000">
     <title lang="en">Digital, Culture, Media and Sport Questions</title>
     <desc lang="en">Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9c1d3aee-2b04-4826-a277-952e13c26997/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/177bf51c-6a70-41f5-a6fd-835862170642/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261218030000 +0000" stop="20261218040000 +0000">
     <title lang="en">Commons Business Questions</title>
     <desc lang="en">Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 17 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/17db2b00-1033-4f3e-b242-0f3e3c57bc09/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/22ea92d1-db4c-4956-9a12-3805793d3acd/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261218040000 +0000" stop="20261218060000 +0000">
     <title lang="en">House of Commons</title>
@@ -42869,7 +42881,7 @@
   </programme>
   <programme channel="BBCR5L.uk" start="20261212090000 +0000" stop="20261212110000 +0000">
     <title lang="en">Patrick Kielty</title>
-    <desc lang="en">Paddy is joined by Neil Morrissey, Appleton, and Hilary and Michael Whitehall. Brooke Law will be in the '5 Live Lounge' performing your favourite football chants.</desc>
+    <desc lang="en">Paddy is joined by Neil Morrissey, Appleton, and Hilary and Michael Whitehall. Brooke Law will be in the '5 Live Lounge' performing your favourite football chants. Contains very strong language.</desc>
   </programme>
   <programme channel="BBCR5L.uk" start="20261212110000 +0000" stop="20261212120000 +0000">
     <title lang="en">Fighting Talk</title>
@@ -42901,7 +42913,7 @@
   </programme>
   <programme channel="BBCR5L.uk" start="20261213000000 +0000" stop="20261213003000 +0000">
     <title lang="en">5 Live Boxing with Steve Bunce</title>
-    <desc lang="en">Steve Bunce and guests with reaction and analysis to the long awaited Tyson Fury v Anthony Joshua heavyweight clash in Cardiff.</desc>
+    <desc lang="en">AJ finally got his hands on Fury and came away with the win. So why were the fans booing? Buncey and Natasha Jonas pick through a strange night in Cardiff.</desc>
   </programme>
   <programme channel="BBCR5L.uk" start="20261213003000 +0000" stop="20261213010000 +0000">
     <title lang="en">Strange But True Crime</title>
@@ -44553,7 +44565,7 @@
   </programme>
   <programme channel="BBCRUlster.uk" start="20261212110300 +0000" stop="20261212123000 +0000">
     <title lang="en">Saturday with John Toal</title>
-    <desc lang="en">Actress Kerry Quinn talks about the Hope Street special film, The Big Belfast Choir perform Christmas Carols, handmade soft dolls based on Irish legend and mythology and more.</desc>
+    <desc lang="en">Actress Kerri Quinn talks about the Hope Street special film, The Big Belfast Choir perform Christmas Carols, handmade soft dolls based on Irish legend and mythology and more.</desc>
   </programme>
   <programme channel="BBCRUlster.uk" start="20261212123000 +0000" stop="20261212150000 +0000">
     <title lang="en">Sportsound European Challenge Cup Rugby</title>
@@ -45517,7 +45529,7 @@
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20261212160000 +0000" stop="20261212180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -45702,6 +45714,7 @@
   <programme channel="BBCRadioBristol.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -45742,7 +45755,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261214060000 +0000" stop="20261214100000 +0000">
     <title lang="en">Joe Sims</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0d9q706.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gnxq4q.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261214100000 +0000" stop="20261214140000 +0000">
     <title lang="en">John Darvall</title>
@@ -45769,7 +45782,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261215060000 +0000" stop="20261215100000 +0000">
     <title lang="en">Joe Sims</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0d9q706.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gnxq4q.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261215100000 +0000" stop="20261215140000 +0000">
     <title lang="en">John Darvall</title>
@@ -45796,7 +45809,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261216060000 +0000" stop="20261216100000 +0000">
     <title lang="en">Joe Sims</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0d9q706.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gnxq4q.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261216100000 +0000" stop="20261216140000 +0000">
     <title lang="en">John Darvall</title>
@@ -45808,7 +45821,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261216180000 +0000" stop="20261216190000 +0000">
     <title lang="en">Extra Time</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pqt0pc.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0psqgn9.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">Dan Pascoe</title>
@@ -45823,7 +45836,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261217060000 +0000" stop="20261217100000 +0000">
     <title lang="en">Joe Sims</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0d9q706.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gnxq4q.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261217100000 +0000" stop="20261217140000 +0000">
     <title lang="en">John Darvall</title>
@@ -45853,7 +45866,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261218060000 +0000" stop="20261218100000 +0000">
     <title lang="en">Joe Sims</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0d9q706.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gnxq4q.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261218100000 +0000" stop="20261218140000 +0000">
     <title lang="en">John Darvall</title>
@@ -45865,7 +45878,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261218180000 +0000" stop="20261218190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261218190000 +0000" stop="20261218223000 +0000">
     <title lang="en">Kevin Philemon</title>
@@ -45896,6 +45909,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -45951,6 +45965,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">Zaileen Hewins</title>
@@ -46027,6 +46042,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261217180000 +0000" stop="20261217190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261217190000 +0000" stop="20261217200000 +0000">
     <title lang="en">Upload</title>
@@ -46059,6 +46075,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261218180000 +0000" stop="20261218223000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261218223000 +0000" stop="20261219010000 +0000">
     <title lang="en">Jo Good</title>
@@ -46083,6 +46100,7 @@
   <programme channel="BBCRadioCornwall.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -46316,11 +46334,11 @@
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">JoJo Hatfield</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f8w6ky.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lwmx7h.jpg"/>
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261214220000 +0000" stop="20261215010000 +0000">
     <title lang="en">The Late Show</title>
@@ -46343,7 +46361,7 @@
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261215180000 +0000" stop="20261215190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -46429,7 +46447,7 @@
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261218180000 +0000" stop="20261218190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261218190000 +0000" stop="20261218220000 +0000">
     <title lang="en">Rachel Teate</title>
@@ -47272,6 +47290,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -47299,6 +47318,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261213120000 +0000" stop="20261213150000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261213150000 +0000" stop="20261213180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -47495,7 +47515,7 @@
   </programme>
   <programme channel="BBCRadioFoyle.uk" start="20261212110300 +0000" stop="20261212123000 +0000">
     <title lang="en">Saturday with John Toal</title>
-    <desc lang="en">Actress Kerry Quinn talks about the Hope Street special film, The Big Belfast Choir perform Christmas Carols, handmade soft dolls based on Irish legend and mythology and more.</desc>
+    <desc lang="en">Actress Kerri Quinn talks about the Hope Street special film, The Big Belfast Choir perform Christmas Carols, handmade soft dolls based on Irish legend and mythology and more.</desc>
   </programme>
   <programme channel="BBCRadioFoyle.uk" start="20261212123000 +0000" stop="20261212150000 +0000">
     <title lang="en">Sportsound European Challenge Cup Rugby</title>
@@ -48500,6 +48520,7 @@
   <programme channel="BBCRadioGloucestershire.uk" start="20261212150000 +0000" stop="20261212170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261212170000 +0000" stop="20261212180000 +0000">
     <title lang="en">Extra Time</title>
@@ -48557,7 +48578,7 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">Sport at Six</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gjw43b.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0ss.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">Manny Masih</title>
@@ -48611,7 +48632,7 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261216180000 +0000" stop="20261216190000 +0000">
     <title lang="en">Extra Time</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pqt0pc.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0psqgn9.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">Dan Pascoe</title>
@@ -48664,7 +48685,7 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261218180000 +0000" stop="20261218190000 +0000">
     <title lang="en">Sport at Six</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gjw43b.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0ss.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261218190000 +0000" stop="20261218220000 +0000">
     <title lang="en">Kevin Philemon</title>
@@ -48692,7 +48713,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261212120000 +0000" stop="20261212125500 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261212125500 +0000" stop="20261212143000 +0000">
     <title lang="en">Humberside Sport Live</title>
@@ -48700,7 +48721,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261212143000 +0000" stop="20261212150000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261212150000 +0000" stop="20261212170000 +0000">
     <title lang="en">Humberside Sport Live</title>
@@ -48708,7 +48729,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261212170000 +0000" stop="20261212180000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -48764,11 +48785,11 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261214190000 +0000" stop="20261214195500 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261214195500 +0000" stop="20261214220000 +0000">
     <title lang="en">Humberside Sport Live</title>
@@ -48776,7 +48797,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261214220000 +0000" stop="20261214223000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261214223000 +0000" stop="20261215010000 +0000">
     <title lang="en">The Late Show</title>
@@ -48799,7 +48820,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261215180000 +0000" stop="20261215190000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Bek Homer</title>
@@ -48826,7 +48847,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261216180000 +0000" stop="20261216190000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">John Kane's Northern Soul and Motown</title>
@@ -48852,7 +48873,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261217180000 +0000" stop="20261217190000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261217190000 +0000" stop="20261217200000 +0000">
     <title lang="en">Upload</title>
@@ -48882,7 +48903,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261218180000 +0000" stop="20261218190000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261218190000 +0000" stop="20261218220000 +0000">
     <title lang="en">Sile Sibanda</title>
@@ -48911,7 +48932,7 @@
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">BBC Introducing</title>
@@ -49146,7 +49167,7 @@
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">Rena Annobil</title>
@@ -49335,6 +49356,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">Raees Khan</title>
@@ -49362,6 +49384,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261215180000 +0000" stop="20261215190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -49389,6 +49412,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261216180000 +0000" stop="20261216190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -49416,6 +49440,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261217180000 +0000" stop="20261217190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261217190000 +0000" stop="20261217200000 +0000">
     <title lang="en">Upload</title>
@@ -49446,6 +49471,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261218180000 +0000" stop="20261218200000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261218200000 +0000" stop="20261218220000 +0000">
     <title lang="en">Rachel Teate</title>
@@ -49743,6 +49769,7 @@
   <programme channel="BBCRadioLeicester.uk" start="20261212150000 +0000" stop="20261212170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261212170000 +0000" stop="20261212180000 +0000">
     <title lang="en">Sport: Post-match</title>
@@ -50427,7 +50454,7 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261212120000 +0000" stop="20261212200000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261212200000 +0000" stop="20261212220000 +0000">
     <title lang="en">BBC Introducing</title>
@@ -50477,7 +50504,7 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">Raees Khan</title>
@@ -50504,11 +50531,11 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261215180000 +0000" stop="20261215190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261215220000 +0000" stop="20261216010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50531,7 +50558,7 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261216180000 +0000" stop="20261216190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -50558,7 +50585,7 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261217180000 +0000" stop="20261217190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261217190000 +0000" stop="20261217200000 +0000">
     <title lang="en">Upload</title>
@@ -50588,11 +50615,11 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261218180000 +0000" stop="20261218190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261218190000 +0000" stop="20261218223000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261218223000 +0000" stop="20261219010000 +0000">
     <title lang="en">Jo Good</title>
@@ -50802,11 +50829,11 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261212100000 +0000" stop="20261212140000 +0000">
     <title lang="en">Kelly Scott</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dg9x0m.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gff7bk.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -50832,11 +50859,11 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261213100000 +0000" stop="20261213130000 +0000">
     <title lang="en">Kelly Scott</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dg9x0m.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gff7bk.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261213130000 +0000" stop="20261213160000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261213160000 +0000" stop="20261213180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -50866,11 +50893,11 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261214180000 +0000" stop="20261214200000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261214200000 +0000" stop="20261214220000 +0000">
     <title lang="en">JoJo Hatfield</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f8w6ky.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lwmx7h.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261214220000 +0000" stop="20261215010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50893,7 +50920,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261215180000 +0000" stop="20261215200000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261215200000 +0000" stop="20261215220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -50920,7 +50947,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261216180000 +0000" stop="20261216220000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261216220000 +0000" stop="20261217010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50943,7 +50970,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261217180000 +0000" stop="20261217200000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261217200000 +0000" stop="20261217220000 +0000">
     <title lang="en">BBC Introducing</title>
@@ -50970,7 +50997,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261218180000 +0000" stop="20261218200000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261218200000 +0000" stop="20261218220000 +0000">
     <title lang="en">Rachel Teate</title>
@@ -51000,7 +51027,7 @@
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -51029,6 +51056,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20261213130000 +0000" stop="20261213160000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261213160000 +0000" stop="20261213170000 +0000">
     <title lang="en">Canary Call</title>
@@ -51063,7 +51091,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">The Scrimmage</title>
     <desc lang="en">Norwich City fanzine show</desc>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mr9h7m.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mh5f8s.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">Zaileen Hewins</title>
@@ -51195,6 +51223,7 @@
   <programme channel="BBCRadioNorthampton.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioNorthampton.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -52168,6 +52197,7 @@
   <programme channel="BBCRadioShropshire.uk" start="20261212150000 +0000" stop="20261212170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20261212170000 +0000" stop="20261212180000 +0000">
     <title lang="en">The Verdict</title>
@@ -52352,7 +52382,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -52409,7 +52439,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">Rena Annobil</title>
@@ -52512,7 +52542,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261218180000 +0000" stop="20261218190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p2sn83.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261218190000 +0000" stop="20261218220000 +0000">
     <title lang="en">Kamilah McInnis</title>
@@ -52810,6 +52840,7 @@
   <programme channel="BBCRadioThreeCounties.uk" start="20261212150000 +0000" stop="20261212170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261212170000 +0000" stop="20261212180000 +0000">
     <title lang="en">5-0-5</title>
@@ -52868,7 +52899,7 @@
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">The Non-League Show</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0prxj64.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dzb9tx.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">Zaileen Hewins</title>
@@ -52976,6 +53007,7 @@
   <programme channel="BBCRadioThreeCounties.uk" start="20261218180000 +0000" stop="20261218190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261218190000 +0000" stop="20261218220000 +0000">
     <title lang="en">Angelle Joseph</title>
@@ -53004,6 +53036,7 @@
   <programme channel="BBCRadioYork.uk" start="20261212140000 +0000" stop="20261212180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261212180000 +0000" stop="20261212200000 +0000">
     <title lang="en">Upload</title>
@@ -53058,6 +53091,7 @@
   <programme channel="BBCRadioYork.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261214190000 +0000" stop="20261214220000 +0000">
     <title lang="en">Arzu Dutta</title>
@@ -53086,6 +53120,7 @@
   <programme channel="BBCRadioYork.uk" start="20261215180000 +0000" stop="20261215190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Bek Homer</title>
@@ -53114,6 +53149,7 @@
   <programme channel="BBCRadioYork.uk" start="20261216180000 +0000" stop="20261216190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">John Kane's Northern Soul</title>
@@ -53174,6 +53210,7 @@
   <programme channel="BBCRadioYork.uk" start="20261218180000 +0000" stop="20261218190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261218190000 +0000" stop="20261218220000 +0000">
     <title lang="en">Sile Sibanda</title>
@@ -57958,7 +57995,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261212060600 +0000" stop="20261212070000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">US Congress passes a stopgap funding bill to avert a holiday shutdown, keeping federal agencies open until March 19 after tense negotiations.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261212070000 +0000" stop="20261212070600 +0000">
     <title lang="en">BBC News</title>
@@ -57966,7 +58003,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261212070600 +0000" stop="20261212080000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">Gadi Eisenkot has ousted Benjamin Netanyahu to become Israel's new prime minister after securing parliamentary backing for a minority government.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261212080000 +0000" stop="20261212080600 +0000">
     <title lang="en">BBC News</title>
@@ -57974,7 +58011,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261212080600 +0000" stop="20261212090000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">The exiled Catalan president Carles Puigdemont is on his way back to Spain.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261212090000 +0000" stop="20261212090600 +0000">
     <title lang="en">BBC News</title>
@@ -68454,7 +68491,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261212000000 +0000" stop="20261212010008 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Fri 11/12/2026</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Asia Tonight 2026/2027 - Fri 11/12/2026 - 4/4</desc>
     <icon src="http://img.freeviewplay.net/e57cae83cd8ab9098286fc76c14a0de9d?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261212010008 +0000" stop="20261212020001 +0000">
@@ -68484,7 +68521,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261212060001 +0000" stop="20261212070003 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Fri 11/12/2026</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Asia Tonight 2026/2027 - Fri 11/12/2026 - 4/4</desc>
     <icon src="http://img.freeviewplay.net/e57cae83cd8ab9098286fc76c14a0de9d?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261212070003 +0000" stop="20261212080000 +0000">
@@ -68514,7 +68551,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261212120000 +0000" stop="20261212130008 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Fri 11/12/2026</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Asia Tonight 2026/2027 - Fri 11/12/2026 - 4/4</desc>
     <icon src="http://img.freeviewplay.net/e57cae83cd8ab9098286fc76c14a0de9d?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261212130008 +0000" stop="20261212140001 +0000">
@@ -68544,7 +68581,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261212180001 +0000" stop="20261212190003 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Fri 11/12/2026</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Asia Tonight 2026/2027 - Fri 11/12/2026 - 4/4</desc>
     <icon src="http://img.freeviewplay.net/e57cae83cd8ab9098286fc76c14a0de9d?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261212190003 +0000" stop="20261212200000 +0000">
@@ -69084,7 +69121,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261216230006 +0000" stop="20261217000002 +0000">
     <title lang="en">Let Me Tell You A Story S2 - The Naval G</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Beneath Sembawang's quiet streets lie stories of empire. From the 1930s to the 1970s, it was home to Britain's largest naval base in Asia - once among the most powerful outposts in the world.</desc>
     <icon src="http://img.freeviewplay.net/ea5bb91e90cb0b673480ab4d62b634763?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217000002 +0000" stop="20261217010003 +0000">
@@ -69094,12 +69131,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217010003 +0000" stop="20261217020001 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">Digital nomad enclaves in China's rural heartlands are attracting young professionals from across the country. Chinese youths are also giving up prestigious big-city jobs to become new farmers and rur</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217020001 +0000" stop="20261217040002 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">From reinventing the cafe scene, to opening up luxury retreats, and rejuvenating heritage crafts. More Chinese youth are returning to the countryside and injecting much-needed vibrancy into rural econ</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217040002 +0000" stop="20261217050002 +0000">
@@ -69109,7 +69146,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217050002 +0000" stop="20261217060000 +0000">
     <title lang="en">Let Me Tell You A Story S2 - The Naval G</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Beneath Sembawang's quiet streets lie stories of empire. From the 1930s to the 1970s, it was home to Britain's largest naval base in Asia - once among the most powerful outposts in the world.</desc>
     <icon src="http://img.freeviewplay.net/ea5bb91e90cb0b673480ab4d62b634763?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217060000 +0000" stop="20261217070002 +0000">
@@ -69119,12 +69156,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217070002 +0000" stop="20261217080001 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">Digital nomad enclaves in China's rural heartlands are attracting young professionals from across the country. Chinese youths are also giving up prestigious big-city jobs to become new farmers and rur</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217080001 +0000" stop="20261217100000 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">From reinventing the cafe scene, to opening up luxury retreats, and rejuvenating heritage crafts. More Chinese youth are returning to the countryside and injecting much-needed vibrancy into rural econ</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217100000 +0000" stop="20261217110006 +0000">
@@ -69134,7 +69171,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217110006 +0000" stop="20261217120002 +0000">
     <title lang="en">Let Me Tell You A Story S2 - The Naval G</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Beneath Sembawang's quiet streets lie stories of empire. From the 1930s to the 1970s, it was home to Britain's largest naval base in Asia - once among the most powerful outposts in the world.</desc>
     <icon src="http://img.freeviewplay.net/ea5bb91e90cb0b673480ab4d62b634763?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217120002 +0000" stop="20261217130003 +0000">
@@ -69144,12 +69181,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217130003 +0000" stop="20261217140001 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">Digital nomad enclaves in China's rural heartlands are attracting young professionals from across the country. Chinese youths are also giving up prestigious big-city jobs to become new farmers and rur</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217140001 +0000" stop="20261217160002 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">From reinventing the cafe scene, to opening up luxury retreats, and rejuvenating heritage crafts. More Chinese youth are returning to the countryside and injecting much-needed vibrancy into rural econ</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217160002 +0000" stop="20261217170002 +0000">
@@ -69159,7 +69196,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217170002 +0000" stop="20261217180000 +0000">
     <title lang="en">Let Me Tell You A Story S2 - The Naval G</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Beneath Sembawang's quiet streets lie stories of empire. From the 1930s to the 1970s, it was home to Britain's largest naval base in Asia - once among the most powerful outposts in the world.</desc>
     <icon src="http://img.freeviewplay.net/ea5bb91e90cb0b673480ab4d62b634763?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217180000 +0000" stop="20261217190002 +0000">
@@ -69169,12 +69206,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217190002 +0000" stop="20261217200001 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">Digital nomad enclaves in China's rural heartlands are attracting young professionals from across the country. Chinese youths are also giving up prestigious big-city jobs to become new farmers and rur</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217200001 +0000" stop="20261217220000 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">From reinventing the cafe scene, to opening up luxury retreats, and rejuvenating heritage crafts. More Chinese youth are returning to the countryside and injecting much-needed vibrancy into rural econ</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217220000 +0000" stop="20261218000000 +0000">
@@ -69189,17 +69226,17 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261218020000 +0000" stop="20261218040000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Can Singapore adapt to rising sea levels by growing food on water? Can we design and build a floating farm that reimagines what our coastlines will look like? Challenge accepted!</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261218040000 +0000" stop="20261218060000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Growing Wild: Project Castaway</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261218060000 +0000" stop="20261218080000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">11 months ago, Chris came up with an ambitious idea of constructing a floating farm at sea. Now it's make or break time - in 30 days, he has to get it up and running.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261218080000 +0000" stop="20261218100000 +0000">
@@ -69209,7 +69246,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261218100000 +0000" stop="20261218120000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Celeb couple Darren Lim and Evelyn Tan share their struggles with their teenagers' screen time. What happens when their teen sons and three other teens switch to a brick phone for 10 days?</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261218120000 +0000" stop="20261218140000 +0000">
@@ -69219,17 +69256,17 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261218140000 +0000" stop="20261218160000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Can Singapore adapt to rising sea levels by growing food on water? Can we design and build a floating farm that reimagines what our coastlines will look like? Challenge accepted!</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261218160000 +0000" stop="20261218180000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Growing Wild: Project Castaway</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261218180000 +0000" stop="20261218200000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">11 months ago, Chris came up with an ambitious idea of constructing a floating farm at sea. Now it's make or break time - in 30 days, he has to get it up and running.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261218200000 +0000" stop="20261218220000 +0000">
@@ -69239,7 +69276,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261218220000 +0000" stop="20261219000000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Celeb couple Darren Lim and Evelyn Tan share their struggles with their teenagers' screen time. What happens when their teen sons and three other teens switch to a brick phone for 10 days?</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNBCEurope.uk" start="20261211223000 +0000" stop="20261211230000 +0000">
@@ -71244,10 +71281,16 @@
     <icon src="https://images.metadata.sky.com/pd-image/8349e7b3-05cd-4656-a878-7d44fe06ded4/cover"/>
     <premiere/>
   </programme>
-  <programme channel="CNNInternational.uk" start="20261214000000 +0000" stop="20261214020000 +0000">
+  <programme channel="CNNInternational.uk" start="20261214000000 +0000" stop="20261214010000 +0000">
     <title lang="en">CNN Newsroom Sunday</title>
     <desc lang="en">Sunday, December 13, 2026 7PM. Updates of the latest news from around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/368d119e-80f2-4c3b-aff1-6a9212f1ed28/cover"/>
+    <premiere/>
+  </programme>
+  <programme channel="CNNInternational.uk" start="20261214010000 +0000" stop="20261214020000 +0000">
+    <title lang="en">Luigi Mangione: When a Murder Becomes a Meme</title>
+    <desc lang="en">Luigi Mangione: When A Murder Becomes A Meme. When Luigi Mangione killed United Healthcare CEO, many saw a folk hero.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a5ce9d4d-7d3b-4aa8-886e-c0fab21c310b/cover"/>
     <premiere/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261214020000 +0000" stop="20261214030000 +0000">
@@ -121610,75 +121653,65 @@
     <desc lang="en">GFull length concert films, documentaries and classic tracks from the likes of U2, Dire Straits, Bryan Ferry, Roxy Music and The Police.</desc>
     <icon src="http://img.freeviewplay.net/fd94de4b8eec0a0c99c3742db8729b553?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218001109 +0000" stop="20261218020337 +0000">
-    <title lang="en">Aerosmith: Rock For The Rising Sun (2011</title>
+  <programme channel="GIGS.uk" start="20261218000000 +0000" stop="20261218020000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">Aerosmith's emotional 2011 Japan tour, blending powerful live performances with intimate behind-the-scenes moments after Fukushima.</desc>
-    <icon src="http://img.freeviewplay.net/f94c5458fe2c78a2bdabbc6843693b5c8?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218020337 +0000" stop="20261218030513 +0000">
-    <title lang="en">Iron Maiden: The Number Of The Beast (Cl</title>
+  <programme channel="GIGS.uk" start="20261218020000 +0000" stop="20261218040000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">Band interviews reveal the making of Iron Maiden's landmark album The Number of the Beast.</desc>
-    <icon src="http://img.freeviewplay.net/f8891452d6a7a666ef002571fdad7b4e1?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218030513 +0000" stop="20261218045534 +0000">
-    <title lang="en">Alice Cooper: Theatre Of Death Live At H</title>
+  <programme channel="GIGS.uk" start="20261218040000 +0000" stop="20261218060000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">The godfather of shock-rock Alice Cooper completed his 2009 Theatre of Death World Tour by filming the final show at London's legendary Hammersmith Apollo. The concert features many of Cooper's massiv</desc>
-    <icon src="http://img.freeviewplay.net/fdd940ae684d27f012d77aef623ff3d60?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218045534 +0000" stop="20261218062449 +0000">
-    <title lang="en">Buddy Holly: Rave On (Documentary)</title>
+  <programme channel="GIGS.uk" start="20261218060000 +0000" stop="20261218080000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">The story of Buddy Holly's brief but groundbreaking career, and the enduring legacy that shaped rock, pop and generations of artists.</desc>
-    <icon src="http://img.freeviewplay.net/fd39c27fa1136f6a863557e9d6abaee7e?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218062449 +0000" stop="20261218081419 +0000">
-    <title lang="en">Simply Red: Live in Montreux (2003)</title>
+  <programme channel="GIGS.uk" start="20261218080000 +0000" stop="20261218100000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">Simply Red live at Montreux 2003, performing songs from Home plus classic hits in a polished show led by Mick Hucknall.</desc>
-    <icon src="http://img.freeviewplay.net/f910eb76c5a55183217883bf171348229?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218081419 +0000" stop="20261218100239 +0000">
-    <title lang="en">U2 - The Best Of</title>
+  <programme channel="GIGS.uk" start="20261218100000 +0000" stop="20261218120000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">Listen to the best tunes by U2.</desc>
-    <icon src="http://img.freeviewplay.net/fcc85d9a8f183df4a7da6e18c4511f233?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218100239 +0000" stop="20261218120407 +0000">
-    <title lang="en">Peter Gabriel: Taking The Pulse - Live I</title>
+  <programme channel="GIGS.uk" start="20261218120000 +0000" stop="20261218140000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">Taking The Pulse sees Peter Gabriel performing many of the best loved songs from his own catalogue with the New Blood Orchestra. Each song is remoulded by Peter and arranger John Metcalfe using the se</desc>
-    <icon src="http://img.freeviewplay.net/f49a8409fb62a4465dbf6f83b084596ae?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218120407 +0000" stop="20261218125105 +0000">
-    <title lang="en">ELO: Discovery</title>
+  <programme channel="GIGS.uk" start="20261218140000 +0000" stop="20261218160000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">GFull length concert films, documentaries and classic tracks from the likes of U2, Dire Straits, Bryan Ferry, Roxy Music and The Police.</desc>
-    <icon src="http://img.freeviewplay.net/fa348eee36cb8e4c7a5a446a36da80904?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218125105 +0000" stop="20261218145731 +0000">
-    <title lang="en">Peter Gabriel: Secret World Live (1993)</title>
+  <programme channel="GIGS.uk" start="20261218160000 +0000" stop="20261218180000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">Filmed in Modena, Italy across two nights in November 1993 as part of Peter Gabriel's acclaimed Secret World Live tour, the show is elaborately presented and choreographed with two stages joined by a</desc>
-    <icon src="http://img.freeviewplay.net/ff539a96e33cdf109f99e15a398d65374?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218145731 +0000" stop="20261218163612 +0000">
-    <title lang="en">Huey Lewis and The News - Greatest Hits</title>
+  <programme channel="GIGS.uk" start="20261218180000 +0000" stop="20261218200000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">Listen to the top tunes from Huey Lewis and The News.</desc>
-    <icon src="http://img.freeviewplay.net/ffa23e464f8132cd6773e458e915a1a11?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218163612 +0000" stop="20261218184046 +0000">
-    <title lang="en">Deep Purple: They All Came Down To Montr</title>
+  <programme channel="GIGS.uk" start="20261218200000 +0000" stop="20261218220000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">Few bands are more closely associated with Montreux than Deep Purple and there was simply no other contender when it came to choosing the act to headline the closing night of the 40th Festival in 2006</desc>
-    <icon src="http://img.freeviewplay.net/fc818ac27ac7f30f76d006f6a7822bea1?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261218184046 +0000" stop="20261218200552 +0000">
-    <title lang="en">Bryan Adams - The Best Of</title>
+  <programme channel="GIGS.uk" start="20261218220000 +0000" stop="20261219000000 +0000">
+    <title lang="en">GIGS</title>
     <desc lang="en">Listen to the best tunes by Bryan Adams.</desc>
-    <icon src="http://img.freeviewplay.net/fd999dfb1dca579c8d52b36630133b73b?w=800"/>
-  </programme>
-  <programme channel="GIGS.uk" start="20261218200552 +0000" stop="20261218223818 +0000">
-    <title lang="en">Journey: Escape + Frontiers - Live at th</title>
-    <desc lang="en">Journey perform Escape and Frontiers live at Tokyo's Budokan in a spectacular concert from the Rock Hall legends.</desc>
-    <icon src="http://img.freeviewplay.net/f0e9504ed76711020982ceb87c7147041?w=800"/>
-  </programme>
-  <programme channel="GIGS.uk" start="20261218223818 +0000" stop="20261219000227 +0000">
-    <title lang="en">Guns N' Roses - The Best Of</title>
-    <desc lang="en">Listen to the best tunes from Guns N' Roses!</desc>
-    <icon src="http://img.freeviewplay.net/f20a298c65d22293d005bb987974b1f90?w=800"/>
+    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
   </programme>
   <programme channel="GemsTV.uk" start="20261211220000 +0000" stop="20261211230000 +0000">
     <title lang="en">Deal of the Day</title>
@@ -142305,8 +142338,8 @@
   </programme>
   <programme channel="ITV1Granada.uk" start="20261213123000 +0000" stop="20261213130000 +0000">
     <title lang="en">New: Talking Royals</title>
-    <desc lang="en">A round-up of royal news with expert analysis from ITV News Royal Editor Chris Ship, ITV News royal expert Lizzie Robinson and a host of guests.</desc>
-    <icon src="https://img.freeviewplay.tv/ec38a42daa2ffb12e8314d6e726746cb3?w=800"/>
+    <desc lang="en">Harry delves into the circumstances of his mother's death again - was it unwise, or understandable? Charlene White is joined by Royal Editor Chris Ship and Royal Expert Lizzie Robinson to discuss.</desc>
+    <icon src="https://img.freeviewplay.tv/p2ac71576db53e241a9af8f85630906cf?w=800"/>
   </programme>
   <programme channel="ITV1Granada.uk" start="20261213130000 +0000" stop="20261213131500 +0000">
     <title lang="en">ITV News</title>
@@ -142594,7 +142627,7 @@
     <icon src="https://img.freeviewplay.tv/eefe829faa3e70a66ccf63a46d07b5b2a?w=800"/>
   </programme>
   <programme channel="ITV1Granada.uk" start="20261215224500 +0000" stop="20261215234000 +0000">
-    <title lang="en">New: The Last to Disappear</title>
+    <title lang="en">The Last to Disappear</title>
     <desc lang="en">The unexpected arrival of Alex's colleague, Charlie, brings a new dimension to the investigation, as plans for a major development in Kittila raise troubling questions.</desc>
     <icon src="https://img.freeviewplay.tv/pf3196c7db14bfb5e25b2e75d681c6468?w=800"/>
   </programme>
@@ -168628,22 +168661,22 @@
   </programme>
   <programme channel="LondonTV.uk" start="20261212000000 +0000" stop="20261212010000 +0000">
     <title lang="en">UK Crime Files: Secret Life and Publi...</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">: Jackie Malton examines the 1988 murder of Danny Denbury in Newport, killed in his home by ex-soldier Christopher McGovern following a night out.</desc>
     <icon src="http://img.freeviewplay.net/e168c0288f659e97604e310bcec97b607?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261212010000 +0000" stop="20261212020000 +0000">
     <title lang="en">UK Crime Files: The Murder of Colette...</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">: Simon Toyne heads to Nottingham to explore the murder of Colette Aram, which became the first-ever case to be featured on TV's "Crimewatch".</desc>
     <icon src="http://img.freeviewplay.net/e1ed7095337ec512c5ec9596ace9f4475?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261212020000 +0000" stop="20261212030000 +0000">
     <title lang="en">Killers: Caught on Camera</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Omar and Marena: A true crime series with unique access to the video footage that leads to the conviction of killers around the world.</desc>
     <icon src="http://img.freeviewplay.net/e7c65731998ea03b4e0ea29549dae50a0?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261212030000 +0000" stop="20261212040000 +0000">
     <title lang="en">Killers: Caught on Camera</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Grace and Lucy: A true crime series with unique access to the video footage that leads to the conviction of killers around the world.</desc>
     <icon src="http://img.freeviewplay.net/e7c65731998ea03b4e0ea29549dae50a0?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261212040000 +0000" stop="20261212045000 +0000">
@@ -182502,12 +182535,12 @@
   <programme channel="Now90s.uk" start="20261215030000 +0000" stop="20261215050000 +0000">
     <title lang="en">The Tree is Up, The Party Is On!</title>
     <desc lang="en">It's beginning to look like Christmas! Time to decorate, build your gift list &amp; turn up the hits, with party anthems &amp; Christmas classics that are 100% Santa Certified!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/35b088c9-324f-43f1-88b0-79e45f247889/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/bca5e2b7-a7d9-4b77-bedd-91f6a461168b/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261215050000 +0000" stop="20261215054500 +0000">
     <title lang="en">Christmas No.1s: 1990-1999</title>
     <desc lang="en">Every No.1 Song from Christmas in the 90s - expect a Spice Girls triple-play and Mr Blobby!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3f99a657-a761-43d9-ad0e-b3ccec1c1173/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7164ec05-fc76-49a5-87c3-5744af81759c/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261215054500 +0000" stop="20261215060000 +0000">
     <title lang="en">Xmas Countdown: 10 Days To Go!</title>
@@ -185465,8 +185498,8 @@
     <desc lang="en">Enjoy sumptuous and tasty delights from an array of our most-loved food brands, both old favourites and new discoveries, hosted by Andi Peters and Dale Franklin</desc>
   </programme>
   <programme channel="QVC.uk" start="20261212150000 +0000" stop="20261212160000 +0000">
-    <title lang="en">The Electrical Home</title>
-    <desc lang="en">Featuring all you need for your home, from the best vacuum cleaner to the latest in computing technology</desc>
+    <title lang="en">Home Solutions with Shark</title>
+    <desc lang="en">Home Solutions with Shark.</desc>
   </programme>
   <programme channel="QVC.uk" start="20261212160000 +0000" stop="20261212180000 +0000">
     <title lang="en">Andi Peters Food Fest</title>
@@ -186280,8 +186313,8 @@
     <desc lang="en">Join us for an hour-long show devoted to the Elemis range, all with great Easy Pay offers to help you spread the cost</desc>
   </programme>
   <programme channel="QVC2.uk" start="20261214230000 +0000" stop="20261215000000 +0000">
-    <title lang="en">QVC Selection</title>
-    <desc lang="en">With specially chosen products from across the QVC range, there's something for everyone in the QVC Selection.</desc>
+    <title lang="en">Beauty Tool Gifts</title>
+    <desc lang="en">The beauty tools you use are as important as your products, so check out our professional-standard implements and accessories, from lash curlers to make-up bags, tweezers to brushes</desc>
   </programme>
   <programme channel="QVC2.uk" start="20261215000000 +0000" stop="20261215010000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
@@ -186960,8 +186993,8 @@
     <desc lang="en">Explore Elemis skincare favourites and enjoy the flexibility of paying in 5 monthly, interest-free instalments. Discover feel-good additions to your beauty routine.</desc>
   </programme>
   <programme channel="QVCBeauty.uk" start="20261214230000 +0000" stop="20261215000000 +0000">
-    <title lang="en">QVC Selection</title>
-    <desc lang="en">With specially chosen products from across the QVC range, there's something for everyone in the QVC Selection.</desc>
+    <title lang="en">Beauty Tool Gifts</title>
+    <desc lang="en">The beauty tools you use are as important as your products, so check out our professional-standard implements and accessories, from lash curlers to make-up bags, tweezers to brushes.</desc>
   </programme>
   <programme channel="QVCBeauty.uk" start="20261215000000 +0000" stop="20261215010000 +0000">
     <title lang="en">Best Of QVC Beauty</title>
@@ -187483,11 +187516,7 @@
     <title lang="en">In the Kitchen with Ninja</title>
     <desc lang="en">Get ready to whip up a variety of delicious dishes and try something new in the kitchen with a little help from Ninja.</desc>
   </programme>
-  <programme channel="QVCExtra.uk" start="20261213080000 +0000" stop="20261213090000 +0000">
-    <title lang="en">Morning Style with Katy</title>
-    <desc lang="en">Join Katy and our trusted stylists and fashion experts as we help you create your perfect wardrobe, showing you how to bring key pieces and different looks together to showcase your personal style.</desc>
-  </programme>
-  <programme channel="QVCExtra.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
+  <programme channel="QVCExtra.uk" start="20261213080000 +0000" stop="20261213100000 +0000">
     <title lang="en">Morning Style with Katy</title>
     <desc lang="en">Join Katy and our trusted stylists and fashion experts as we help you create your perfect wardrobe, showing you how to bring key pieces and different looks together to showcase your personal style.</desc>
   </programme>
@@ -187519,11 +187548,7 @@
     <title lang="en">Christmas Gift Ideas</title>
     <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
-  <programme channel="QVCExtra.uk" start="20261213170000 +0000" stop="20261213180000 +0000">
-    <title lang="en">Ruth Langsford Up-to 50% Off</title>
-    <desc lang="en">If you love Ruth Langsford fashion you won't want to miss this. We've got a host of fabulous pieces on offer with savings of up to 50%!</desc>
-  </programme>
-  <programme channel="QVCExtra.uk" start="20261213180000 +0000" stop="20261213190000 +0000">
+  <programme channel="QVCExtra.uk" start="20261213170000 +0000" stop="20261213190000 +0000">
     <title lang="en">Ruth Langsford Up-to 50% Off</title>
     <desc lang="en">If you love Ruth Langsford fashion you won't want to miss this. We've got a host of fabulous pieces on offer with savings of up to 50%!</desc>
   </programme>
@@ -187539,11 +187564,7 @@
     <title lang="en">Last Chance to Buy Christmas</title>
     <desc lang="en">Don't miss your Last Chance to Buy Christmas Home Accessories and Seasonal décor. Add festive finishing touches to your home before they're gone!</desc>
   </programme>
-  <programme channel="QVCExtra.uk" start="20261213220000 +0000" stop="20261213230000 +0000">
-    <title lang="en">Andi Peters' Food Fest</title>
-    <desc lang="en">Enjoy sumptuous and tasty delights from an array of our most-loved food brands, both old favourites and new discoveries, hosted by Andi Peters and Dale Franklin.</desc>
-  </programme>
-  <programme channel="QVCExtra.uk" start="20261213230000 +0000" stop="20261214000000 +0000">
+  <programme channel="QVCExtra.uk" start="20261213220000 +0000" stop="20261214000000 +0000">
     <title lang="en">Andi Peters' Food Fest</title>
     <desc lang="en">Enjoy sumptuous and tasty delights from an array of our most-loved food brands, both old favourites and new discoveries, hosted by Andi Peters and Dale Franklin.</desc>
   </programme>
@@ -187599,13 +187620,9 @@
     <title lang="en">Last Chance to Buy Christmas</title>
     <desc lang="en">Don't miss your Last Chance to Buy Christmas Home Accessories and Seasonal décor. Add festive finishing touches to your home before they're gone!</desc>
   </programme>
-  <programme channel="QVCExtra.uk" start="20261214130000 +0000" stop="20261214140000 +0000">
+  <programme channel="QVCExtra.uk" start="20261214130000 +0000" stop="20261214150000 +0000">
     <title lang="en">Diamond Spectacular</title>
     <desc lang="en">Continuing the extravaganza celebrating the timeless beauty of Diamonds. Join us as we view at least 60 truly dazzling designs, ranging from subtle to breathtaking and classic to contemporary.</desc>
-  </programme>
-  <programme channel="QVCExtra.uk" start="20261214140000 +0000" stop="20261214150000 +0000">
-    <title lang="en">Best of QVC Extra</title>
-    <desc lang="en">All the highlights and star products.</desc>
   </programme>
   <programme channel="QVCExtra.uk" start="20261214150000 +0000" stop="20261214160000 +0000">
     <title lang="en">Get it or Regret it</title>
@@ -187619,11 +187636,7 @@
     <title lang="en">Kuhn Rikon/Curtis Stone Kitchen</title>
     <desc lang="en">Discover clever kitchen essentials with Kuhn Rikon, and explore Curtis Stone's cookware and tools to make cooking a joy.</desc>
   </programme>
-  <programme channel="QVCExtra.uk" start="20261214180000 +0000" stop="20261214190000 +0000">
-    <title lang="en">Andi Peters' Food Fest</title>
-    <desc lang="en">Enjoy sumptuous and tasty delights from an array of our most-loved food brands, both old favourites and new discoveries, hosted by Andi Peters and Dale Franklin.</desc>
-  </programme>
-  <programme channel="QVCExtra.uk" start="20261214190000 +0000" stop="20261214200000 +0000">
+  <programme channel="QVCExtra.uk" start="20261214180000 +0000" stop="20261214200000 +0000">
     <title lang="en">Andi Peters' Food Fest</title>
     <desc lang="en">Enjoy sumptuous and tasty delights from an array of our most-loved food brands, both old favourites and new discoveries, hosted by Andi Peters and Dale Franklin.</desc>
   </programme>
@@ -187635,11 +187648,7 @@
     <title lang="en">Christmas Gift Ideas</title>
     <desc lang="en">Take the stress out of Christmas shopping and browse our marvellous selection of gift ideas to find the perfect present for someone special.</desc>
   </programme>
-  <programme channel="QVCExtra.uk" start="20261214220000 +0000" stop="20261214230000 +0000">
-    <title lang="en">Ruth Langsford Up-to 50% Off</title>
-    <desc lang="en">If you love Ruth Langsford fashion you won't want to miss this. We've got a host of fabulous pieces on offer with savings of up to 50%!</desc>
-  </programme>
-  <programme channel="QVCExtra.uk" start="20261214230000 +0000" stop="20261215000000 +0000">
+  <programme channel="QVCExtra.uk" start="20261214220000 +0000" stop="20261215000000 +0000">
     <title lang="en">Ruth Langsford Up-to 50% Off</title>
     <desc lang="en">If you love Ruth Langsford fashion you won't want to miss this. We've got a host of fabulous pieces on offer with savings of up to 50%!</desc>
   </programme>
@@ -188103,11 +188112,7 @@
     <title lang="en">Winter Accessories</title>
     <desc lang="en">Accent your outfits to give your trusty cold weather looks more interest, and express your individuality with an eye-catching accessory. Give your wardrobe a new lease of life this winter.</desc>
   </programme>
-  <programme channel="QVCStyle.uk" start="20261212170000 +0000" stop="20261212180000 +0000">
-    <title lang="en">Ruth Langsford Up-to 50% Off</title>
-    <desc lang="en">If you love Ruth Langsford fashion you won't want to miss this. We've got a host of fabulous pieces on offer with savings of up to 50%!</desc>
-  </programme>
-  <programme channel="QVCStyle.uk" start="20261212180000 +0000" stop="20261212190000 +0000">
+  <programme channel="QVCStyle.uk" start="20261212170000 +0000" stop="20261212190000 +0000">
     <title lang="en">Ruth Langsford Up-to 50% Off</title>
     <desc lang="en">If you love Ruth Langsford fashion you won't want to miss this. We've got a host of fabulous pieces on offer with savings of up to 50%!</desc>
   </programme>
@@ -188123,11 +188128,7 @@
     <title lang="en">Winter Accessories</title>
     <desc lang="en">Accent your outfits to give your trusty cold weather looks more interest, and express your individuality with an eye-catching accessory. Give your wardrobe a new lease of life this winter.</desc>
   </programme>
-  <programme channel="QVCStyle.uk" start="20261212220000 +0000" stop="20261212230000 +0000">
-    <title lang="en">Diamond Spectacular</title>
-    <desc lang="en">Continuing the extravaganza celebrating the timeless beauty of Diamonds. Join us as we view at least 60 truly dazzling designs, ranging from subtle to breathtaking and classic to contemporary.</desc>
-  </programme>
-  <programme channel="QVCStyle.uk" start="20261212230000 +0000" stop="20261213000000 +0000">
+  <programme channel="QVCStyle.uk" start="20261212220000 +0000" stop="20261213000000 +0000">
     <title lang="en">Diamond Spectacular</title>
     <desc lang="en">Continuing the extravaganza celebrating the timeless beauty of Diamonds. Join us as we view at least 60 truly dazzling designs, ranging from subtle to breathtaking and classic to contemporary.</desc>
   </programme>
@@ -188164,8 +188165,8 @@
     <desc lang="en">Diamonique is the finest simulated diamond in the world. In this show we present a range of rings, earrings and pendants to help you find the perfect present for a loved one - or a treat for yourself!</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261213080000 +0000" stop="20261213090000 +0000">
-    <title lang="en">Fashion on Friday</title>
-    <desc lang="en">Showcasing great colours, quality fabrics, exciting shapes and free fashion advice. Our ranges are made for real women who demand good quality, realistic prices and clothes that look and feel great!</desc>
+    <title lang="en">Fashion on Friday with Julia</title>
+    <desc lang="en">Offering great colours, quality fabrics and exciting fashion designs for every woman. Treat yourself and go shopping with Julia Roberts!</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">JDY Fashion</title>
@@ -188184,8 +188185,8 @@
     <desc lang="en">Discover on-trend yet timeless pieces from Denim &amp; Co., perfect for any woman who wants to look fabulous and feel confident about the value she receives.</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261213130000 +0000" stop="20261213140000 +0000">
-    <title lang="en">Fashion on Friday</title>
-    <desc lang="en">Showcasing great colours, quality fabrics, exciting shapes and free fashion advice. Our ranges are made for real women who demand good quality, realistic prices and clothes that look and feel great!</desc>
+    <title lang="en">Fashion on Friday with Julia</title>
+    <desc lang="en">Offering great colours, quality fabrics and exciting fashion designs for every woman. Treat yourself and go shopping with Julia Roberts!</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261213140000 +0000" stop="20261213150000 +0000">
     <title lang="en">Ruth Langsford Fashion Sale</title>
@@ -188248,8 +188249,8 @@
     <desc lang="en">Diamonique is the finest simulated diamond in the world. In this show we present a range of rings, earrings and pendants to help you find the perfect present for a loved one - or a treat for yourself!</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261214050000 +0000" stop="20261214060000 +0000">
-    <title lang="en">Fashion on Friday</title>
-    <desc lang="en">Showcasing great colours, quality fabrics, exciting shapes and free fashion advice. Our ranges are made for real women who demand good quality, realistic prices and clothes that look and feel great!</desc>
+    <title lang="en">Fashion on Friday with Julia</title>
+    <desc lang="en">Offering great colours, quality fabrics and exciting fashion designs for every woman. Treat yourself and go shopping with Julia Roberts!</desc>
   </programme>
   <programme channel="QVCStyle.uk" start="20261214060000 +0000" stop="20261214070000 +0000">
     <title lang="en">JDY Fashion</title>
@@ -188315,11 +188316,7 @@
     <title lang="en">Helene Berman London Sale</title>
     <desc lang="en">Update your wardrobe with classic, feminine fashion and accessories designs from Helene Berman plus make a saving with great sale prices!</desc>
   </programme>
-  <programme channel="QVCStyle.uk" start="20261214220000 +0000" stop="20261214230000 +0000">
-    <title lang="en">Diamond Spectacular</title>
-    <desc lang="en">Continuing the extravaganza celebrating the timeless beauty of Diamonds. Join us as we view at least 60 truly dazzling designs, ranging from subtle to breathtaking and classic to contemporary.</desc>
-  </programme>
-  <programme channel="QVCStyle.uk" start="20261214230000 +0000" stop="20261215000000 +0000">
+  <programme channel="QVCStyle.uk" start="20261214220000 +0000" stop="20261215000000 +0000">
     <title lang="en">Diamond Spectacular</title>
     <desc lang="en">Continuing the extravaganza celebrating the timeless beauty of Diamonds. Join us as we view at least 60 truly dazzling designs, ranging from subtle to breathtaking and classic to contemporary.</desc>
   </programme>
@@ -215900,8 +215897,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Mae'n ddiwrnod hyfryd o aeaf yn y nen a phawb wrth eu bodd! It's a cold winter's day and everyone is happy.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a71cbe1d-66f0-4d70-8f0b-bf9c5603f5a4/cover"/>
-    <episode-num system="xmltv_ns">0.15.0</episode-num>
-    <episode-num system="onscreen">S1E16</episode-num>
+    <episode-num system="xmltv_ns">0.16.0</episode-num>
+    <episode-num system="onscreen">S1E17</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261218061000 +0000" stop="20261218062500 +0000">
     <title lang="en">Pablo</title>
@@ -216149,7 +216146,7 @@
   </programme>
   <programme channel="S4C.uk" start="20261218140500 +0000" stop="20261218150000 +0000">
     <title lang="en">New: Prynhawn Da</title>
-    <desc lang="en">Cyfres gylchgrawn gydag eitemau am lyfrau, coginio, ffasiwn a chyngor am bopeth o addurno'ch cartref i ffilm da!. Magazine series including features on fashion, style, antiques and cookery.</desc>
+    <desc lang="en">Cawn gwmni Nerys yn y stiwdio gyda'i ryseitiau blasus ar gyfer y Nadolig, a chawn awgrymiadau am ffilmiau i'w gwylio dros yr wyl. We'll discuss films to watch over the festive period.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/92ca1d46-7a69-4bf3-893b-c102998e9394/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2025.187.0</episode-num>
