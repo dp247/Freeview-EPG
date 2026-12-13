@@ -19206,9 +19206,6 @@
     <title lang="en">This is BBC Four</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
   </programme>
-  <programme channel="BBCFourHD.uk" start="20261214053000 +0000" stop="20261214113000 +0000">
-    <title lang="en">..programmes start at 7.00pm</title>
-  </programme>
   <programme channel="BBCFourHD.uk" start="20261214113000 +0000" stop="20261214173000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -19720,9 +19717,9 @@
   <programme channel="BBCNews.uk" start="20261213013000 +0000" stop="20261213020000 +0000">
     <title lang="en">Political Thinking with Nick Robinson: Andy Burnham</title>
     <desc lang="en">The prime minister reflects on his first months in office, and sets out his vision for Britain in 2036.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9723c249-4ffd-44f3-a939-853d3c5f7035/cover"/>
-    <episode-num system="xmltv_ns">2.16.0</episode-num>
-    <episode-num system="onscreen">S3E17</episode-num>
+    <icon src="https://images.metadata.sky.com/pd-image/b0b186ba-697d-4a7d-beac-de29e3143917/cover"/>
+    <episode-num system="xmltv_ns">2.24.0</episode-num>
+    <episode-num system="onscreen">S3E25</episode-num>
   </programme>
   <programme channel="BBCNews.uk" start="20261213020000 +0000" stop="20261213023000 +0000">
     <title lang="en">BBC News</title>
@@ -19772,9 +19769,9 @@
   <programme channel="BBCNews.uk" start="20261213063000 +0000" stop="20261213070000 +0000">
     <title lang="en">Political Thinking with Nick Robinson: Andy Burnham</title>
     <desc lang="en">The prime minister reflects on his first months in office, and sets out his vision for Britain in 2036.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9723c249-4ffd-44f3-a939-853d3c5f7035/cover"/>
-    <episode-num system="xmltv_ns">2.16.0</episode-num>
-    <episode-num system="onscreen">S3E17</episode-num>
+    <icon src="https://images.metadata.sky.com/pd-image/b0b186ba-697d-4a7d-beac-de29e3143917/cover"/>
+    <episode-num system="xmltv_ns">2.24.0</episode-num>
+    <episode-num system="onscreen">S3E25</episode-num>
   </programme>
   <programme channel="BBCNews.uk" start="20261213070000 +0000" stop="20261213073000 +0000">
     <title lang="en">Signed: BBC News</title>
@@ -19798,7 +19795,7 @@
   </programme>
   <programme channel="BBCNews.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -21484,7 +21481,7 @@
   </programme>
   <programme channel="BBCOneChannelIslands.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -22448,7 +22445,7 @@
   </programme>
   <programme channel="BBCOneEast.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -23414,7 +23411,7 @@
   </programme>
   <programme channel="BBCOneEastMidlands.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -24380,7 +24377,7 @@
   </programme>
   <programme channel="BBCOneLondonHD.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -25346,7 +25343,7 @@
   </programme>
   <programme channel="BBCOneNorthEastCumbria.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -26312,7 +26309,7 @@
   </programme>
   <programme channel="BBCOneNorthWest.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -27278,7 +27275,7 @@
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -28252,7 +28249,7 @@
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -29259,7 +29256,7 @@
   </programme>
   <programme channel="BBCOneSouth.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -30223,7 +30220,7 @@
   </programme>
   <programme channel="BBCOneSouthEast.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -31189,7 +31186,7 @@
   </programme>
   <programme channel="BBCOneSouthWest.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -32153,7 +32150,7 @@
   </programme>
   <programme channel="BBCOneWalesHD.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -33149,7 +33146,7 @@
   </programme>
   <programme channel="BBCOneWest.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -34113,7 +34110,7 @@
   </programme>
   <programme channel="BBCOneWestMidlands.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -35079,7 +35076,7 @@
   </programme>
   <programme channel="BBCOneYorksLincs.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -36045,7 +36042,7 @@
   </programme>
   <programme channel="BBCOneYorkshire.uk" start="20261213090000 +0000" stop="20261213100000 +0000">
     <title lang="en">Sunday with Laura Kuenssberg</title>
-    <desc lang="en">The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.</desc>
+    <desc lang="en">Laura interviews housing secretary Angela Rayner, shadow housing secretary Katie Lam, Israeli president Isaac Herzog and BBC director general Matt Brittin.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e82d6e70-d705-4ade-9113-e7d64604ca11/cover"/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
     <episode-num system="onscreen">S2026E44</episode-num>
@@ -37476,7 +37473,7 @@
   </programme>
   <programme channel="BBCR1.uk" start="20261213070000 +0000" stop="20261213103000 +0000">
     <title lang="en">Radio 1 Weekend Breakfast</title>
-    <desc lang="en">Radio 1's weekend wake-up.</desc>
+    <desc lang="en">Joel talks festive-free will, and listeners share their 2026 highlights! Produced in Salford by BBC Audio for BBC Radio 1.</desc>
   </programme>
   <programme channel="BBCR1.uk" start="20261213103000 +0000" stop="20261213103200 +0000">
     <title lang="en">Radio 1 News</title>
@@ -40532,7 +40529,7 @@
   </programme>
   <programme channel="BBCR4FM.uk" start="20261213071000 +0000" stop="20261213075600 +0000">
     <title lang="en">Sunday</title>
-    <desc lang="en">A look at the ethical and religious issues of the week.</desc>
+    <desc lang="en">Emily Buchanan takes a  look at the ethical and religious issues of the week.</desc>
   </programme>
   <programme channel="BBCR4FM.uk" start="20261213075600 +0000" stop="20261213080000 +0000">
     <title lang="en">The Radio 4 Appeal</title>
@@ -41636,7 +41633,7 @@
   </programme>
   <programme channel="BBCR4LW.uk" start="20261213071000 +0000" stop="20261213075600 +0000">
     <title lang="en">Sunday</title>
-    <desc lang="en">A look at the ethical and religious issues of the week.</desc>
+    <desc lang="en">Emily Buchanan takes a  look at the ethical and religious issues of the week.</desc>
   </programme>
   <programme channel="BBCR4LW.uk" start="20261213075600 +0000" stop="20261213080000 +0000">
     <title lang="en">The Radio 4 Appeal</title>
@@ -45397,7 +45394,7 @@
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20261215180000 +0000" stop="20261215220000 +0000">
     <title lang="en">Stephen Brown</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f0kblz.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gplynx.jpg"/>
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20261215220000 +0000" stop="20261216010000 +0000">
     <title lang="en">The Late Show</title>
@@ -45420,7 +45417,7 @@
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20261216180000 +0000" stop="20261216210000 +0000">
     <title lang="en">Stephen Brown</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f0kblz.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gplynx.jpg"/>
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20261216210000 +0000" stop="20261216220000 +0000">
     <title lang="en">Kathy Caton</title>
@@ -46168,7 +46165,7 @@
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261216180000 +0000" stop="20261216190000 +0000">
     <title lang="en">The Barrow Social</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pqmnk7.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p0yr3d.jpg"/>
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">BBC Radio Cumbria Sport</title>
@@ -46948,11 +46945,11 @@
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261215180000 +0000" stop="20261215190000 +0000">
     <title lang="en">Sportscene at Six</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdpg6.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0nkksvv.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Deke Hardman</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf7wb.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261215220000 +0000" stop="20261216010000 +0000">
     <title lang="en">The Late Show</title>
@@ -46975,11 +46972,11 @@
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261216180000 +0000" stop="20261216190000 +0000">
     <title lang="en">Sportscene at Six</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdpg6.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0nkksvv.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">Deke Hardman</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf7wb.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261216220000 +0000" stop="20261217010000 +0000">
     <title lang="en">The Late Show</title>
@@ -47002,7 +46999,7 @@
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261217180000 +0000" stop="20261217190000 +0000">
     <title lang="en">Sportscene at Six</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdpg6.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0nkksvv.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261217190000 +0000" stop="20261217200000 +0000">
     <title lang="en">Upload</title>
@@ -47032,7 +47029,7 @@
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261218180000 +0000" stop="20261218190000 +0000">
     <title lang="en">Sportscene at Six</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdpg6.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0nkksvv.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261218190000 +0000" stop="20261218220000 +0000">
     <title lang="en">Letitia George</title>
@@ -48593,7 +48590,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Bek Homer</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5h30.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gt0669.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261215220000 +0000" stop="20261216010000 +0000">
     <title lang="en">The Late Show</title>
@@ -48974,7 +48971,7 @@
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261215180000 +0000" stop="20261215220000 +0000">
     <title lang="en">Stephen Brown</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f0kblz.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gplynx.jpg"/>
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261215220000 +0000" stop="20261216010000 +0000">
     <title lang="en">The Late Show</title>
@@ -48998,7 +48995,7 @@
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261216180000 +0000" stop="20261216210000 +0000">
     <title lang="en">Stephen Brown</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f0kblz.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gplynx.jpg"/>
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261216210000 +0000" stop="20261216220000 +0000">
     <title lang="en">Kathy Caton</title>
@@ -49073,7 +49070,7 @@
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261219100000 +0000" stop="20261219140000 +0000">
     <title lang="en">Stephen Brown</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f0kblz.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gplynx.jpg"/>
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261219140000 +0000" stop="20261219180000 +0000">
     <title lang="en">The Sports Hub</title>
@@ -49637,7 +49634,7 @@
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Deke Hardman</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf7wb.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261215220000 +0000" stop="20261216010000 +0000">
     <title lang="en">The Late Show</title>
@@ -49664,7 +49661,7 @@
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">Deke Hardman</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf7wb.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261216220000 +0000" stop="20261217010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50059,7 +50056,7 @@
   </programme>
   <programme channel="BBCRadioLondon.uk" start="20261213060000 +0000" stop="20261213100000 +0000">
     <title lang="en">Inspirit with Jumoké Fashola</title>
-    <desc lang="en">Debating the week's big religious, moral and ethical issues.</desc>
+    <desc lang="en">Dr Ali Qadir on mysticism, Wura Sanusi on Itoju &amp; Canon Precentor Kathryn Fleming.</desc>
   </programme>
   <programme channel="BBCRadioLondon.uk" start="20261213100000 +0000" stop="20261213140000 +0000">
     <title lang="en">Robert Elms</title>
@@ -50657,7 +50654,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261213100000 +0000" stop="20261213130000 +0000">
     <title lang="en">Kelly Scott</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gff7bk.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dg9x0m.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261213130000 +0000" stop="20261213160000 +0000">
     <title lang="en">Total Sport</title>
@@ -50815,7 +50812,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261219100000 +0000" stop="20261219113000 +0000">
     <title lang="en">Kelly Scott</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gff7bk.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dg9x0m.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261219113000 +0000" stop="20261219145000 +0000">
     <title lang="en">Total Sport</title>
@@ -51304,7 +51301,7 @@
   </programme>
   <programme channel="BBCRadioNottingham.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Deke Hardman</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf7wb.jpg"/>
   </programme>
   <programme channel="BBCRadioNottingham.uk" start="20261215220000 +0000" stop="20261216010000 +0000">
     <title lang="en">The Late Show</title>
@@ -51331,7 +51328,7 @@
   </programme>
   <programme channel="BBCRadioNottingham.uk" start="20261216190000 +0000" stop="20261216220000 +0000">
     <title lang="en">Deke Hardman</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf7wb.jpg"/>
   </programme>
   <programme channel="BBCRadioNottingham.uk" start="20261216220000 +0000" stop="20261217010000 +0000">
     <title lang="en">The Late Show</title>
@@ -52266,7 +52263,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261215180000 +0000" stop="20261215220000 +0000">
     <title lang="en">Stephen Brown</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f0kblz.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gplynx.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261215220000 +0000" stop="20261216010000 +0000">
     <title lang="en">The Late Show</title>
@@ -52289,7 +52286,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261216180000 +0000" stop="20261216210000 +0000">
     <title lang="en">Stephen Brown</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f0kblz.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gplynx.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261216210000 +0000" stop="20261216223000 +0000">
     <title lang="en">Kathy Caton</title>
@@ -52362,7 +52359,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261219100000 +0000" stop="20261219140000 +0000">
     <title lang="en">Stephen Brown</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0f0kblz.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gplynx.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261219140000 +0000" stop="20261219180000 +0000">
     <title lang="en">Total Sport</title>
@@ -52671,7 +52668,7 @@
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261214060000 +0000" stop="20261214100000 +0000">
     <title lang="en">Andy Collins</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwvdq.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwmjk.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261214100000 +0000" stop="20261214140000 +0000">
     <title lang="en">The JVS Show</title>
@@ -52700,7 +52697,7 @@
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261215060000 +0000" stop="20261215100000 +0000">
     <title lang="en">Andy Collins</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwvdq.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwmjk.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261215100000 +0000" stop="20261215140000 +0000">
     <title lang="en">The JVS Show</title>
@@ -52725,7 +52722,7 @@
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261216060000 +0000" stop="20261216100000 +0000">
     <title lang="en">Andy Collins</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwvdq.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwmjk.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261216100000 +0000" stop="20261216140000 +0000">
     <title lang="en">The JVS Show</title>
@@ -52750,7 +52747,7 @@
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261217060000 +0000" stop="20261217100000 +0000">
     <title lang="en">Andy Collins</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwvdq.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwmjk.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261217100000 +0000" stop="20261217140000 +0000">
     <title lang="en">The JVS Show</title>
@@ -52778,7 +52775,7 @@
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261218060000 +0000" stop="20261218100000 +0000">
     <title lang="en">Andy Collins</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwvdq.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0dwwmjk.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261218100000 +0000" stop="20261218140000 +0000">
     <title lang="en">The JVS Show</title>
@@ -52918,7 +52915,7 @@
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261215190000 +0000" stop="20261215220000 +0000">
     <title lang="en">Bek Homer</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5h30.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gt0669.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261215220000 +0000" stop="20261216010000 +0000">
     <title lang="en">The Late Show</title>
@@ -52994,7 +52991,7 @@
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261218100000 +0000" stop="20261218140000 +0000">
     <title lang="en">Bek Homer</title>
-    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5h30.jpg"/>
+    <icon src="https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gt0669.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261218140000 +0000" stop="20261218180000 +0000">
     <title lang="en">Toby Foster</title>
@@ -53936,9 +53933,6 @@
     <title lang="en">This is BBC Three</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
   </programme>
-  <programme channel="BBCThreeHD.uk" start="20261214053000 +0000" stop="20261214113000 +0000">
-    <title lang="en">..programmes start at 7.00pm</title>
-  </programme>
   <programme channel="BBCThreeHD.uk" start="20261214113000 +0000" stop="20261214173000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -54601,9 +54595,9 @@
   <programme channel="BBCTwoHD.uk" start="20261213103000 +0000" stop="20261213110000 +0000">
     <title lang="en">Andy Burnham: Political...</title>
     <desc lang="en">...Thinking with Nick Robinson. The prime minister reflects on his first months in office, and sets out his vision for Britain in 2036.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9723c249-4ffd-44f3-a939-853d3c5f7035/cover"/>
-    <episode-num system="xmltv_ns">2.16.0</episode-num>
-    <episode-num system="onscreen">S3E17</episode-num>
+    <icon src="https://images.metadata.sky.com/pd-image/b0b186ba-697d-4a7d-beac-de29e3143917/cover"/>
+    <episode-num system="xmltv_ns">2.24.0</episode-num>
+    <episode-num system="onscreen">S3E25</episode-num>
   </programme>
   <programme channel="BBCTwoHD.uk" start="20261213110000 +0000" stop="20261213113000 +0000">
     <title lang="en">The Great Food Guys' Christmas Special</title>
@@ -55629,9 +55623,9 @@
   <programme channel="BBCTwoNorthernIreland.uk" start="20261213103000 +0000" stop="20261213110000 +0000">
     <title lang="en">Andy Burnham: Political...</title>
     <desc lang="en">...Thinking with Nick Robinson. The prime minister reflects on his first months in office, and sets out his vision for Britain in 2036.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9723c249-4ffd-44f3-a939-853d3c5f7035/cover"/>
-    <episode-num system="xmltv_ns">2.16.0</episode-num>
-    <episode-num system="onscreen">S3E17</episode-num>
+    <icon src="https://images.metadata.sky.com/pd-image/b0b186ba-697d-4a7d-beac-de29e3143917/cover"/>
+    <episode-num system="xmltv_ns">2.24.0</episode-num>
+    <episode-num system="onscreen">S3E25</episode-num>
   </programme>
   <programme channel="BBCTwoNorthernIreland.uk" start="20261213110000 +0000" stop="20261213113000 +0000">
     <title lang="en">The Great Food Guys' Christmas Special</title>
@@ -55664,8 +55658,8 @@
     <title lang="en">Suzie Lee's Great Food Made Simple</title>
     <desc lang="en">Suzie makes lemon meringue pie - her way!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8c279426-38ae-47b7-91fb-48513f356e2c/cover"/>
-    <episode-num system="xmltv_ns">0.6.0</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
+    <episode-num system="xmltv_ns">0.5.0</episode-num>
+    <episode-num system="onscreen">S1E6</episode-num>
   </programme>
   <programme channel="BBCTwoNorthernIreland.uk" start="20261213165500 +0000" stop="20261213172500 +0000">
     <title lang="en">Paula McIntyre's Hamely Kitchen</title>
@@ -56669,9 +56663,9 @@
   <programme channel="BBCTwoWales.uk" start="20261213103000 +0000" stop="20261213110000 +0000">
     <title lang="en">Andy Burnham: Political...</title>
     <desc lang="en">...Thinking with Nick Robinson. The prime minister reflects on his first months in office, and sets out his vision for Britain in 2036.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9723c249-4ffd-44f3-a939-853d3c5f7035/cover"/>
-    <episode-num system="xmltv_ns">2.16.0</episode-num>
-    <episode-num system="onscreen">S3E17</episode-num>
+    <icon src="https://images.metadata.sky.com/pd-image/b0b186ba-697d-4a7d-beac-de29e3143917/cover"/>
+    <episode-num system="xmltv_ns">2.24.0</episode-num>
+    <episode-num system="onscreen">S3E25</episode-num>
   </programme>
   <programme channel="BBCTwoWales.uk" start="20261213110000 +0000" stop="20261213113000 +0000">
     <title lang="en">The Great Food Guys' Christmas Special</title>
@@ -57747,7 +57741,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261213060600 +0000" stop="20261213070000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">Serbia will observe three days of mourning for the victims of the explosion at a munitions factory.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261213070000 +0000" stop="20261213070600 +0000">
     <title lang="en">BBC News</title>
@@ -57755,7 +57749,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261213070600 +0000" stop="20261213080000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">Three days of mourning begin after Serbia factory blast kills 11 and injures nearly 1,800.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261213080000 +0000" stop="20261213080600 +0000">
     <title lang="en">BBC News</title>
@@ -57763,7 +57757,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261213080600 +0000" stop="20261213090000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">Serbia mourns 11 killed and 1,800 injured in a munitions factory blast near Belgrade.</desc>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261213090000 +0000" stop="20261213090600 +0000">
     <title lang="en">BBC News</title>
@@ -62883,9 +62877,6 @@
     <episode-num system="xmltv_ns">0.9.0</episode-num>
     <episode-num system="onscreen">S1E10</episode-num>
   </programme>
-  <programme channel="CBBC.uk" start="20261213185800 +0000" stop="20261214005800 +0000">
-    <title lang="en">.programmes start at 7.00am</title>
-  </programme>
   <programme channel="CBBC.uk" start="20261214005800 +0000" stop="20261214052959 +0000">
     <title lang="en">.programmes start at 7.00am</title>
   </programme>
@@ -65250,9 +65241,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/7d6e8b59-bf3a-4875-bee1-4bd74a8afd29/cover"/>
     <episode-num system="xmltv_ns">2017.64.0</episode-num>
     <episode-num system="onscreen">S2018E65</episode-num>
-  </programme>
-  <programme channel="CBeebies.uk" start="20261213185800 +0000" stop="20261214005800 +0000">
-    <title lang="en">..programmes start at 6.00am</title>
   </programme>
   <programme channel="CBeebies.uk" start="20261214005800 +0000" stop="20261214052959 +0000">
     <title lang="en">..programmes start at 6.00am</title>
@@ -68761,7 +68749,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261216230006 +0000" stop="20261217000002 +0000">
     <title lang="en">Let Me Tell You A Story S2_2024_0_3_The</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Beneath Sembawang's quiet streets lie stories of empire. From the 1930s to the 1970s, it was home to Britain's largest naval base in Asia - once among the most powerful outposts in the world.</desc>
     <icon src="http://img.freeviewplay.net/e494aef25aaeafe2a01fd34aa66938ec8?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217000002 +0000" stop="20261217010003 +0000">
@@ -68771,12 +68759,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217010003 +0000" stop="20261217020001 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">Digital nomad enclaves in China's rural heartlands are attracting young professionals from across the country. Chinese youths are also giving up prestigious big-city jobs to become new farmers and rur</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217020001 +0000" stop="20261217040002 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">From reinventing the cafe scene, to opening up luxury retreats, and rejuvenating heritage crafts. More Chinese youth are returning to the countryside and injecting much-needed vibrancy into rural econ</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217040002 +0000" stop="20261217050002 +0000">
@@ -68786,7 +68774,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217050002 +0000" stop="20261217060000 +0000">
     <title lang="en">Let Me Tell You A Story S2_2024_0_3_The</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Beneath Sembawang's quiet streets lie stories of empire. From the 1930s to the 1970s, it was home to Britain's largest naval base in Asia - once among the most powerful outposts in the world.</desc>
     <icon src="http://img.freeviewplay.net/e494aef25aaeafe2a01fd34aa66938ec8?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217060000 +0000" stop="20261217070002 +0000">
@@ -68796,12 +68784,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217070002 +0000" stop="20261217080001 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">Digital nomad enclaves in China's rural heartlands are attracting young professionals from across the country. Chinese youths are also giving up prestigious big-city jobs to become new farmers and rur</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217080001 +0000" stop="20261217100000 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">From reinventing the cafe scene, to opening up luxury retreats, and rejuvenating heritage crafts. More Chinese youth are returning to the countryside and injecting much-needed vibrancy into rural econ</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217100000 +0000" stop="20261217110006 +0000">
@@ -68811,7 +68799,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217110006 +0000" stop="20261217120002 +0000">
     <title lang="en">Let Me Tell You A Story S2_2024_0_3_The</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Beneath Sembawang's quiet streets lie stories of empire. From the 1930s to the 1970s, it was home to Britain's largest naval base in Asia - once among the most powerful outposts in the world.</desc>
     <icon src="http://img.freeviewplay.net/e494aef25aaeafe2a01fd34aa66938ec8?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217120002 +0000" stop="20261217130003 +0000">
@@ -68821,12 +68809,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217130003 +0000" stop="20261217140001 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">Digital nomad enclaves in China's rural heartlands are attracting young professionals from across the country. Chinese youths are also giving up prestigious big-city jobs to become new farmers and rur</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217140001 +0000" stop="20261217160002 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">From reinventing the cafe scene, to opening up luxury retreats, and rejuvenating heritage crafts. More Chinese youth are returning to the countryside and injecting much-needed vibrancy into rural econ</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217160002 +0000" stop="20261217170002 +0000">
@@ -68836,7 +68824,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217170002 +0000" stop="20261217180000 +0000">
     <title lang="en">Let Me Tell You A Story S2_2024_0_3_The</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Beneath Sembawang's quiet streets lie stories of empire. From the 1930s to the 1970s, it was home to Britain's largest naval base in Asia - once among the most powerful outposts in the world.</desc>
     <icon src="http://img.freeviewplay.net/e494aef25aaeafe2a01fd34aa66938ec8?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217180000 +0000" stop="20261217190002 +0000">
@@ -68846,12 +68834,12 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261217190002 +0000" stop="20261217200001 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">Digital nomad enclaves in China's rural heartlands are attracting young professionals from across the country. Chinese youths are also giving up prestigious big-city jobs to become new farmers and rur</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217200001 +0000" stop="20261217220000 +0000">
     <title lang="en">Young And Rural In China</title>
-    <desc lang="en">Youths in China are ditching prestigious jobs in the city and moving to remote villages, transforming the country's vast hinterlands. Why is this happening? And how is it changing the rural social lan</desc>
+    <desc lang="en">From reinventing the cafe scene, to opening up luxury retreats, and rejuvenating heritage crafts. More Chinese youth are returning to the countryside and injecting much-needed vibrancy into rural econ</desc>
     <icon src="http://img.freeviewplay.net/eb053c25e9b4c5555843494c7c6174325?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261217220000 +0000" stop="20261217230001 +0000">
@@ -68974,10 +68962,15 @@
     <desc lang="en">11 months ago, Chris came up with an ambitious idea of constructing a floating farm at sea. Now it's make or break time - in 30 days, he has to get it up and running.</desc>
     <icon src="http://img.freeviewplay.net/e36672e2c830d99484cc2472f2a6cf51a?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261218220000 +0000" stop="20261219000000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20261218220000 +0000" stop="20261218230006 +0000">
+    <title lang="en">East Asia Tonight 2026/2027 - Fri 18/12/</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/ecfd3b3197aaa6bf53248f37904d5728a?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261218230006 +0000" stop="20261219000002 +0000">
+    <title lang="en">No Screen, No Life? - Did The Detox Work</title>
+    <desc lang="en">No further information...</desc>
+    <icon src="http://img.freeviewplay.net/eaf78d2239ba43a986abdaee5f938bcb9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261219000000 +0000" stop="20261219020000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
@@ -68986,17 +68979,17 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261219020000 +0000" stop="20261219040000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">From street food to smart tech, traditions to trending lifestyles, Singapore Hour is your ultimate insider's guide to travel, work, and play in the Lion City.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261219040000 +0000" stop="20261219060000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Aaron Mossadeg, a love-wary actor and commitment-phobe, explores what delays love, marriage and parenthood in Singapore and Asia, seeking answers and solutions from around the world.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261219060000 +0000" stop="20261219080000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Aaron Mossadeg, a love-wary actor and commitment-phobe, explores what delays love, marriage and parenthood in Singapore and Asia, seeking answers and solutions from around the world.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261219080000 +0000" stop="20261219100000 +0000">
@@ -69016,17 +69009,17 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261219140000 +0000" stop="20261219160000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">From street food to smart tech, traditions to trending lifestyles, Singapore Hour is your ultimate insider's guide to travel, work, and play in the Lion City.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261219160000 +0000" stop="20261219180000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Aaron Mossadeg, a love-wary actor and commitment-phobe, explores what delays love, marriage and parenthood in Singapore and Asia, seeking answers and solutions from around the world.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261219180000 +0000" stop="20261219200000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Aaron Mossadeg, a love-wary actor and commitment-phobe, explores what delays love, marriage and parenthood in Singapore and Asia, seeking answers and solutions from around the world.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261219200000 +0000" stop="20261219220000 +0000">
@@ -72005,7 +71998,11 @@
     <title lang="en">Tom Watts</title>
     <desc lang="en">Tom Watts has the biggest hits from the world's hottest artists, wherever you are! | @CapitalOfficial</desc>
   </programme>
-  <programme channel="CapitalRadio.uk" start="20261213220000 +0000" stop="20261214010000 +0000">
+  <programme channel="CapitalRadio.uk" start="20261213220000 +0000" stop="20261214000000 +0000">
+    <title lang="en">Nicola Lashley</title>
+    <desc lang="en">Nicola's bringing you all the chat and biggest tunes | @CapitalOfficial</desc>
+  </programme>
+  <programme channel="CapitalRadio.uk" start="20261214000000 +0000" stop="20261214010000 +0000">
     <title lang="en">Nada Allali</title>
     <desc lang="en">Nada has the biggest hits from the world's hottest artists, wherever you are! | @CapitalOfficial</desc>
   </programme>
@@ -72042,8 +72039,8 @@
     <desc lang="en">Sonny's here with your late-night soundtrack, bringing you the biggest hits and lots of laughs | @CapitalOfficial</desc>
   </programme>
   <programme channel="CapitalRadio.uk" start="20261215010000 +0000" stop="20261215040000 +0000">
-    <title lang="en">Lee Juggurnauth</title>
-    <desc lang="en">Lee Juggurnauth has the biggest hits from the world's hottest artists, wherever you are! | @CapitalOfficial</desc>
+    <title lang="en">Nicola Lashley</title>
+    <desc lang="en">Nicola's bringing you all the chat and biggest tunes to get you through the night | @CapitalOfficial</desc>
   </programme>
   <programme channel="CapitalRadio.uk" start="20261215040000 +0000" stop="20261215060000 +0000">
     <title lang="en">Joe Hollywood</title>
@@ -72074,8 +72071,8 @@
     <desc lang="en">Sonny's here with your late-night soundtrack, bringing you the biggest hits and lots of laughs | @CapitalOfficial</desc>
   </programme>
   <programme channel="CapitalRadio.uk" start="20261216010000 +0000" stop="20261216040000 +0000">
-    <title lang="en">Tom Watts</title>
-    <desc lang="en">Tom Watts has the biggest hits from the world's hottest artists, wherever you are! | @CapitalOfficial</desc>
+    <title lang="en">Nicola Lashley</title>
+    <desc lang="en">Nicola's bringing you all the chat and biggest tunes to get you through the night | @CapitalOfficial</desc>
   </programme>
   <programme channel="CapitalRadio.uk" start="20261216040000 +0000" stop="20261216060000 +0000">
     <title lang="en">Joe Hollywood</title>
@@ -94956,8 +94953,8 @@
     <desc lang="en">Dan Walker brings you an hour of the biggest classical hits from the Classic FM Hall of Fame - the annual Top 300 chart voted for by you.</desc>
   </programme>
   <programme channel="ClassicFM.uk" start="20261216100000 +0000" stop="20261216130000 +0000">
-    <title lang="en">Aled Jones</title>
-    <desc lang="en">Aled Jones presents three hours of the best classical music from late morning to lunchtime.</desc>
+    <title lang="en">Tim Lihoreau</title>
+    <desc lang="en">Tim presents presents three hours of the best classical music from late morning to lunchtime.</desc>
   </programme>
   <programme channel="ClassicFM.uk" start="20261216130000 +0000" stop="20261216140000 +0000">
     <title lang="en">Classic FM Requests</title>
@@ -94996,8 +94993,8 @@
     <desc lang="en">Dan Walker brings you an hour of the biggest classical hits from the Classic FM Hall of Fame - the annual Top 300 chart voted for by you.</desc>
   </programme>
   <programme channel="ClassicFM.uk" start="20261217100000 +0000" stop="20261217130000 +0000">
-    <title lang="en">Aled Jones</title>
-    <desc lang="en">Aled Jones presents three hours of the best classical music from late morning to lunchtime.</desc>
+    <title lang="en">Tim Lihoreau</title>
+    <desc lang="en">Tim presents three hours of the best classical music from late morning to lunchtime.</desc>
   </programme>
   <programme channel="ClassicFM.uk" start="20261217130000 +0000" stop="20261217140000 +0000">
     <title lang="en">Classic FM Requests</title>
@@ -95036,16 +95033,16 @@
     <desc lang="en">Dan Walker brings you an hour of the biggest classical hits from the Classic FM Hall of Fame - the annual Top 300 chart voted for by you.</desc>
   </programme>
   <programme channel="ClassicFM.uk" start="20261218100000 +0000" stop="20261218130000 +0000">
-    <title lang="en">Aled Jones</title>
-    <desc lang="en">Aled Jones presents three hours of the best classical music from late morning to lunchtime.</desc>
+    <title lang="en">Tim Lihoreau</title>
+    <desc lang="en">Tim presents three hours of the best classical music from late morning to lunchtime.</desc>
   </programme>
   <programme channel="ClassicFM.uk" start="20261218130000 +0000" stop="20261218140000 +0000">
     <title lang="en">Classic FM Requests</title>
-    <desc lang="en">Join Anne-Marie Minhall for an hour of your requests, followed by two more hours of the very best classical music.</desc>
+    <desc lang="en">Join Hannah Scott-Joynt for an hour of your requests, followed by two more hours of the very best classical music.</desc>
   </programme>
   <programme channel="ClassicFM.uk" start="20261218140000 +0000" stop="20261218160000 +0000">
-    <title lang="en">Anne-Marie Minhall</title>
-    <desc lang="en">Anne-Marie Minhall presents her own selection of classical music favourites, including the Hall of Fame 3 at 3 - three pieces of music from the Classic FM Hall of Fame chart.</desc>
+    <title lang="en">Hannah Scott-Joynt</title>
+    <desc lang="en">Hannah Scott-Joynt presents her own selection of classical music favourites, including the Hall of Fame 3 at 3 - three pieces of music from the Classic FM Hall of Fame chart.</desc>
   </programme>
   <programme channel="ClassicFM.uk" start="20261218160000 +0000" stop="20261218180000 +0000">
     <title lang="en">Margherita Taylor</title>
@@ -216432,7 +216429,7 @@
   </programme>
   <programme channel="STVCentral.uk" start="20261213070000 +0000" stop="20261213092500 +0000">
     <title lang="en">James Martin's Saturday Morning at Christmas</title>
-    <desc lang="en">James is joined by Coleen Nolan and her son Shane, while chefs Ed Baines, David Taylor and Stephen Terry also join in the festive fun</desc>
+    <desc lang="en">Christmas is just round the corner and James is busy in the kitchen with Coleen and Shane Nolan. New chefs to the show Ed Baines and David Taylor also join James and chef Stephen Terry for the early holidays fun!</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/0549fb6d-c286-5163-8bdc-eca230d00109.jpg"/>
   </programme>
   <programme channel="STVCentral.uk" start="20261213092500 +0000" stop="20261213093000 +0000">
@@ -216498,7 +216495,7 @@
   </programme>
   <programme channel="STVCentral.uk" start="20261213200000 +0000" stop="20261213203000 +0000">
     <title lang="en">Emmerdale</title>
-    <desc lang="en">Tom tries to contact Belle, while Joe does some digging and the village chat is all about the best sandwich</desc>
+    <desc lang="en">Tom tries to contact Belle. Joe does some digging. The village chat is on the best sandwich.</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/1c4067ed-bb41-523a-9c6d-f575f0a92130.jpg"/>
   </programme>
   <programme channel="STVCentral.uk" start="20261213203000 +0000" stop="20261213210000 +0000">
@@ -217235,7 +217232,7 @@
   </programme>
   <programme channel="STVCentralPlus1.uk" start="20261213080000 +0000" stop="20261213102500 +0000">
     <title lang="en">James Martin's Saturday Morning at Christmas</title>
-    <desc lang="en">James is joined by Coleen Nolan and her son Shane, while chefs Ed Baines, David Taylor and Stephen Terry also join in the festive fun</desc>
+    <desc lang="en">Christmas is just round the corner and James is busy in the kitchen with Coleen and Shane Nolan. New chefs to the show Ed Baines and David Taylor also join James and chef Stephen Terry for the early holidays fun!</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/0549fb6d-c286-5163-8bdc-eca230d00109.jpg"/>
   </programme>
   <programme channel="STVCentralPlus1.uk" start="20261213102500 +0000" stop="20261213103000 +0000">
@@ -217301,7 +217298,7 @@
   </programme>
   <programme channel="STVCentralPlus1.uk" start="20261213210000 +0000" stop="20261213213000 +0000">
     <title lang="en">Emmerdale</title>
-    <desc lang="en">Tom tries to contact Belle, while Joe does some digging and the village chat is all about the best sandwich</desc>
+    <desc lang="en">Tom tries to contact Belle. Joe does some digging. The village chat is on the best sandwich.</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/1c4067ed-bb41-523a-9c6d-f575f0a92130.jpg"/>
   </programme>
   <programme channel="STVCentralPlus1.uk" start="20261213213000 +0000" stop="20261213220000 +0000">
@@ -218018,7 +218015,7 @@
   </programme>
   <programme channel="STVNorth.uk" start="20261213070000 +0000" stop="20261213092500 +0000">
     <title lang="en">James Martin's Saturday Morning at Christmas</title>
-    <desc lang="en">James is joined by Coleen Nolan and her son Shane, while chefs Ed Baines, David Taylor and Stephen Terry also join in the festive fun</desc>
+    <desc lang="en">Christmas is just round the corner and James is busy in the kitchen with Coleen and Shane Nolan. New chefs to the show Ed Baines and David Taylor also join James and chef Stephen Terry for the early holidays fun!</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/0549fb6d-c286-5163-8bdc-eca230d00109.jpg"/>
   </programme>
   <programme channel="STVNorth.uk" start="20261213092500 +0000" stop="20261213093000 +0000">
@@ -218084,7 +218081,7 @@
   </programme>
   <programme channel="STVNorth.uk" start="20261213200000 +0000" stop="20261213203000 +0000">
     <title lang="en">Emmerdale</title>
-    <desc lang="en">Tom tries to contact Belle, while Joe does some digging and the village chat is all about the best sandwich</desc>
+    <desc lang="en">Tom tries to contact Belle. Joe does some digging. The village chat is on the best sandwich.</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/1c4067ed-bb41-523a-9c6d-f575f0a92130.jpg"/>
   </programme>
   <programme channel="STVNorth.uk" start="20261213203000 +0000" stop="20261213210000 +0000">
@@ -218821,7 +218818,7 @@
   </programme>
   <programme channel="STVNorthPlus1.uk" start="20261213080000 +0000" stop="20261213102500 +0000">
     <title lang="en">James Martin's Saturday Morning at Christmas</title>
-    <desc lang="en">James is joined by Coleen Nolan and her son Shane, while chefs Ed Baines, David Taylor and Stephen Terry also join in the festive fun</desc>
+    <desc lang="en">Christmas is just round the corner and James is busy in the kitchen with Coleen and Shane Nolan. New chefs to the show Ed Baines and David Taylor also join James and chef Stephen Terry for the early holidays fun!</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/0549fb6d-c286-5163-8bdc-eca230d00109.jpg"/>
   </programme>
   <programme channel="STVNorthPlus1.uk" start="20261213102500 +0000" stop="20261213103000 +0000">
@@ -218887,7 +218884,7 @@
   </programme>
   <programme channel="STVNorthPlus1.uk" start="20261213210000 +0000" stop="20261213213000 +0000">
     <title lang="en">Emmerdale</title>
-    <desc lang="en">Tom tries to contact Belle, while Joe does some digging and the village chat is all about the best sandwich</desc>
+    <desc lang="en">Tom tries to contact Belle. Joe does some digging. The village chat is on the best sandwich.</desc>
     <icon src="https://images.production.immediate.co.uk/remote/images.atlas.metabroadcast.com/api.pressassociation.com/content/1c4067ed-bb41-523a-9c6d-f575f0a92130.jpg"/>
   </programme>
   <programme channel="STVNorthPlus1.uk" start="20261213213000 +0000" stop="20261213220000 +0000">
