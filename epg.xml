@@ -3022,7 +3022,7 @@
   <programme channel="5.uk" start="20261221220000 +0000" stop="20261222000500 +0000">
     <title lang="en">Mrs Henderson Presents</title>
     <desc lang="en">Laura Henderson buys an old London theatre and reopens it as the Windmill, a performance hall that becomes renowned for its all-nude revues. Judi Dench, Bob Hoskins and Kelly Reilly star. (2005)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0320ad33-6bb1-48e9-8837-08f2d86e0acc/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/5a005188-f0e8-4fcf-8280-c93c454a1080/cover"/>
   </programme>
   <programme channel="5.uk" start="20261222000500 +0000" stop="20261222005500 +0000">
     <title lang="en">Secrets of Harrods at Christmas</title>
@@ -7314,7 +7314,7 @@
   <programme channel="5Plus1.uk" start="20261221230000 +0000" stop="20261222010500 +0000">
     <title lang="en">Mrs Henderson Presents</title>
     <desc lang="en">Laura Henderson buys an old London theatre and reopens it as the Windmill, a performance hall that becomes renowned for its all-nude revues. Judi Dench, Bob Hoskins and Kelly Reilly star. (2005)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0320ad33-6bb1-48e9-8837-08f2d86e0acc/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/5a005188-f0e8-4fcf-8280-c93c454a1080/cover"/>
   </programme>
   <programme channel="5Plus1.uk" start="20261222010500 +0000" stop="20261222015500 +0000">
     <title lang="en">Secrets of Harrods at Christmas</title>
@@ -10702,7 +10702,9 @@
   <programme channel="5USA.uk" start="20261220090000 +0000" stop="20261220095000 +0000">
     <title lang="en">NCIS</title>
     <desc lang="en">After NCIS learns that the owner of Parker's favourite bakery is being blackmailed, they hatch a plan to save her from the perpetrators.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9d5e2950-a4d1-4274-8f02-681e5955fdee/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/2853cc75-2814-4633-bc03-9ba80f990cd8/cover"/>
+    <episode-num system="xmltv_ns">21.9.0</episode-num>
+    <episode-num system="onscreen">S22E10</episode-num>
   </programme>
   <programme channel="5USA.uk" start="20261220095000 +0000" stop="20261220104500 +0000">
     <title lang="en">Blue Bloods</title>
@@ -10833,7 +10835,9 @@
   <programme channel="5USA.uk" start="20261221092500 +0000" stop="20261221101500 +0000">
     <title lang="en">NCIS</title>
     <desc lang="en">The NCIS team devises an elaborate plan to infiltrate the mob by creating a ruse centred around a wedding.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a0311225-9421-4a8c-8c56-3cea5d30a2b3/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/d1efc103-03ea-4ba5-a35d-ed6ab200c9fc/cover"/>
+    <episode-num system="xmltv_ns">21.10.0</episode-num>
+    <episode-num system="onscreen">S22E11</episode-num>
   </programme>
   <programme channel="5USA.uk" start="20261221101500 +0000" stop="20261221112000 +0000">
     <title lang="en">NCIS</title>
@@ -11817,7 +11821,9 @@
   <programme channel="5USAPlus1.uk" start="20261220100000 +0000" stop="20261220105000 +0000">
     <title lang="en">NCIS</title>
     <desc lang="en">After NCIS learns that the owner of Parker's favourite bakery is being blackmailed, they hatch a plan to save her from the perpetrators.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9d5e2950-a4d1-4274-8f02-681e5955fdee/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/2853cc75-2814-4633-bc03-9ba80f990cd8/cover"/>
+    <episode-num system="xmltv_ns">21.9.0</episode-num>
+    <episode-num system="onscreen">S22E10</episode-num>
   </programme>
   <programme channel="5USAPlus1.uk" start="20261220105000 +0000" stop="20261220114500 +0000">
     <title lang="en">Blue Bloods</title>
@@ -11948,7 +11954,9 @@
   <programme channel="5USAPlus1.uk" start="20261221102500 +0000" stop="20261221111500 +0000">
     <title lang="en">NCIS</title>
     <desc lang="en">The NCIS team devises an elaborate plan to infiltrate the mob by creating a ruse centred around a wedding.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a0311225-9421-4a8c-8c56-3cea5d30a2b3/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/d1efc103-03ea-4ba5-a35d-ed6ab200c9fc/cover"/>
+    <episode-num system="xmltv_ns">21.10.0</episode-num>
+    <episode-num system="onscreen">S22E11</episode-num>
   </programme>
   <programme channel="5USAPlus1.uk" start="20261221111500 +0000" stop="20261221122000 +0000">
     <title lang="en">NCIS</title>
@@ -16824,7 +16832,7 @@
   <programme channel="ArirangTV.kr" start="20261224000000 +0000" stop="20261224003000 +0000">
     <title lang="en">2026 Come Together Music Fest</title>
     <desc lang="en">A support project and concert showcasing regional musicians (focusing on participants from local music creation) to help them expand from local scenes to global audiences.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ba46c401-3fd2-41fc-9b89-82b6e41b5bdb/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4f455055-5d2c-452d-8094-968ba7f51480/cover"/>
   </programme>
   <programme channel="ArirangTV.kr" start="20261224003000 +0000" stop="20261224010000 +0000">
     <title lang="en">Countryside Escape</title>
@@ -16854,7 +16862,7 @@
   <programme channel="ArirangTV.kr" start="20261224033000 +0000" stop="20261224040000 +0000">
     <title lang="en">2026 Come Together Music Fest</title>
     <desc lang="en">A support project and concert showcasing regional musicians (focusing on participants from local music creation) to help them expand from local scenes to global audiences.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/20a2019d-5017-4988-9e02-3334a196af91/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4f455055-5d2c-452d-8094-968ba7f51480/cover"/>
   </programme>
   <programme channel="ArirangTV.kr" start="20261224040000 +0000" stop="20261224050000 +0000">
     <title lang="en">Simply K-Pop 2026</title>
@@ -16899,7 +16907,7 @@
   <programme channel="ArirangTV.kr" start="20261224073000 +0000" stop="20261224080000 +0000">
     <title lang="en">2026 Come Together Music Fest</title>
     <desc lang="en">A support project and concert showcasing regional musicians (focusing on participants from local music creation) to help them expand from local scenes to global audiences.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/454514a7-fd7c-45b2-8d83-0cd1b56f2063/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4f455055-5d2c-452d-8094-968ba7f51480/cover"/>
   </programme>
   <programme channel="ArirangTV.kr" start="20261224080000 +0000" stop="20261224083000 +0000">
     <title lang="en">The Daily Report</title>
@@ -16964,7 +16972,7 @@
   <programme channel="ArirangTV.kr" start="20261224133000 +0000" stop="20261224140000 +0000">
     <title lang="en">2026 Come Together Music Fest</title>
     <desc lang="en">A support project and concert showcasing regional musicians (focusing on participants from local music creation) to help them expand from local scenes to global audiences.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/16ebf5a1-b7ec-41dd-b2e9-11ae1da748d1/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4f455055-5d2c-452d-8094-968ba7f51480/cover"/>
   </programme>
   <programme channel="ArirangTV.kr" start="20261224140000 +0000" stop="20261224143000 +0000">
     <title lang="en">Press Perspective</title>
@@ -17014,7 +17022,7 @@
   <programme channel="ArirangTV.kr" start="20261224183000 +0000" stop="20261224190000 +0000">
     <title lang="en">2026 Come Together Music Fest</title>
     <desc lang="en">A support project and concert showcasing regional musicians (focusing on participants from local music creation) to help them expand from local scenes to global audiences.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c0169142-ec56-4afe-86f1-fbb1c888beec/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4f455055-5d2c-452d-8094-968ba7f51480/cover"/>
   </programme>
   <programme channel="ArirangTV.kr" start="20261224190000 +0000" stop="20261224193000 +0000">
     <title lang="en">Within The Frame</title>
@@ -21723,14 +21731,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneChannelIslands.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneChannelIslands.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -21851,14 +21859,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneChannelIslands.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneChannelIslands.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -22642,14 +22650,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneEast.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneEast.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -22770,14 +22778,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneEast.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneEast.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -23561,14 +23569,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneEastMidlands.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneEastMidlands.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -23689,14 +23697,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneEastMidlands.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneEastMidlands.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -24480,14 +24488,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneLondonHD.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneLondonHD.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -24608,14 +24616,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneLondonHD.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneLondonHD.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -25399,14 +25407,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneNorthEastCumbria.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneNorthEastCumbria.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -25527,14 +25535,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneNorthEastCumbria.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneNorthEastCumbria.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -26318,14 +26326,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneNorthWest.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneNorthWest.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -26446,14 +26454,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneNorthWest.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneNorthWest.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -27244,14 +27252,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -27372,14 +27380,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneNorthernIreland.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -28183,14 +28191,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -28311,14 +28319,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneScotHD.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -29107,14 +29115,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneSouth.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneSouth.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -29235,14 +29243,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneSouth.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneSouth.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -30026,14 +30034,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneSouthEast.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneSouthEast.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -30154,14 +30162,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneSouthEast.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneSouthEast.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -30945,14 +30953,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneSouthWest.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneSouthWest.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -31073,14 +31081,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneSouthWest.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneSouthWest.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -31893,14 +31901,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneWalesHD.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneWalesHD.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -32033,14 +32041,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneWalesHD.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneWalesHD.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -32829,14 +32837,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneWest.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneWest.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -32957,14 +32965,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneWest.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneWest.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -33748,14 +33756,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneWestMidlands.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneWestMidlands.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -33876,14 +33884,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneWestMidlands.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneWestMidlands.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -34667,14 +34675,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneYorksLincs.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneYorksLincs.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -34795,14 +34803,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneYorksLincs.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneYorksLincs.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -35586,14 +35594,14 @@
     <episode-num system="onscreen">S2026E203</episode-num>
   </programme>
   <programme channel="BBCOneYorkshire.uk" start="20261222200000 +0000" stop="20261222203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">1/9. Adrian discovers he is an intellectual and falls for the new girl at school. At home, a drunken New Year's Eve party leads to trouble in his parents' marriage.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/435a3316-16a6-4f0a-8d6e-5cddacc77ded/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme channel="BBCOneYorkshire.uk" start="20261222203000 +0000" stop="20261222210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">2/9. Adrian becomes a Good Samaritan and makes an unexpected friend. At home, Pauline continues to reinvent herself as her marriage becomes increasingly fraught.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/7ea12e14-2260-4133-82b6-2239051e05cb/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
@@ -35714,14 +35722,14 @@
     <episode-num system="onscreen">S2026E204</episode-num>
   </programme>
   <programme channel="BBCOneYorkshire.uk" start="20261223200000 +0000" stop="20261223203000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">3/9. Adrian starts a paper round to keep up with Barry Kent's demands. At home, it's the final straw in Pauline's flirtation with Mr Lucas.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/700014bb-e1f0-40c3-b276-2b2a7d43f372/cover"/>
     <episode-num system="xmltv_ns">0.2.0</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="BBCOneYorkshire.uk" start="20261223203000 +0000" stop="20261223210000 +0000">
-    <title lang="en">The Secret Diary of Adrian Mole Aged 133 4</title>
+    <title lang="en">The Secret Diary of Adrian Mole Aged 13 3/4</title>
     <desc lang="en">4/9. Adrian adjusts to life in a single-parent household. A heartbroken George lets the Mole house fall into messy decline. Adrian decides to spend the weekend at Nigel's.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1d90a72b-1423-4c02-86e1-1a99da1c97b8/cover"/>
     <episode-num system="xmltv_ns">0.3.0</episode-num>
@@ -36101,12 +36109,12 @@
   <programme channel="BBCParliament.uk" start="20261219181500 +0000" stop="20261219203500 +0000">
     <title lang="en">Energy Security Committee on GB Energy and Neso</title>
     <desc lang="en">Coverage of the Energy Security and Net Zero select committee session on the work of GB Energy and the National Energy System Operator (Neso), from Wednesday 16 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fecd7336-4be3-4a97-b719-4511c4a7d3b1/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/1623606b-72a4-4874-ad46-6e5f50987ff4/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261219203500 +0000" stop="20261219225500 +0000">
     <title lang="en">Public Accounts Committee on...</title>
     <desc lang="en">...the Defence Investment Plan. Coverage of the Public Accounts select committee session on the affordability of the Defence Investment Plan, from Monday 14 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9e7a6cc8-2339-40b8-ab25-c7427f30e789/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/1623606b-72a4-4874-ad46-6e5f50987ff4/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261219225500 +0000" stop="20261219231500 +0000">
     <title lang="en">Ten Minute Rule Bill on an...</title>
@@ -36206,7 +36214,7 @@
   <programme channel="BBCParliament.uk" start="20261220180000 +0000" stop="20261220203000 +0000">
     <title lang="en">Transport Committee with...</title>
     <desc lang="en">...Transport Secretary Heidi Alexander. Coverage of the Transport select committee session with evidence from secretary of state for transport Heidi Alexander, from Wednesday 16 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f4afe4f7-fc8d-4fe9-b277-aa0be7e0b560/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c5e97f90-0a88-4f12-b05e-d496d3276995/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261220203000 +0000" stop="20261220224000 +0000">
     <title lang="en">Defence Committee with the...</title>
@@ -36216,7 +36224,7 @@
   <programme channel="BBCParliament.uk" start="20261220224000 +0000" stop="20261221002500 +0000">
     <title lang="en">Foreign Affairs Committee on...</title>
     <desc lang="en">...the Work of the Foreign Office. Coverage of the Foreign Affairs select committee session on the work of the Foreign Office, from Tuesday 15 December.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/874a1744-2dac-489e-9807-3e62962af712/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f4ee1574-5f76-494e-800e-621ceebedf12/cover"/>
   </programme>
   <programme channel="BBCParliament.uk" start="20261221002500 +0000" stop="20261221003500 +0000">
     <title lang="en">House of Lords - Social Care Reform Statement</title>
@@ -37950,7 +37958,7 @@
   </programme>
   <programme channel="BBCR3.uk" start="20261219090000 +0000" stop="20261219120000 +0000">
     <title lang="en">Saturday Morning</title>
-    <desc lang="en">Tom hosts a Christmas gathering with festive music, live performance and conversation with conductor and "Baroque wizard" Peter Whelan.</desc>
+    <desc lang="en">Tom hosts a Christmas gathering with festive music, performances from Lady Maisery, Jimmy Aldridge and Sid Goldsmith, and conversation with conductor Peter Whelan.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0d632eed-64e0-40f1-a006-ff5b60321c03/cover"/>
   </programme>
   <programme channel="BBCR3.uk" start="20261219120000 +0000" stop="20261219130000 +0000">
@@ -40201,7 +40209,7 @@
   </programme>
   <programme channel="BBCR4FM.uk" start="20261219070000 +0000" stop="20261219090000 +0000">
     <title lang="en">Today</title>
-    <desc lang="en">News and current affairs, including Sports Desk, Weather and Thought for the Day.</desc>
+    <desc lang="en">Cambridge University chancellor Chris Smith is under investigation over sexual misconduct claims, which he denies.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a7b9a5fe-3cbd-4bd1-a555-e58618d32b3f/cover"/>
   </programme>
   <programme channel="BBCR4FM.uk" start="20261219090000 +0000" stop="20261219100000 +0000">
@@ -41617,7 +41625,7 @@
   </programme>
   <programme channel="BBCR4LW.uk" start="20261219070000 +0000" stop="20261219090000 +0000">
     <title lang="en">Today</title>
-    <desc lang="en">News and current affairs, including Sports Desk, Weather and Thought for the Day.</desc>
+    <desc lang="en">Cambridge University chancellor Chris Smith is under investigation over sexual misconduct claims, which he denies.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a7b9a5fe-3cbd-4bd1-a555-e58618d32b3f/cover"/>
   </programme>
   <programme channel="BBCR4LW.uk" start="20261219090000 +0000" stop="20261219100000 +0000">
@@ -43828,7 +43836,7 @@
   </programme>
   <programme channel="BBCR6M.uk" start="20261220220000 +0000" stop="20261221000000 +0000">
     <title lang="en">Dream Time</title>
-    <desc lang="en">Zakia welcomes the winter solstice with seasonal sounds and plenty of festive joy, including a traditional carol from the Watersons and Christmas reggae from Freddie McGregor.</desc>
+    <desc lang="en">Zakia welcomes the winter solstice with seasonal sounds and plenty of festive joy, including a traditional carol from The Watersons and Christmas reggae from Freddie McGregor.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/2537ab21-675c-4fe4-adcd-c47b516ecde8/cover"/>
   </programme>
   <programme channel="BBCR6M.uk" start="20261221000000 +0000" stop="20261221030000 +0000">
@@ -44113,7 +44121,7 @@
   </programme>
   <programme channel="BBCR6M.uk" start="20261225160000 +0000" stop="20261225190000 +0000">
     <title lang="en">Huw Stephens</title>
-    <desc lang="en">Huw celebrates Christmas Day with a look back at some of the best bits from 2026, including a chat with Foo Fighters, a session from the Super Furries and plenty of Xmas tunes.</desc>
+    <desc lang="en">Huw celebrates Christmas Day with a look back at some of the best bits from 2026 including a chat with Foo Fighters &amp; session from the Super Furry Animals and plenty of Xmas tunes.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5473b197-4115-44dc-917f-56fc1fa8dfd6/cover"/>
   </programme>
   <programme channel="BBCR6M.uk" start="20261225190000 +0000" stop="20261225210000 +0000">
@@ -44843,7 +44851,7 @@
   </programme>
   <programme channel="BBCRScotland.uk" start="20261219090000 +0000" stop="20261219120000 +0000">
     <title lang="en">The Saturday Show</title>
-    <desc lang="en">It's nearly Christmas! Amy Irons and Steven Mill bring the festive fun with Sophie Ellis-Bextor, Charlotte Church, Julie Lin and Derek Ferguson. Plus lots of laughs and top tunes.</desc>
+    <desc lang="en">It's nearly Christmas! Steven Mill and Judith Ralston bring the festive fun with Sophie Ellis-Bextor, Charlotte Church, Julie Lin and Derek Ferguson.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/af80ed6b-d33f-4dd6-b3b5-4ea8a94cb7fd/cover"/>
   </programme>
   <programme channel="BBCRScotland.uk" start="20261219120000 +0000" stop="20261219140000 +0000">
@@ -46473,7 +46481,7 @@
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20261220060000 +0000" stop="20261220100000 +0000">
     <title lang="en">Phil Mercer</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0j9ywqp.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l1f62q.jpg"/>
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20261220100000 +0000" stop="20261220140000 +0000">
     <title lang="en">Katie Tyler</title>
@@ -46649,6 +46657,7 @@
   <programme channel="BBCRadioBristol.uk" start="20261219120000 +0000" stop="20261219220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261219220000 +0000" stop="20261220010000 +0000">
     <title lang="en">Jo Good</title>
@@ -46725,7 +46734,6 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261222190000 +0000" stop="20261222220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261222220000 +0000" stop="20261223010000 +0000">
     <title lang="en">The Late Show</title>
@@ -46748,11 +46756,10 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261223180000 +0000" stop="20261223190000 +0000">
     <title lang="en">Extra Time</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0psqgn9.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ptqxbx.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261223190000 +0000" stop="20261223220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261223220000 +0000" stop="20261224010000 +0000">
     <title lang="en">The Late Show</title>
@@ -46832,7 +46839,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261219060000 +0000" stop="20261219100000 +0000">
     <title lang="en">Kev Lawrence</title>
     <desc lang="en">Tune in with Kev to kickstart your weekend with a smile: more music, more guests, more fun</desc>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddhkg8.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pc8nnx.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261219100000 +0000" stop="20261219140000 +0000">
     <title lang="en">Thordis Fridriksson</title>
@@ -46842,6 +46849,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261219140000 +0000" stop="20261219180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261219180000 +0000" stop="20261219200000 +0000">
     <title lang="en">Upload</title>
@@ -46897,6 +46905,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261221180000 +0000" stop="20261221190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261221190000 +0000" stop="20261221220000 +0000">
     <title lang="en">Amir Suleman</title>
@@ -46945,7 +46954,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261223140000 +0000" stop="20261223180000 +0000">
     <title lang="en">Kev Lawrence</title>
     <desc lang="en">Tune in with Kev to kickstart your weekend with a smile: more music, more guests, more fun</desc>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddhkg8.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pc8nnx.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261223180000 +0000" stop="20261223220000 +0000">
     <title lang="en">Kady Braine</title>
@@ -46974,7 +46983,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261224140000 +0000" stop="20261224180000 +0000">
     <title lang="en">Kev Lawrence</title>
     <desc lang="en">Tune in with Kev to kickstart your weekend with a smile: more music, more guests, more fun</desc>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddhkg8.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pc8nnx.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261224180000 +0000" stop="20261224200000 +0000">
     <title lang="en">The Make a Difference Show Christmas Special</title>
@@ -47039,6 +47048,7 @@
   <programme channel="BBCRadioCornwall.uk" start="20261219140000 +0000" stop="20261219180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261219180000 +0000" stop="20261219200000 +0000">
     <title lang="en">Upload</title>
@@ -47118,7 +47128,6 @@
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261222180000 +0000" stop="20261222220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261222220000 +0000" stop="20261223010000 +0000">
     <title lang="en">The Late Show</title>
@@ -47141,7 +47150,6 @@
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261223180000 +0000" stop="20261223220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261223220000 +0000" stop="20261224010000 +0000">
     <title lang="en">The Late Show</title>
@@ -47250,7 +47258,7 @@
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261220060000 +0000" stop="20261220100000 +0000">
     <title lang="en">Joe Wilson</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kd2.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mh35mh.jpg"/>
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261220100000 +0000" stop="20261220140000 +0000">
     <title lang="en">Fiona Sadler</title>
@@ -47370,7 +47378,7 @@
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261224140000 +0000" stop="20261224180000 +0000">
     <title lang="en">Joe Wilson</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kd2.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mh35mh.jpg"/>
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20261224180000 +0000" stop="20261224200000 +0000">
     <title lang="en">The Make a Difference Show Christmas Special</title>
@@ -48413,6 +48421,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261219120000 +0000" stop="20261219200000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261219200000 +0000" stop="20261219220000 +0000">
     <title lang="en">BBC Introducing</title>
@@ -48493,7 +48502,6 @@
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261222190000 +0000" stop="20261222220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261222220000 +0000" stop="20261223010000 +0000">
     <title lang="en">The Late Show</title>
@@ -48516,7 +48524,6 @@
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261223180000 +0000" stop="20261223220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261223220000 +0000" stop="20261224010000 +0000">
     <title lang="en">The Late Show</title>
@@ -49893,6 +49900,7 @@
   <programme channel="BBCRadioGloucestershire.uk" start="20261219150000 +0000" stop="20261219170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261219170000 +0000" stop="20261219180000 +0000">
     <title lang="en">Extra Time</title>
@@ -49981,7 +49989,6 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261222190000 +0000" stop="20261222220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261222220000 +0000" stop="20261223010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50004,11 +50011,10 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261223180000 +0000" stop="20261223190000 +0000">
     <title lang="en">Extra Time</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0psqgn9.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ptqxbx.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261223190000 +0000" stop="20261223220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261223220000 +0000" stop="20261224010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50095,7 +50101,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261219140000 +0000" stop="20261219145500 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261219145500 +0000" stop="20261219170000 +0000">
     <title lang="en">Humberside Sport Live</title>
@@ -50103,7 +50109,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261219170000 +0000" stop="20261219173000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261219173000 +0000" stop="20261219200000 +0000">
     <title lang="en">Humberside Sport Live</title>
@@ -50163,11 +50169,11 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261221180000 +0000" stop="20261221190000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261221190000 +0000" stop="20261221220000 +0000">
     <title lang="en">Arzu Dutta</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p08hys6s.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fmrztx.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261221220000 +0000" stop="20261222010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50193,7 +50199,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261222180000 +0000" stop="20261222190000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261222190000 +0000" stop="20261222220000 +0000">
     <title lang="en">Bek Homer</title>
@@ -50223,7 +50229,7 @@
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261223180000 +0000" stop="20261223190000 +0000">
     <title lang="en">Humberside Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gmr2c5.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjdstn.jpg"/>
   </programme>
   <programme channel="BBCRadioHumberside.uk" start="20261223190000 +0000" stop="20261223220000 +0000">
     <title lang="en">John Kane's Northern Soul and Motown</title>
@@ -50400,7 +50406,6 @@
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261222180000 +0000" stop="20261222220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261222220000 +0000" stop="20261223010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50423,7 +50428,6 @@
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261223180000 +0000" stop="20261223220000 +0000">
     <title lang="en">Dan Pascoe</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pdcxy7.jpg"/>
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261223220000 +0000" stop="20261224010000 +0000">
     <title lang="en">The Late Show</title>
@@ -50446,7 +50450,7 @@
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261224140000 +0000" stop="20261224180000 +0000">
     <title lang="en">Harry Barratt</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0jzvhz1.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5dgn.jpg"/>
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261224180000 +0000" stop="20261224200000 +0000">
     <title lang="en">The Make a Difference Show Christmas Special</title>
@@ -50614,7 +50618,7 @@
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261223140000 +0000" stop="20261223180000 +0000">
     <title lang="en">Casey Dale</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mn53q1.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mn5437.jpg"/>
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261223180000 +0000" stop="20261223220000 +0000">
     <title lang="en">Leo Ulph</title>
@@ -50642,7 +50646,7 @@
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261224140000 +0000" stop="20261224180000 +0000">
     <title lang="en">Casey Dale</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mn53q1.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mn5437.jpg"/>
   </programme>
   <programme channel="BBCRadioKent.uk" start="20261224180000 +0000" stop="20261224200000 +0000">
     <title lang="en">The Make a Difference Show Christmas Special</title>
@@ -50725,7 +50729,7 @@
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261220060000 +0000" stop="20261220100000 +0000">
     <title lang="en">Joe Wilson</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kd2.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mh35mh.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261220100000 +0000" stop="20261220140000 +0000">
     <title lang="en">Fiona Sadler</title>
@@ -50760,6 +50764,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261221180000 +0000" stop="20261221190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261221190000 +0000" stop="20261221220000 +0000">
     <title lang="en">Raees Khan</title>
@@ -50787,6 +50792,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261222180000 +0000" stop="20261222190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261222190000 +0000" stop="20261222220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -50814,6 +50820,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261223180000 +0000" stop="20261223190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261223190000 +0000" stop="20261223220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -50840,7 +50847,7 @@
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261224140000 +0000" stop="20261224180000 +0000">
     <title lang="en">Joe Wilson</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kd2.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mh35mh.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261224180000 +0000" stop="20261224200000 +0000">
     <title lang="en">The Make a Difference Show Christmas Special</title>
@@ -51184,6 +51191,7 @@
   <programme channel="BBCRadioLeicester.uk" start="20261219150000 +0000" stop="20261219170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261219170000 +0000" stop="20261219180000 +0000">
     <title lang="en">Sport: Post-match</title>
@@ -52159,7 +52167,7 @@
   </programme>
   <programme channel="BBCRadioMerseyside.uk" start="20261220060000 +0000" stop="20261220100000 +0000">
     <title lang="en">Joe Wilson</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kd2.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mh35mh.jpg"/>
   </programme>
   <programme channel="BBCRadioMerseyside.uk" start="20261220100000 +0000" stop="20261220133000 +0000">
     <title lang="en">Billy Hui</title>
@@ -52407,7 +52415,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261221140000 +0000" stop="20261221180000 +0000">
     <title lang="en">Steve Bailey</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hgr1fs.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fd574r.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261221180000 +0000" stop="20261221200000 +0000">
     <title lang="en">Total Sport</title>
@@ -52434,7 +52442,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261222140000 +0000" stop="20261222180000 +0000">
     <title lang="en">Steve Bailey</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hgr1fs.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fd574r.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261222180000 +0000" stop="20261222200000 +0000">
     <title lang="en">Total Sport</title>
@@ -52461,7 +52469,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261223140000 +0000" stop="20261223180000 +0000">
     <title lang="en">Steve Bailey</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hgr1fs.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fd574r.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261223180000 +0000" stop="20261223200000 +0000">
     <title lang="en">Total Sport</title>
@@ -52492,7 +52500,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261224140000 +0000" stop="20261224180000 +0000">
     <title lang="en">Steve Bailey</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hgr1fs.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fd574r.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261224180000 +0000" stop="20261224200000 +0000">
     <title lang="en">The Make a Difference Show Christmas Special</title>
@@ -52550,7 +52558,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20261219060000 +0000" stop="20261219100000 +0000">
     <title lang="en">Kev Lawrence</title>
     <desc lang="en">Tune in with Kev to kickstart your weekend with a smile: more music, more guests, more fun</desc>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddhkg8.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pc8nnx.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261219100000 +0000" stop="20261219140000 +0000">
     <title lang="en">Thordis Fridriksson</title>
@@ -52560,6 +52568,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20261219140000 +0000" stop="20261219170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261219170000 +0000" stop="20261219180000 +0000">
     <title lang="en">Canary Call</title>
@@ -52692,7 +52701,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20261224140000 +0000" stop="20261224180000 +0000">
     <title lang="en">Kev Lawrence</title>
     <desc lang="en">Tune in with Kev to kickstart your weekend with a smile: more music, more guests, more fun</desc>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddhkg8.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pc8nnx.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261224180000 +0000" stop="20261224200000 +0000">
     <title lang="en">The Make a Difference Show Christmas Special</title>
@@ -52757,6 +52766,7 @@
   <programme channel="BBCRadioNorthampton.uk" start="20261219120000 +0000" stop="20261219200000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioNorthampton.uk" start="20261219200000 +0000" stop="20261219220000 +0000">
     <title lang="en">BBC Introducing</title>
@@ -53377,7 +53387,7 @@
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20261221190000 +0000" stop="20261221220000 +0000">
     <title lang="en">Arzu Dutta</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p08hys6s.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fmrztx.jpg"/>
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20261221220000 +0000" stop="20261222010000 +0000">
     <title lang="en">The Late Show</title>
@@ -53713,6 +53723,7 @@
   <programme channel="BBCRadioShropshire.uk" start="20261219150000 +0000" stop="20261219180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20261219180000 +0000" stop="20261219200000 +0000">
     <title lang="en">Upload</title>
@@ -54007,7 +54018,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261223140000 +0000" stop="20261223180000 +0000">
     <title lang="en">Casey Dale</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mn53q1.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mn5437.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261223180000 +0000" stop="20261223220000 +0000">
     <title lang="en">Stephen Brown</title>
@@ -54034,7 +54045,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261224140000 +0000" stop="20261224180000 +0000">
     <title lang="en">Casey Dale</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mn53q1.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mn5437.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261224180000 +0000" stop="20261224200000 +0000">
     <title lang="en">The Make a Difference Show Christmas Special</title>
@@ -54373,6 +54384,7 @@
   <programme channel="BBCRadioThreeCounties.uk" start="20261219150000 +0000" stop="20261219170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261219170000 +0000" stop="20261219180000 +0000">
     <title lang="en">5-0-5</title>
@@ -54571,6 +54583,7 @@
   <programme channel="BBCRadioYork.uk" start="20261219120000 +0000" stop="20261219180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261219180000 +0000" stop="20261219200000 +0000">
     <title lang="en">Upload</title>
@@ -54624,10 +54637,11 @@
   <programme channel="BBCRadioYork.uk" start="20261221180000 +0000" stop="20261221190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261221190000 +0000" stop="20261221220000 +0000">
     <title lang="en">Arzu Dutta</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p08hys6s.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fmrztx.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261221220000 +0000" stop="20261222010000 +0000">
     <title lang="en">The Late Show</title>
@@ -54651,6 +54665,7 @@
   <programme channel="BBCRadioYork.uk" start="20261222180000 +0000" stop="20261222190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261222190000 +0000" stop="20261222220000 +0000">
     <title lang="en">Bek Homer</title>
@@ -54678,6 +54693,7 @@
   <programme channel="BBCRadioYork.uk" start="20261223180000 +0000" stop="20261223190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261223190000 +0000" stop="20261223220000 +0000">
     <title lang="en">John Kane's Northern Soul</title>
@@ -59141,7 +59157,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261219060600 +0000" stop="20261219070000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">He admitted killing healthcare boss Brian Thompson in New York in 2024.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9f6fe3d3-c396-408f-9115-0834e62595b8/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261219070000 +0000" stop="20261219070600 +0000">
@@ -59151,7 +59167,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261219070600 +0000" stop="20261219080000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">We ask Ulrich Siegmund: how will AfD govern?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c74855bd-c4d1-42af-af31-701a796e2677/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261219080000 +0000" stop="20261219080600 +0000">
@@ -59161,7 +59177,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261219080600 +0000" stop="20261219090000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">CEO of Europe's biggest AI start-up, Mistral, on how regulation should work.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/15e44f78-be49-4b9f-9b5e-8e2cbf6662d3/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261219090000 +0000" stop="20261219090600 +0000">
@@ -59231,7 +59247,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261219130600 +0000" stop="20261219140000 +0000">
     <title lang="en">Newshour</title>
-    <desc lang="en">Interviews, news and analysis of the day's global events.</desc>
+    <desc lang="en">New Saxony-Anhalt leader Ulrich Siegmund speaks to the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b652c894-1b7b-40c6-a3a5-5e7fb0e21d04/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261219140000 +0000" stop="20261219140600 +0000">
@@ -61251,7 +61267,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261225003230 +0000" stop="20261225010000 +0000">
     <title lang="en">The Happy Pod</title>
-    <desc lang="en">Positive news stories.</desc>
+    <desc lang="en">Messages from around the world arrive at the school in Missouri from where Jerry the gingerbread man went missing after being put in the oven. He left the children a note.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/18810dca-1c09-4696-a6a2-588888c8693e/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261225010000 +0000" stop="20261225010600 +0000">
@@ -70128,17 +70144,17 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261224010002 +0000" stop="20261224020003 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">Survivors of the 2004 Tsunami in Indonesia share stories of loss and resilience and how they worked with friends from across the globe to rebuild lives and communities shattered by the deadly disaster</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224020003 +0000" stop="20261224030002 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">.</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224030002 +0000" stop="20261224040005 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">An exploration of the aftermath of the 2004 tsunami in Malaysia and Thailand, highlighting remarkable stories of survivors and their saviours. 20 years on, their perilous journey of healing continues.</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224040005 +0000" stop="20261224050000 +0000">
@@ -70158,17 +70174,17 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261224070001 +0000" stop="20261224080006 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">Survivors of the 2004 Tsunami in Indonesia share stories of loss and resilience and how they worked with friends from across the globe to rebuild lives and communities shattered by the deadly disaster</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224080006 +0000" stop="20261224090003 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">.</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224090003 +0000" stop="20261224100000 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">An exploration of the aftermath of the 2004 tsunami in Malaysia and Thailand, highlighting remarkable stories of survivors and their saviours. 20 years on, their perilous journey of healing continues.</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224100000 +0000" stop="20261224110002 +0000">
@@ -70188,17 +70204,17 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261224130002 +0000" stop="20261224140003 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">Survivors of the 2004 Tsunami in Indonesia share stories of loss and resilience and how they worked with friends from across the globe to rebuild lives and communities shattered by the deadly disaster</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224140003 +0000" stop="20261224150002 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">.</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224150002 +0000" stop="20261224160005 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">An exploration of the aftermath of the 2004 tsunami in Malaysia and Thailand, highlighting remarkable stories of survivors and their saviours. 20 years on, their perilous journey of healing continues.</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224160005 +0000" stop="20261224170000 +0000">
@@ -70218,78 +70234,138 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261224190001 +0000" stop="20261224200006 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">Survivors of the 2004 Tsunami in Indonesia share stories of loss and resilience and how they worked with friends from across the globe to rebuild lives and communities shattered by the deadly disaster</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224200006 +0000" stop="20261224210003 +0000">
     <title lang="en">The Waves that Changed Us</title>
-    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <desc lang="en">.</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261224210003 +0000" stop="20261224220000 +0000">
     <title lang="en">The Waves that Changed Us</title>
+    <desc lang="en">An exploration of the aftermath of the 2004 tsunami in Malaysia and Thailand, highlighting remarkable stories of survivors and their saviours. 20 years on, their perilous journey of healing continues.</desc>
+    <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261224220000 +0000" stop="20261224230001 +0000">
+    <title lang="en">East Asia Tonight 2026/2027 - Thu 24/12/</title>
+    <desc lang="en">No further information...</desc>
+    <icon src="http://img.freeviewplay.net/e982b75d2debc3aefa2749ef9010ad3da?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261224230001 +0000" stop="20261225000004 +0000">
+    <title lang="en">JUMP!</title>
+    <desc lang="en">Every year, The Red Lions parachuters are a highlight of Singapore's National Day Parade. For the first time ever, a camera crew tracks them for months as they train for their leap of honour.</desc>
+    <icon src="http://img.freeviewplay.net/e81531b190c56c5297f3571ce5200b1b3?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225000004 +0000" stop="20261225010002 +0000">
+    <title lang="en">Asia Tonight 2026/2027 - Thu 24/12/2026</title>
+    <desc lang="en">No further information...</desc>
+    <icon src="http://img.freeviewplay.net/e96321ccb9a03191d4fa2343eed58c077?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225010002 +0000" stop="20261225020003 +0000">
+    <title lang="en">The Waves that Changed Us</title>
     <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
     <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261224220000 +0000" stop="20261225000000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+  <programme channel="CNAInternational.sg" start="20261225020003 +0000" stop="20261225030001 +0000">
+    <title lang="en">Fact Vs. Fiction</title>
+    <desc lang="en">Misinformation is impacting politics, religion and society in India and the Philippines, Governments and communities are desperately seeking and deploying countermeasures.</desc>
+    <icon src="http://img.freeviewplay.net/e6f9e52ad68eecf4e68ca3de29800029a?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225000000 +0000" stop="20261225020000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+  <programme channel="CNAInternational.sg" start="20261225030001 +0000" stop="20261225040007 +0000">
+    <title lang="en">Fact Vs. Fiction</title>
+    <desc lang="en">Misinformation is impacting politics, religion and society in India and the Philippines, Governments and communities are desperately seeking and deploying countermeasures.</desc>
+    <icon src="http://img.freeviewplay.net/e6f9e52ad68eecf4e68ca3de29800029a?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225020000 +0000" stop="20261225040000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20261225040007 +0000" stop="20261225050003 +0000">
+    <title lang="en">East Asia Tonight 2026/2027 - Thu 24/12/</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/e982b75d2debc3aefa2749ef9010ad3da?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225040000 +0000" stop="20261225060000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+  <programme channel="CNAInternational.sg" start="20261225050003 +0000" stop="20261225060000 +0000">
+    <title lang="en">JUMP!</title>
+    <desc lang="en">Every year, The Red Lions parachuters are a highlight of Singapore's National Day Parade. For the first time ever, a camera crew tracks them for months as they train for their leap of honour.</desc>
+    <icon src="http://img.freeviewplay.net/e81531b190c56c5297f3571ce5200b1b3?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225060000 +0000" stop="20261225080000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20261225060000 +0000" stop="20261225070003 +0000">
+    <title lang="en">Asia Tonight 2026/2027 - Thu 24/12/2026</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/e96321ccb9a03191d4fa2343eed58c077?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225080000 +0000" stop="20261225100000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+  <programme channel="CNAInternational.sg" start="20261225070003 +0000" stop="20261225080003 +0000">
+    <title lang="en">The Waves that Changed Us</title>
+    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225100000 +0000" stop="20261225120000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+  <programme channel="CNAInternational.sg" start="20261225080003 +0000" stop="20261225090002 +0000">
+    <title lang="en">Fact Vs. Fiction</title>
+    <desc lang="en">Misinformation is impacting politics, religion and society in India and the Philippines, Governments and communities are desperately seeking and deploying countermeasures.</desc>
+    <icon src="http://img.freeviewplay.net/e6f9e52ad68eecf4e68ca3de29800029a?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225120000 +0000" stop="20261225140000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+  <programme channel="CNAInternational.sg" start="20261225090002 +0000" stop="20261225100000 +0000">
+    <title lang="en">Fact Vs. Fiction</title>
+    <desc lang="en">Misinformation is impacting politics, religion and society in India and the Philippines, Governments and communities are desperately seeking and deploying countermeasures.</desc>
+    <icon src="http://img.freeviewplay.net/e6f9e52ad68eecf4e68ca3de29800029a?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225140000 +0000" stop="20261225160000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20261225100000 +0000" stop="20261225110001 +0000">
+    <title lang="en">East Asia Tonight 2026/2027 - Thu 24/12/</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/e982b75d2debc3aefa2749ef9010ad3da?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225160000 +0000" stop="20261225180000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+  <programme channel="CNAInternational.sg" start="20261225110001 +0000" stop="20261225120004 +0000">
+    <title lang="en">JUMP!</title>
+    <desc lang="en">Every year, The Red Lions parachuters are a highlight of Singapore's National Day Parade. For the first time ever, a camera crew tracks them for months as they train for their leap of honour.</desc>
+    <icon src="http://img.freeviewplay.net/e81531b190c56c5297f3571ce5200b1b3?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225180000 +0000" stop="20261225200000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20261225120004 +0000" stop="20261225130002 +0000">
+    <title lang="en">Asia Tonight 2026/2027 - Thu 24/12/2026</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/e96321ccb9a03191d4fa2343eed58c077?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261225200000 +0000" stop="20261225220000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20261225130002 +0000" stop="20261225140003 +0000">
+    <title lang="en">The Waves that Changed Us</title>
+    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225140003 +0000" stop="20261225150001 +0000">
+    <title lang="en">Fact Vs. Fiction</title>
+    <desc lang="en">Misinformation is impacting politics, religion and society in India and the Philippines, Governments and communities are desperately seeking and deploying countermeasures.</desc>
+    <icon src="http://img.freeviewplay.net/e6f9e52ad68eecf4e68ca3de29800029a?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225150001 +0000" stop="20261225160007 +0000">
+    <title lang="en">Fact Vs. Fiction</title>
+    <desc lang="en">Misinformation is impacting politics, religion and society in India and the Philippines, Governments and communities are desperately seeking and deploying countermeasures.</desc>
+    <icon src="http://img.freeviewplay.net/e6f9e52ad68eecf4e68ca3de29800029a?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225160007 +0000" stop="20261225170003 +0000">
+    <title lang="en">East Asia Tonight 2026/2027 - Thu 24/12/</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/e982b75d2debc3aefa2749ef9010ad3da?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225170003 +0000" stop="20261225180000 +0000">
+    <title lang="en">JUMP!</title>
+    <desc lang="en">Every year, The Red Lions parachuters are a highlight of Singapore's National Day Parade. For the first time ever, a camera crew tracks them for months as they train for their leap of honour.</desc>
+    <icon src="http://img.freeviewplay.net/e81531b190c56c5297f3571ce5200b1b3?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225180000 +0000" stop="20261225190003 +0000">
+    <title lang="en">Asia Tonight 2026/2027 - Thu 24/12/2026</title>
+    <desc lang="en">No further information...</desc>
+    <icon src="http://img.freeviewplay.net/e96321ccb9a03191d4fa2343eed58c077?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225190003 +0000" stop="20261225200003 +0000">
+    <title lang="en">The Waves that Changed Us</title>
+    <desc lang="en">Stories of horror, hope and heroism in the wake of one of history's deadliest natural disasters.</desc>
+    <icon src="http://img.freeviewplay.net/ea7ade2ad6d03e8fb36ecbc678f5252c1?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225200003 +0000" stop="20261225210002 +0000">
+    <title lang="en">Fact Vs. Fiction</title>
+    <desc lang="en">Misinformation is impacting politics, religion and society in India and the Philippines, Governments and communities are desperately seeking and deploying countermeasures.</desc>
+    <icon src="http://img.freeviewplay.net/e6f9e52ad68eecf4e68ca3de29800029a?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261225210002 +0000" stop="20261225220000 +0000">
+    <title lang="en">Fact Vs. Fiction</title>
+    <desc lang="en">Misinformation is impacting politics, religion and society in India and the Philippines, Governments and communities are desperately seeking and deploying countermeasures.</desc>
+    <icon src="http://img.freeviewplay.net/e6f9e52ad68eecf4e68ca3de29800029a?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261225220000 +0000" stop="20261226000000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
@@ -72070,7 +72146,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261220010000 +0000" stop="20261220020000 +0000">
     <title lang="en">CNN New Year's Eve Live</title>
-    <desc lang="en">10 Years of New Year's Eve Live. Anderson Cooper and Andy Cohen co-host CNN's New Year's Eve Live from NYC's Times Square with special guests and performances.</desc>
+    <desc lang="en">10 Years of New Year's Eve Live. Anderson Cooper and Andy Cohen celebrate the unscripted moments and unmistakable chemistry of 10 years of New Year's Eve.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/206508b3-ec5d-4218-b358-050b006acada/cover"/>
     <premiere/>
   </programme>
@@ -141639,9 +141715,9 @@
     <icon src="https://img.freeviewplay.tv/pbec90a0ec0929116f6d095ba39185a67?w=800"/>
   </programme>
   <programme channel="ITV1Granada.uk" start="20261219183000 +0000" stop="20261219200500 +0000">
-    <title lang="en">New: Heart Christmas Live</title>
-    <desc lang="en">Highlights from Heart's feel-good festive spectacular at the Royal Albert Hall, with a star-studded line-up including Take That, Leona Lewis, Olly Murs, James Arthur - and more!</desc>
-    <icon src="https://img.freeviewplay.tv/e9971874e80e5a207531a84e58a882bd2?w=800"/>
+    <title lang="en">Heart Christmas Live</title>
+    <desc lang="en">Heart Breakfast presenters Amanda Holden and Jamie Theakston host this festive spectacular at the Royal Albert Hall, with a starry line-up, including Take That and Leona Lewis.</desc>
+    <icon src="https://img.freeviewplay.tv/pd60e2e20ad98a95945449033a957cebf?w=800"/>
   </programme>
   <programme channel="ITV1Granada.uk" start="20261219200500 +0000" stop="20261219211000 +0000">
     <title lang="en">New: Celebrity Win Win with...</title>
@@ -167251,12 +167327,12 @@
   </programme>
   <programme channel="LondonTV.uk" start="20261219000000 +0000" stop="20261219010000 +0000">
     <title lang="en">UK Crime Files: Catching Your Child's...</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">: Ann Ming was convinced her daughter had not disappeared by choice. By changing an 800-year-old law on double jeopardy, Julie's killer was finally held accountable.</desc>
     <icon src="http://img.freeviewplay.net/ee9c5834983d3adb626e39e701f5e9398?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261219010000 +0000" stop="20261219020000 +0000">
     <title lang="en">UK Crime Files: Bournemouth's Crossbo...</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">: After a fire breaks out at a home in Bournemouth, police receive a strange phone call which triggers a hunt for a spree killer and a woman's body is found.</desc>
     <icon src="http://img.freeviewplay.net/e88779cfd24beb45c069ba9ddeb536b02?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261219020000 +0000" stop="20261219030000 +0000">
@@ -167266,7 +167342,7 @@
   </programme>
   <programme channel="LondonTV.uk" start="20261219030000 +0000" stop="20261219040000 +0000">
     <title lang="en">Killers: Caught on Camera</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Jones &amp; Kellers: A true crime series with unique access to the video footage that leads to the conviction of killers around the world.</desc>
     <icon src="http://img.freeviewplay.net/e7c65731998ea03b4e0ea29549dae50a0?w=800"/>
   </programme>
   <programme channel="LondonTV.uk" start="20261219040000 +0000" stop="20261219045000 +0000">
@@ -213818,8 +213894,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Taflu peli eira sy'n mynd â bryd y Cymylaubychain ond am ryw reswm, dydy peli eira Haul ddim cystal â rhai pawb arall. The friends enjoy playing with snowballs but Haul's aren't very good!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5fc4762f-aa64-4366-af6a-bd340176eff1/cover"/>
-    <episode-num system="xmltv_ns">0.17.0</episode-num>
-    <episode-num system="onscreen">S1E18</episode-num>
+    <episode-num system="xmltv_ns">0.18.0</episode-num>
+    <episode-num system="onscreen">S1E19</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261221061000 +0000" stop="20261221062500 +0000">
     <title lang="en">Pablo</title>
@@ -214620,8 +214696,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Mae'n noswyl cyn dydd y Seren ac mae pawb yn y nen wedi cyffroi'n lân! It's the night before the night of the special star and everyone is very excited.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/3d7125cc-8c27-4926-a85c-38a4463e6441/cover"/>
-    <episode-num system="xmltv_ns">0.16.0</episode-num>
-    <episode-num system="onscreen">S1E17</episode-num>
+    <episode-num system="xmltv_ns">0.17.0</episode-num>
+    <episode-num system="onscreen">S1E18</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261223061000 +0000" stop="20261223062500 +0000">
     <title lang="en">Pablo</title>
@@ -214805,8 +214881,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Baba Glas yw arwr pawb heddiw. Mae'n werth y byd i gyd. Tybed pam? Baba Glas is in everyone's good books, but why?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/52a8f195-051c-4cb6-a88c-5ec8f16a4e96/cover"/>
-    <episode-num system="xmltv_ns">0.8.0</episode-num>
-    <episode-num system="onscreen">S1E9</episode-num>
+    <episode-num system="xmltv_ns">0.9.0</episode-num>
+    <episode-num system="onscreen">S1E10</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261223112000 +0000" stop="20261223112500 +0000">
     <title lang="en">Blociau Lliw</title>
@@ -215227,7 +215303,7 @@
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261224133000 +0000" stop="20261224140000 +0000">
-    <title lang="en">Gwilym Bowen Rhys: Anrheg o Lydaw</title>
+    <title lang="en">Anrheg o Lydaw</title>
     <desc lang="en">Mae Gwilym Bowen Rhys yn teithio i Lydaw dros gyfnod yr wyl i archwilio'r cysylltiadau hanesyddol rhwng Cymru a Llydaw. Gwilym Bowen Rhys explores historic links between Wales and Brittany.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/4b3394c1-4f02-47da-9541-7c1dc337146b/cover"/>
     <episode-num system="xmltv_ns">0.0.0</episode-num>
@@ -215385,8 +215461,8 @@
     <title lang="en">Cymylaubychain</title>
     <desc lang="en">Heno yw noson hira'r gaeaf ac mae Lleuad eisiau sglein gwerth chweil er mwyn iddi ddisgleirio drwy'r nos. It's the longest night of the winter and Lleuad wants to shine right through.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/099c112f-3840-4ccc-a654-93616a405e00/cover"/>
-    <episode-num system="xmltv_ns">0.14.0</episode-num>
-    <episode-num system="onscreen">S1E15</episode-num>
+    <episode-num system="xmltv_ns">0.15.0</episode-num>
+    <episode-num system="onscreen">S1E16</episode-num>
   </programme>
   <programme channel="S4C.uk" start="20261225061500 +0000" stop="20261225062000 +0000">
     <title lang="en">New: Blociau Lliw</title>
