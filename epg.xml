@@ -1163,6 +1163,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="4seven.uk" start="20261225020500 +0000" stop="20261225030500 +0000">
     <title lang="en">First Dates at Christmas</title>
@@ -1258,6 +1260,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="4seven.uk" start="20261226003000 +0000" stop="20261226023000 +0000">
     <title lang="en">Gogglebox 2026</title>
@@ -15028,7 +15032,7 @@
   <programme channel="AlJazeeraEnglish.qa" start="20261231043000 +0000" stop="20261231050000 +0000">
     <title lang="en">Talk to Al Jazeera</title>
     <desc lang="en">Comfort Ero and Mirjana Spoljaric: After a year of record-breaking humanitarian crises, NGO leaders talk peace, politics, and the laws of war.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d88c2f7f-69e0-4039-8f7f-a038b531984d/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/270cfd62-5675-4392-95f4-1ba2649842e9/cover"/>
   </programme>
   <programme channel="AlJazeeraEnglish.qa" start="20261231050000 +0000" stop="20261231053000 +0000">
     <title lang="en">News Live</title>
@@ -18907,25 +18911,15 @@
     <episode-num system="xmltv_ns">2025.3.0</episode-num>
     <episode-num system="onscreen">S2026E4</episode-num>
   </programme>
-  <programme channel="BBCNews.uk" start="20261225100000 +0000" stop="20261225103000 +0000">
+  <programme channel="BBCNews.uk" start="20261225100000 +0000" stop="20261225110000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f56409b4-6163-46dd-8d88-c08ada9524ef/cover"/>
   </programme>
-  <programme channel="BBCNews.uk" start="20261225103000 +0000" stop="20261225110000 +0000">
-    <title lang="en">AI Decoded</title>
-    <desc lang="en">2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0da0ff75-9263-43ca-b5d2-bba374f1f988/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20261225110000 +0000" stop="20261225113000 +0000">
+  <programme channel="BBCNews.uk" start="20261225110000 +0000" stop="20261225120000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f5db1a4a-4eb7-423b-93e2-be9c4cf652cc/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20261225113000 +0000" stop="20261225120000 +0000">
-    <title lang="en">What Happened?</title>
-    <desc lang="en">Dolly Parton's death sparked a huge outpouring of love - we look at why she meant so much to so many.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a5fe1dc6-fb58-4f6e-a01f-97e2b5e49de1/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20261225120000 +0000" stop="20261225123000 +0000">
     <title lang="en">BBC News</title>
@@ -46204,6 +46198,7 @@
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -47604,7 +47599,7 @@
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261226100000 +0000" stop="20261226140000 +0000">
     <title lang="en">Kelly Hinch</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fmnm0f.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Sportscene</title>
@@ -47632,7 +47627,7 @@
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261227100000 +0000" stop="20261227140000 +0000">
     <title lang="en">Kelly Hinch</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fmnm0f.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20261227140000 +0000" stop="20261227180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -47860,7 +47855,7 @@
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261228060000 +0000" stop="20261228090000 +0000">
     <title lang="en">John Acres</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hmj3zy.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8rl.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261228090000 +0000" stop="20261228100000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Take That</title>
@@ -47891,7 +47886,7 @@
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261229060000 +0000" stop="20261229090000 +0000">
     <title lang="en">John Acres</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hmj3zy.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8rl.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261229090000 +0000" stop="20261229100000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet James Blunt</title>
@@ -47922,7 +47917,7 @@
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261230060000 +0000" stop="20261230090000 +0000">
     <title lang="en">John Acres</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hmj3zy.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8rl.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261230090000 +0000" stop="20261230100000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Mel C</title>
@@ -47953,7 +47948,7 @@
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261231060000 +0000" stop="20261231090000 +0000">
     <title lang="en">John Acres</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hmj3zy.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8rl.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261231090000 +0000" stop="20261231100000 +0000">
     <title lang="en">The Best of Make a Difference Award Winners Meet</title>
@@ -49862,6 +49857,7 @@
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">BBC Introducing</title>
@@ -50297,7 +50293,7 @@
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261227100000 +0000" stop="20261227140000 +0000">
     <title lang="en">Fiona Sadler</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kn4.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kmc.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261227140000 +0000" stop="20261227180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -50323,7 +50319,7 @@
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261228100000 +0000" stop="20261228140000 +0000">
     <title lang="en">Fiona Sadler</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kn4.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kmc.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261228140000 +0000" stop="20261228180000 +0000">
     <title lang="en">Alex James</title>
@@ -50354,7 +50350,7 @@
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261229100000 +0000" stop="20261229140000 +0000">
     <title lang="en">Fiona Sadler</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kn4.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kmc.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261229140000 +0000" stop="20261229173000 +0000">
     <title lang="en">Alex James</title>
@@ -50385,7 +50381,7 @@
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261230100000 +0000" stop="20261230140000 +0000">
     <title lang="en">Fiona Sadler</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kn4.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kmc.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261230140000 +0000" stop="20261230180000 +0000">
     <title lang="en">Alex James</title>
@@ -50416,7 +50412,7 @@
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261231100000 +0000" stop="20261231140000 +0000">
     <title lang="en">Fiona Sadler</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kn4.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kmc.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261231140000 +0000" stop="20261231180000 +0000">
     <title lang="en">Alex James</title>
@@ -50786,7 +50782,7 @@
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261226100000 +0000" stop="20261226140000 +0000">
     <title lang="en">Kelly Hinch</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fmnm0f.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Sport</title>
@@ -50814,7 +50810,7 @@
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261227100000 +0000" stop="20261227140000 +0000">
     <title lang="en">Kelly Hinch</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fmnm0f.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261227140000 +0000" stop="20261227170000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -51614,12 +51610,14 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261226120000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261226180000 +0000" stop="20261226195500 +0000">
     <title lang="en">Upload</title>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261226195500 +0000" stop="20261226223000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261226223000 +0000" stop="20261227010000 +0000">
     <title lang="en">Jim Davis</title>
@@ -51704,6 +51702,7 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261229190000 +0000" stop="20261229223000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261229223000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -52018,6 +52017,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261226180000 +0000" stop="20261226190000 +0000">
     <title lang="en">The Life of Kevin Keegan: A Tribute</title>
@@ -52025,6 +52025,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261226190000 +0000" stop="20261226223000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261226223000 +0000" stop="20261227010000 +0000">
     <title lang="en">Jim Davis</title>
@@ -52077,6 +52078,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261228180000 +0000" stop="20261228200000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261228200000 +0000" stop="20261228220000 +0000">
     <title lang="en">JoJo Hatfield</title>
@@ -52107,6 +52109,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261229180000 +0000" stop="20261229200000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261229200000 +0000" stop="20261229220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -52137,6 +52140,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261230180000 +0000" stop="20261230220000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261230220000 +0000" stop="20261231010000 +0000">
     <title lang="en">The Late Show</title>
@@ -52801,7 +52805,7 @@
   </programme>
   <programme channel="BBCRadioNottingham.uk" start="20261231100000 +0000" stop="20261231140000 +0000">
     <title lang="en">Kelly Hinch</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lkf6hy.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fmnm0f.jpg"/>
   </programme>
   <programme channel="BBCRadioNottingham.uk" start="20261231140000 +0000" stop="20261231180000 +0000">
     <title lang="en">Charlie Burley</title>
@@ -53587,6 +53591,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -58804,7 +58809,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261225050600 +0000" stop="20261225060000 +0000">
     <title lang="en">Newsday</title>
-    <desc lang="en">Live news, business and sport from around the world.</desc>
+    <desc lang="en">Key European allies have called for the truce between Ukraine and Russia to be extended.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/89f1cdf9-5b70-4a3c-b8ec-c04b8475dfad/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261225060000 +0000" stop="20261225060600 +0000">
@@ -58814,7 +58819,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261225060600 +0000" stop="20261225070000 +0000">
     <title lang="en">Newsday</title>
-    <desc lang="en">Live news, business and sport from around the world.</desc>
+    <desc lang="en">Ukraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes - but there were 'dead and injured' from smaller drone attacks.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a97fbc03-69a3-4a70-aaf6-90e11c26d9e4/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261225070000 +0000" stop="20261225070600 +0000">
@@ -58824,7 +58829,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261225070600 +0000" stop="20261225080000 +0000">
     <title lang="en">Newsday</title>
-    <desc lang="en">Live news, business and sport from around the world.</desc>
+    <desc lang="en">Ukraine's President Volodymyr Zelensky said there had been no major aerial Russian strikes but there were 'dead and injured' from smaller drone attacks, shelling and gunfire.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/fabc2d71-0875-4c91-b0a8-d50ab10c9875/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261225080000 +0000" stop="20261225080600 +0000">
@@ -70594,7 +70599,7 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261229220000 +0000" stop="20261229230002 +0000">
     <title lang="en">Southeast Asia On A Plate</title>
-    <desc lang="en">Join our chefs as they embark on a journey to uncover the untold stories and unexpected twists in the genesis of some of the region's most beloved culinary treasures.</desc>
+    <desc lang="en">Join Chef Archie Prameswara as he uncovers a surprisingly rich history of tradition, adventure and innovation behind the creation of Rendang.</desc>
     <icon src="http://img.freeviewplay.net/e69fe1387b3ea06c94271c1d1e1f01b7f?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261229230002 +0000" stop="20261230000001 +0000">
@@ -70604,32 +70609,32 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261230000001 +0000" stop="20261230003001 +0000">
     <title lang="en">Adam &amp; Poh's Malaysia in Australia</title>
-    <desc lang="en">Adam Liaw and Poh Ling Yeow share their cultural heritage as they embark on some culinary adventures.</desc>
+    <desc lang="en">Two of Australia's favourite cooks, Adam Liaw and Poh Ling Yeow, are joining forces as they explore their Malaysian heritage on a flavour and laughter-filled adventure.</desc>
     <icon src="http://img.freeviewplay.net/e02eb43ba43ae13850c7fb28e8164e2b5?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230003001 +0000" stop="20261230010006 +0000">
     <title lang="en">Adam &amp; Poh's Malaysia in Australia</title>
-    <desc lang="en">Adam Liaw and Poh Ling Yeow share their cultural heritage as they embark on some culinary adventures.</desc>
+    <desc lang="en">Two of Australia's favourite cooks, Adam Liaw and Poh Ling Yeow, are joining forces as they explore their Malaysian heritage on a flavour and laughter-filled adventure.</desc>
     <icon src="http://img.freeviewplay.net/e02eb43ba43ae13850c7fb28e8164e2b5?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230010006 +0000" stop="20261230020004 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">Hundreds of Chinese citizens camp out in the California desert, waiting to be taken into custody by US Border Patrol. Meanwhile, in Ecuador, more of their compariots are following in their footsteps.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230020004 +0000" stop="20261230030004 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">The Chinese migrants arrive in Necocli, Colombia, and get ready to embark on the most dangerous part of the journey: a long trek through the Darien Gap.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230030004 +0000" stop="20261230040005 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">The Chinese migrants struggle to make their way through Mexico. Meanwhile sentiment towards migration is rapidly changing in the US.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230040005 +0000" stop="20261230050001 +0000">
     <title lang="en">Southeast Asia On A Plate</title>
-    <desc lang="en">Join our chefs as they embark on a journey to uncover the untold stories and unexpected twists in the genesis of some of the region's most beloved culinary treasures.</desc>
+    <desc lang="en">Join Chef Archie Prameswara as he uncovers a surprisingly rich history of tradition, adventure and innovation behind the creation of Rendang.</desc>
     <icon src="http://img.freeviewplay.net/e69fe1387b3ea06c94271c1d1e1f01b7f?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230050001 +0000" stop="20261230060000 +0000">
@@ -70639,32 +70644,32 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261230060000 +0000" stop="20261230063002 +0000">
     <title lang="en">Adam &amp; Poh's Malaysia in Australia</title>
-    <desc lang="en">Adam Liaw and Poh Ling Yeow share their cultural heritage as they embark on some culinary adventures.</desc>
+    <desc lang="en">Two of Australia's favourite cooks, Adam Liaw and Poh Ling Yeow, are joining forces as they explore their Malaysian heritage on a flavour and laughter-filled adventure.</desc>
     <icon src="http://img.freeviewplay.net/e02eb43ba43ae13850c7fb28e8164e2b5?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230063002 +0000" stop="20261230070002 +0000">
     <title lang="en">Adam &amp; Poh's Malaysia in Australia</title>
-    <desc lang="en">Adam Liaw and Poh Ling Yeow share their cultural heritage as they embark on some culinary adventures.</desc>
+    <desc lang="en">Two of Australia's favourite cooks, Adam Liaw and Poh Ling Yeow, are joining forces as they explore their Malaysian heritage on a flavour and laughter-filled adventure.</desc>
     <icon src="http://img.freeviewplay.net/e02eb43ba43ae13850c7fb28e8164e2b5?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230070002 +0000" stop="20261230080005 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">Hundreds of Chinese citizens camp out in the California desert, waiting to be taken into custody by US Border Patrol. Meanwhile, in Ecuador, more of their compariots are following in their footsteps.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230080005 +0000" stop="20261230090004 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">The Chinese migrants arrive in Necocli, Colombia, and get ready to embark on the most dangerous part of the journey: a long trek through the Darien Gap.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230090004 +0000" stop="20261230100000 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">The Chinese migrants struggle to make their way through Mexico. Meanwhile sentiment towards migration is rapidly changing in the US.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230100000 +0000" stop="20261230110002 +0000">
     <title lang="en">Southeast Asia On A Plate</title>
-    <desc lang="en">Join our chefs as they embark on a journey to uncover the untold stories and unexpected twists in the genesis of some of the region's most beloved culinary treasures.</desc>
+    <desc lang="en">Join Chef Archie Prameswara as he uncovers a surprisingly rich history of tradition, adventure and innovation behind the creation of Rendang.</desc>
     <icon src="http://img.freeviewplay.net/e69fe1387b3ea06c94271c1d1e1f01b7f?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230110002 +0000" stop="20261230120001 +0000">
@@ -70674,32 +70679,32 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261230120001 +0000" stop="20261230123001 +0000">
     <title lang="en">Adam &amp; Poh's Malaysia in Australia</title>
-    <desc lang="en">Adam Liaw and Poh Ling Yeow share their cultural heritage as they embark on some culinary adventures.</desc>
+    <desc lang="en">Two of Australia's favourite cooks, Adam Liaw and Poh Ling Yeow, are joining forces as they explore their Malaysian heritage on a flavour and laughter-filled adventure.</desc>
     <icon src="http://img.freeviewplay.net/e02eb43ba43ae13850c7fb28e8164e2b5?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230123001 +0000" stop="20261230130006 +0000">
     <title lang="en">Adam &amp; Poh's Malaysia in Australia</title>
-    <desc lang="en">Adam Liaw and Poh Ling Yeow share their cultural heritage as they embark on some culinary adventures.</desc>
+    <desc lang="en">Two of Australia's favourite cooks, Adam Liaw and Poh Ling Yeow, are joining forces as they explore their Malaysian heritage on a flavour and laughter-filled adventure.</desc>
     <icon src="http://img.freeviewplay.net/e02eb43ba43ae13850c7fb28e8164e2b5?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230130006 +0000" stop="20261230140004 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">Hundreds of Chinese citizens camp out in the California desert, waiting to be taken into custody by US Border Patrol. Meanwhile, in Ecuador, more of their compariots are following in their footsteps.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230140004 +0000" stop="20261230150004 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">The Chinese migrants arrive in Necocli, Colombia, and get ready to embark on the most dangerous part of the journey: a long trek through the Darien Gap.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230150004 +0000" stop="20261230160005 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">The Chinese migrants struggle to make their way through Mexico. Meanwhile sentiment towards migration is rapidly changing in the US.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230160005 +0000" stop="20261230170001 +0000">
     <title lang="en">Southeast Asia On A Plate</title>
-    <desc lang="en">Join our chefs as they embark on a journey to uncover the untold stories and unexpected twists in the genesis of some of the region's most beloved culinary treasures.</desc>
+    <desc lang="en">Join Chef Archie Prameswara as he uncovers a surprisingly rich history of tradition, adventure and innovation behind the creation of Rendang.</desc>
     <icon src="http://img.freeviewplay.net/e69fe1387b3ea06c94271c1d1e1f01b7f?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230170001 +0000" stop="20261230180000 +0000">
@@ -70709,33 +70714,38 @@
   </programme>
   <programme channel="CNAInternational.sg" start="20261230180000 +0000" stop="20261230183002 +0000">
     <title lang="en">Adam &amp; Poh's Malaysia in Australia</title>
-    <desc lang="en">Adam Liaw and Poh Ling Yeow share their cultural heritage as they embark on some culinary adventures.</desc>
+    <desc lang="en">Two of Australia's favourite cooks, Adam Liaw and Poh Ling Yeow, are joining forces as they explore their Malaysian heritage on a flavour and laughter-filled adventure.</desc>
     <icon src="http://img.freeviewplay.net/e02eb43ba43ae13850c7fb28e8164e2b5?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230183002 +0000" stop="20261230190002 +0000">
     <title lang="en">Adam &amp; Poh's Malaysia in Australia</title>
-    <desc lang="en">Adam Liaw and Poh Ling Yeow share their cultural heritage as they embark on some culinary adventures.</desc>
+    <desc lang="en">Two of Australia's favourite cooks, Adam Liaw and Poh Ling Yeow, are joining forces as they explore their Malaysian heritage on a flavour and laughter-filled adventure.</desc>
     <icon src="http://img.freeviewplay.net/e02eb43ba43ae13850c7fb28e8164e2b5?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230190002 +0000" stop="20261230200005 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">Hundreds of Chinese citizens camp out in the California desert, waiting to be taken into custody by US Border Patrol. Meanwhile, in Ecuador, more of their compariots are following in their footsteps.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230200005 +0000" stop="20261230210004 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">The Chinese migrants arrive in Necocli, Colombia, and get ready to embark on the most dangerous part of the journey: a long trek through the Darien Gap.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261230210004 +0000" stop="20261230220000 +0000">
     <title lang="en">Walk The Line</title>
-    <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
+    <desc lang="en">The Chinese migrants struggle to make their way through Mexico. Meanwhile sentiment towards migration is rapidly changing in the US.</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261230220000 +0000" stop="20261231000000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20261230220000 +0000" stop="20261230230000 +0000">
+    <title lang="en">Southeast Asia On A Plate</title>
     <desc lang="en">Join our chefs as they embark on a journey to uncover the untold stories and unexpected twists in the genesis of some of the region's most beloved culinary treasures.</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/e69fe1387b3ea06c94271c1d1e1f01b7f?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261230230000 +0000" stop="20261231000001 +0000">
+    <title lang="en">Secret Lives Of Trees</title>
+    <desc lang="en">There are around 3,000 Casuarinas in Singapore but 2,000 of them have appeared mysteriously in Coney Island. How did these Casuarina trees take over the marshy uninhabitable environment of the island?</desc>
+    <icon src="http://img.freeviewplay.net/e91dd503866eb4c6612a6191f51336c54?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20261231000000 +0000" stop="20261231020000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
@@ -72452,7 +72462,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261225063000 +0000" stop="20261225070000 +0000">
     <title lang="en">Visionaries</title>
-    <desc lang="en">Visionaries. A spotlight on extraordinary individuals and inspiring leaders in the fields of art, technology and sport through their meaningful conversations.</desc>
+    <desc lang="en">Qatar's Al Thani Sisters. In Qatar, two women are making their mark on the world in very different ways.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/98ce99fb-4362-4b04-8da7-783778698f64/cover"/>
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
@@ -72489,7 +72499,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261225093000 +0000" stop="20261225100000 +0000">
     <title lang="en">Visionaries</title>
-    <desc lang="en">Visionaries. A spotlight on extraordinary individuals and inspiring leaders in the fields of art, technology and sport through their meaningful conversations.</desc>
+    <desc lang="en">Qatar's Al Thani Sisters. In Qatar, two women are making their mark on the world in very different ways.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/98ce99fb-4362-4b04-8da7-783778698f64/cover"/>
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
@@ -72577,7 +72587,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261225220000 +0000" stop="20261225223000 +0000">
     <title lang="en">Visionaries</title>
-    <desc lang="en">Visionaries. A spotlight on extraordinary individuals and inspiring leaders in the fields of art, technology and sport through their meaningful conversations.</desc>
+    <desc lang="en">Qatar's Al Thani Sisters. In Qatar, two women are making their mark on the world in very different ways.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/98ce99fb-4362-4b04-8da7-783778698f64/cover"/>
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
@@ -72645,14 +72655,14 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261226070000 +0000" stop="20261226073000 +0000">
     <title lang="en">Visionaries</title>
-    <desc lang="en">Visionaries. A spotlight on extraordinary individuals and inspiring leaders in the fields of art, technology and sport through their meaningful conversations.</desc>
+    <desc lang="en">Qatar's Al Thani Sisters. In Qatar, two women are making their mark on the world in very different ways.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/98ce99fb-4362-4b04-8da7-783778698f64/cover"/>
     <episode-num system="xmltv_ns">1.0.0</episode-num>
     <episode-num system="onscreen">S2E1</episode-num>
   </programme>
   <programme channel="CNNInternational.uk" start="20261226073000 +0000" stop="20261226080000 +0000">
     <title lang="en">African Voices</title>
-    <desc lang="en">Episode 240. Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations.</desc>
+    <desc lang="en">Siba Mtongana, South African Celebrity Chef. South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a8e114ba-bfe1-4444-84db-e68b8c37542d/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2025.45.0</episode-num>
@@ -72666,7 +72676,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261226083000 +0000" stop="20261226090000 +0000">
     <title lang="en">Generation Next</title>
-    <desc lang="en">Angola.</desc>
+    <desc lang="en">Angola. With Angola poised to leapfrog ahead in the digital era, young entrepreneurs are dreaming big.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9930ce8f-4c8e-46f8-9eea-bee62417aeff/cover"/>
     <premiere/>
   </programme>
@@ -72678,7 +72688,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261226093000 +0000" stop="20261226100000 +0000">
     <title lang="en">CNN Creators</title>
-    <desc lang="en">Thursday, December 24, 2026 1130am ET.</desc>
+    <desc lang="en">Thursday, December 24, 2026 1130am ET. The CNN Creators reflect on their most swiped on stories of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/880e2471-f4d5-4976-9ac0-97fd5bbf253f/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261226100000 +0000" stop="20261226110000 +0000">
@@ -72689,7 +72699,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261226110000 +0000" stop="20261226113000 +0000">
     <title lang="en">African Voices</title>
-    <desc lang="en">Episode 240. Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations.</desc>
+    <desc lang="en">Siba Mtongana, South African Celebrity Chef. South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a8e114ba-bfe1-4444-84db-e68b8c37542d/cover"/>
     <episode-num system="xmltv_ns">2025.45.0</episode-num>
     <episode-num system="onscreen">S2026E46</episode-num>
@@ -72720,7 +72730,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261226150000 +0000" stop="20261226153000 +0000">
     <title lang="en">CNN Creators</title>
-    <desc lang="en">Thursday, December 24, 2026 1130am ET.</desc>
+    <desc lang="en">Thursday, December 24, 2026 1130am ET. The CNN Creators reflect on their most swiped on stories of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a3c3edb4-fc13-416a-a398-84dbc7b6f9ef/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261226153000 +0000" stop="20261226160000 +0000">
@@ -72779,7 +72789,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261226223000 +0000" stop="20261226230000 +0000">
     <title lang="en">CNN Creators</title>
-    <desc lang="en">Thursday, December 24, 2026 1130am ET.</desc>
+    <desc lang="en">Thursday, December 24, 2026 1130am ET. The CNN Creators reflect on their most swiped on stories of 2026.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c29c9277-412c-4a69-bf79-84513d9fa2c2/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261226230000 +0000" stop="20261227000000 +0000">
@@ -72818,19 +72828,19 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261227033000 +0000" stop="20261227040000 +0000">
     <title lang="en">African Voices</title>
-    <desc lang="en">Episode 240. Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations.</desc>
+    <desc lang="en">Siba Mtongana, South African Celebrity Chef. South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a8e114ba-bfe1-4444-84db-e68b8c37542d/cover"/>
     <episode-num system="xmltv_ns">2025.45.0</episode-num>
     <episode-num system="onscreen">S2026E46</episode-num>
   </programme>
   <programme channel="CNNInternational.uk" start="20261227040000 +0000" stop="20261227043000 +0000">
     <title lang="en">Generation Next</title>
-    <desc lang="en">Angola.</desc>
+    <desc lang="en">Angola. With Angola poised to leapfrog ahead in the digital era, young entrepreneurs are dreaming big.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9930ce8f-4c8e-46f8-9eea-bee62417aeff/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261227043000 +0000" stop="20261227044500 +0000">
     <title lang="en">Marketplace Africa</title>
-    <desc lang="en">Episode 606. Marketplace Africa offers unique access to the latest African market information, with a look at events and developments that impact the business world.</desc>
+    <desc lang="en">Africa's Health Tech Boom; Darshan Chandaria. Businesses across the continent are looking to bridge the gap when it comes to healthcare access.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/b1ae728a-9b05-4efe-bb79-99fc5667cf00/cover"/>
     <premiere/>
   </programme>
@@ -72871,7 +72881,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261227073000 +0000" stop="20261227074500 +0000">
     <title lang="en">Marketplace Africa</title>
-    <desc lang="en">Episode 606. Marketplace Africa offers unique access to the latest African market information, with a look at events and developments that impact the business world.</desc>
+    <desc lang="en">Africa's Health Tech Boom; Darshan Chandaria. Businesses across the continent are looking to bridge the gap when it comes to healthcare access.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/714931d6-5593-4edc-a0d3-5d5f1b3181ac/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261227074500 +0000" stop="20261227080000 +0000">
@@ -72904,7 +72914,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261227110000 +0000" stop="20261227113000 +0000">
     <title lang="en">Generation Next</title>
-    <desc lang="en">Angola.</desc>
+    <desc lang="en">Angola. With Angola poised to leapfrog ahead in the digital era, young entrepreneurs are dreaming big.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9930ce8f-4c8e-46f8-9eea-bee62417aeff/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261227113000 +0000" stop="20261227120000 +0000">
@@ -72957,14 +72967,14 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261227180000 +0000" stop="20261227183000 +0000">
     <title lang="en">African Voices</title>
-    <desc lang="en">Episode 240. Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations.</desc>
+    <desc lang="en">Siba Mtongana, South African Celebrity Chef. South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a8e114ba-bfe1-4444-84db-e68b8c37542d/cover"/>
     <episode-num system="xmltv_ns">2025.45.0</episode-num>
     <episode-num system="onscreen">S2026E46</episode-num>
   </programme>
   <programme channel="CNNInternational.uk" start="20261227183000 +0000" stop="20261227184500 +0000">
     <title lang="en">Marketplace Africa</title>
-    <desc lang="en">Episode 606. Marketplace Africa offers unique access to the latest African market information, with a look at events and developments that impact the business world.</desc>
+    <desc lang="en">Africa's Health Tech Boom; Darshan Chandaria. Businesses across the continent are looking to bridge the gap when it comes to healthcare access.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c774b228-8644-43f5-a88b-b359784afd93/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261227184500 +0000" stop="20261227190000 +0000">
@@ -73028,14 +73038,14 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261228030000 +0000" stop="20261228033000 +0000">
     <title lang="en">African Voices</title>
-    <desc lang="en">Episode 240. Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations.</desc>
+    <desc lang="en">Siba Mtongana, South African Celebrity Chef. South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a8e114ba-bfe1-4444-84db-e68b8c37542d/cover"/>
     <episode-num system="xmltv_ns">2025.45.0</episode-num>
     <episode-num system="onscreen">S2026E46</episode-num>
   </programme>
   <programme channel="CNNInternational.uk" start="20261228033000 +0000" stop="20261228034500 +0000">
     <title lang="en">Marketplace Africa</title>
-    <desc lang="en">Episode 606. Marketplace Africa offers unique access to the latest African market information, with a look at events and developments that impact the business world.</desc>
+    <desc lang="en">Africa's Health Tech Boom; Darshan Chandaria. Businesses across the continent are looking to bridge the gap when it comes to healthcare access.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/429e9eeb-3d4f-4fb8-b39d-7487d206b830/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261228034500 +0000" stop="20261228040000 +0000">
@@ -73165,7 +73175,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261228174500 +0000" stop="20261228180000 +0000">
     <title lang="en">African Voices</title>
-    <desc lang="en">Episode 240A. Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations.</desc>
+    <desc lang="en">Siba Mtongana, South African Celebrity Chef. South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e6a88842-a5b5-4c54-8040-176b18ce944e/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2025.42.0</episode-num>
@@ -73353,7 +73363,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261229174500 +0000" stop="20261229180000 +0000">
     <title lang="en">African Voices</title>
-    <desc lang="en">Episode 240B. Shining a spotlight on Africa's most influential and inspiring talents through in-depth, authentic conversations.</desc>
+    <desc lang="en">Siba Mtongana, South African Celebrity Chef. South African celebrity chef Siba Mtongana made history as the first Black South African chef to host a show on Food Network UK.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/268941bc-f474-4cad-a218-b4767975da12/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2025.43.0</episode-num>
@@ -73529,7 +73539,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20261230174500 +0000" stop="20261230180000 +0000">
     <title lang="en">Marketplace Africa</title>
-    <desc lang="en">Episode 606. Marketplace Africa offers unique access to the latest African market information, with a look at events and developments that impact the business world.</desc>
+    <desc lang="en">Africa's Health Tech Boom; Darshan Chandaria. Businesses across the continent are looking to bridge the gap when it comes to healthcare access.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/1c06b4f2-5235-4b3f-956d-e4920636c4b0/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20261230180000 +0000" stop="20261230190000 +0000">
@@ -77907,6 +77917,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4London.uk" start="20261227020000 +0000" stop="20261227030000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -78895,6 +78907,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Midlands.uk" start="20261227020000 +0000" stop="20261227030000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -79883,6 +79897,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4North.uk" start="20261227020000 +0000" stop="20261227030000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -80611,6 +80627,8 @@
     <desc lang="en">...Countdown Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
     <premiere/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1London.uk" start="20261224230000 +0000" stop="20261225000000 +0000">
     <title lang="en">New: The Last Leg of Christmas</title>
@@ -80877,6 +80895,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1London.uk" start="20261227030000 +0000" stop="20261227040000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -81598,6 +81618,8 @@
     <desc lang="en">...Countdown Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
     <premiere/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1North.uk" start="20261224230000 +0000" stop="20261225000000 +0000">
     <title lang="en">New: The Last Leg of Christmas</title>
@@ -81864,6 +81886,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1North.uk" start="20261227030000 +0000" stop="20261227040000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -82585,6 +82609,8 @@
     <desc lang="en">...Countdown Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
     <premiere/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1ROI.uk" start="20261224230000 +0000" stop="20261225000000 +0000">
     <title lang="en">New: The Last Leg of Christmas</title>
@@ -82851,6 +82877,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1ROI.uk" start="20261227030000 +0000" stop="20261227040000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -83572,6 +83600,8 @@
     <desc lang="en">...Countdown Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
     <premiere/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1Scotland.uk" start="20261224230000 +0000" stop="20261225000000 +0000">
     <title lang="en">New: The Last Leg of Christmas</title>
@@ -83838,6 +83868,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1Scotland.uk" start="20261227030000 +0000" stop="20261227040000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -84559,6 +84591,8 @@
     <desc lang="en">...Countdown Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
     <premiere/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1South.uk" start="20261224230000 +0000" stop="20261225000000 +0000">
     <title lang="en">New: The Last Leg of Christmas</title>
@@ -84825,6 +84859,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Plus1South.uk" start="20261227030000 +0000" stop="20261227040000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -85806,6 +85842,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4ROI.uk" start="20261227020000 +0000" stop="20261227030000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -86794,6 +86832,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Scotland.uk" start="20261227020000 +0000" stop="20261227030000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -87782,6 +87822,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4South.uk" start="20261227020000 +0000" stop="20261227030000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -88770,6 +88812,8 @@
     <title lang="en">8 Out of 10 Cats Does Countdown...</title>
     <desc lang="en">...Christmas Special: Cats Does Countdown does Christmas, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Judi Love. And Joe Wilkinson wreaks some festive havoc.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/04e38ac6-6c1c-4841-bba5-f29bd0fc04e9/cover"/>
+    <episode-num system="xmltv_ns">30.0.0</episode-num>
+    <episode-num system="onscreen">S31E1</episode-num>
   </programme>
   <programme channel="Channel4Ulster.uk" start="20261227020000 +0000" stop="20261227030000 +0000">
     <title lang="en">The Great Christmas Bake Off 2026</title>
@@ -118197,65 +118241,75 @@
     <desc lang="en">Listen to the best tunes from Guns N' Roses!</desc>
     <icon src="http://img.freeviewplay.net/f20a298c65d22293d005bb987974b1f90?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231002338 +0000" stop="20261231020000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231002338 +0000" stop="20261231015630 +0000">
+    <title lang="en">Lenny Kravitz: Lenny Live</title>
     <desc lang="en">GFull length concert films, documentaries and classic tracks from the likes of U2, Dire Straits, Bryan Ferry, Roxy Music and The Police.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f202051a0113974341fe665b74a72a4f1?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231020000 +0000" stop="20261231040000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231015630 +0000" stop="20261231034108 +0000">
+    <title lang="en">Def Leppard: Live Bramall Lane 2023</title>
     <desc lang="en">GFull length concert films, documentaries and classic tracks from the likes of U2, Dire Straits, Bryan Ferry, Roxy Music and The Police.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/fc55e5de8b9ea21738db91ac4fc0c14d1?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231040000 +0000" stop="20261231060000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231034108 +0000" stop="20261231051750 +0000">
+    <title lang="en">Dire Straits: Live in Concert</title>
     <desc lang="en">Some of the bands best performances of their most iconic tracks.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f4b913e7a85c38859e6ba33e2f559d2dd?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231060000 +0000" stop="20261231080000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231051750 +0000" stop="20261231065431 +0000">
+    <title lang="en">Huey Lewis and The News - Greatest Hits</title>
     <desc lang="en">Listen to the top tunes from Huey Lewis and The News.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/ffa23e464f8132cd6773e458e915a1a11?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231080000 +0000" stop="20261231100000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231065431 +0000" stop="20261231083130 +0000">
+    <title lang="en">Florence &amp; The Machine: Live At The Wilt</title>
     <desc lang="en">Florence + The Machine deliver an electrifying live performance, with Florence's powerful stage presence making every show unique.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f86a60c76995c463115cef465159bfcc1?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231100000 +0000" stop="20261231120000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231083130 +0000" stop="20261231101900 +0000">
+    <title lang="en">Simply Red: Live in Montreux (2003)</title>
     <desc lang="en">Simply Red live at Montreux 2003, performing songs from Home plus classic hits in a polished show led by Mick Hucknall.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f910eb76c5a55183217883bf171348229?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231120000 +0000" stop="20261231140000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231101900 +0000" stop="20261231115503 +0000">
+    <title lang="en">Jeff Healey Band: Live At Montreux 1999</title>
     <desc lang="en">Captured here for the first time ever is the Jeff Healey Band's 1999 performance at Montreux, Featuring 10 songs from their set, the band (Healey, Joe Rockman on bass, Pat Rush on guitar, and Tom Step</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f5e7482918498b8a311cc6d8203abf4a7?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231140000 +0000" stop="20261231160000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231115503 +0000" stop="20261231132218 +0000">
+    <title lang="en">Buddy Holly: Rave On (Documentary)</title>
     <desc lang="en">The story of Buddy Holly's brief but groundbreaking career, and the enduring legacy that shaped rock, pop and generations of artists.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/fd39c27fa1136f6a863557e9d6abaee7e?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231160000 +0000" stop="20261231180000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231132218 +0000" stop="20261231143050 +0000">
+    <title lang="en">Don McLean: American Pie (Classic Albums</title>
     <desc lang="en">Classic Albums explores Don McLean's iconic American Pie and its enduring musical legacy.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f243d2b118cd1827181a1d08ddc8090e1?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231180000 +0000" stop="20261231200000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231143050 +0000" stop="20261231172042 +0000">
+    <title lang="en">Def Leppard: Hits Vegas (2019)</title>
     <desc lang="en">Join Def Leppard during their final nights at their infamous Sin City residency at the Zappos Theatre in Planet Hollywood. Stunning video walls, two stages, great musicianship and a frenzied crowd mak</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f82faf9500b935897ecfd26e9d9f8f3f6?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231200000 +0000" stop="20261231220000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231172042 +0000" stop="20261231184348 +0000">
+    <title lang="en">Bryan Adams - The Best Of</title>
     <desc lang="en">Listen to the best tunes by Bryan Adams.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/fd999dfb1dca579c8d52b36630133b73b?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20261231220000 +0000" stop="20270101000000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20261231184348 +0000" stop="20261231203506 +0000">
+    <title lang="en">Duran Duran: A Diamond In The Mind Live</title>
     <desc lang="en">GFull length concert films, documentaries and classic tracks from the likes of U2, Dire Straits, Bryan Ferry, Roxy Music and The Police.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f7228eed4d35c8cdf01371e3df87cbc49?w=800"/>
+  </programme>
+  <programme channel="GIGS.uk" start="20261231203506 +0000" stop="20261231223932 +0000">
+    <title lang="en">Peter Gabriel: Secret World Live (1993)</title>
+    <desc lang="en">Filmed in Modena, Italy across two nights in November 1993 as part of Peter Gabriel's acclaimed Secret World Live tour, the show is elaborately presented and choreographed with two stages joined by a</desc>
+    <icon src="http://img.freeviewplay.net/ff539a96e33cdf109f99e15a398d65374?w=800"/>
+  </programme>
+  <programme channel="GIGS.uk" start="20261231223932 +0000" stop="20270101003000 +0000">
+    <title lang="en">Aerosmith: Rock For The Rising Sun (2011</title>
+    <desc lang="en">Aerosmith's emotional 2011 Japan tour, blending powerful live performances with intimate behind-the-scenes moments after Fukushima.</desc>
+    <icon src="http://img.freeviewplay.net/f94c5458fe2c78a2bdabbc6843693b5c8?w=800"/>
   </programme>
   <programme channel="GemsTV.uk" start="20261224220000 +0000" stop="20261224230000 +0000">
     <title lang="en">Deal of the Day</title>
@@ -119683,7 +119737,7 @@
   <programme channel="GreatAction.uk" start="20261226115000 +0000" stop="20261226124600 +0000">
     <title lang="en">The Sons Of Katie Elder</title>
     <desc lang="en">Western with John Wayne and Dean Martin. There are respects to pay and scores to settle when four brothers come home for their mother's funeral and learn the truth about their father's death. (1965)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a4e55003-97bb-4f0f-900f-926d9b9c6442/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/13c20e6d-8d0d-4948-a4ce-666cca00c26a/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226124600 +0000" stop="20261226125100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119693,12 +119747,12 @@
   <programme channel="GreatAction.uk" start="20261226125100 +0000" stop="20261226142000 +0000">
     <title lang="en">The Sons Of Katie Elder</title>
     <desc lang="en">Western with John Wayne and Dean Martin. There are respects to pay and scores to settle when four brothers come home for their mother's funeral and learn the truth about their father's death. (1965)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/48decb41-8f6b-43f7-97eb-ae8108757a6a/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/13c20e6d-8d0d-4948-a4ce-666cca00c26a/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226142000 +0000" stop="20261226151500 +0000">
     <title lang="en">The Man Who Shot Liberty Valance</title>
     <desc lang="en">Classic western with James Stewart and John Wayne. A lawyer and a rancher stand up to a notorious outlaw terrorising their town, but only one will ride to fame for finally bringing him down... (1962)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/62ef9ef3-a1e7-4c58-84df-b7238d0954e9/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0cf2ebf4-e0f1-4923-806f-a76d50cd97f2/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226151500 +0000" stop="20261226152000 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119708,12 +119762,12 @@
   <programme channel="GreatAction.uk" start="20261226152000 +0000" stop="20261226165500 +0000">
     <title lang="en">The Man Who Shot Liberty Valance</title>
     <desc lang="en">Classic western with James Stewart and John Wayne. A lawyer and a rancher stand up to a notorious outlaw terrorising their town, but only one will ride to fame for finally bringing him down... (1962)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a65aacdd-0b98-41eb-adfb-1fc9b4980e29/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0cf2ebf4-e0f1-4923-806f-a76d50cd97f2/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226165500 +0000" stop="20261226175100 +0000">
     <title lang="en">Lawman</title>
     <desc lang="en">Action-packed western starring Burt Lancaster. When an old man is shot in his town, an uncompromising lawman vows to track down the killers and bring them to justice - dead or alive (1971).</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/08d60021-f693-4e94-a766-2f7dcb453a89/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8ff708a7-9ea0-463f-beb6-1f4c766465ac/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226175100 +0000" stop="20261226175600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119723,12 +119777,12 @@
   <programme channel="GreatAction.uk" start="20261226175600 +0000" stop="20261226190500 +0000">
     <title lang="en">Lawman</title>
     <desc lang="en">Action-packed western starring Burt Lancaster. When an old man is shot in his town, an uncompromising lawman vows to track down the killers and bring them to justice - dead or alive (1971).</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d986fa61-678e-4339-bb2f-3457e685cafe/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8ff708a7-9ea0-463f-beb6-1f4c766465ac/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226190500 +0000" stop="20261226200100 +0000">
     <title lang="en">Joe Kidd</title>
     <desc lang="en">Classic western with Clint Eastwood and Robert Duvall. Trouble looms in New Mexico when an ex-bounty hunter is drawn into a brutal range war - and decides to deliver his own brand of justice... (1972)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e4debccd-cea5-49a8-9b1a-68d5dd84a470/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/36cdad9d-08e9-4681-9b02-1d1768bb9e88/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226200100 +0000" stop="20261226200600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119738,12 +119792,12 @@
   <programme channel="GreatAction.uk" start="20261226200600 +0000" stop="20261226210000 +0000">
     <title lang="en">Joe Kidd</title>
     <desc lang="en">Classic western with Clint Eastwood and Robert Duvall. Trouble looms in New Mexico when an ex-bounty hunter is drawn into a brutal range war - and decides to deliver his own brand of justice... (1972)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9ccfea22-30d6-41f3-b71c-f763f6c8d3aa/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/36cdad9d-08e9-4681-9b02-1d1768bb9e88/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226210000 +0000" stop="20261226215600 +0000">
     <title lang="en">Alien 3</title>
     <desc lang="en">Sci-fi sequel with Sigourney Weaver. Ripley's spaceship crash lands on a maximum-security prison planet. But she didn't come alone, and as the body count mounts, a horrifying truth emerges...(1992)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/71ad94f7-dabc-4568-9230-0c4e6913c28b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b88384e7-4c2e-4283-a67b-d58a6d6d2612/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226215600 +0000" stop="20261226220100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119753,12 +119807,12 @@
   <programme channel="GreatAction.uk" start="20261226220100 +0000" stop="20261226232500 +0000">
     <title lang="en">Alien 3</title>
     <desc lang="en">Sci-fi sequel with Sigourney Weaver. Ripley's spaceship crash lands on a maximum-security prison planet. But she didn't come alone, and as the body count mounts, a horrifying truth emerges...(1992)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/09243bed-a883-4698-95de-434af5b019cb/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/bc020c96-8686-4e3a-88eb-e1472a9361bd/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261226232500 +0000" stop="20261227002100 +0000">
     <title lang="en">Snatch</title>
     <desc lang="en">Guy Ritchie penned crime caper with Jason Statham and Brad Pitt. Gangsters, boxing promoters, amateur thieves and dodgy bookmakers fight to retrieve a diamond stolen from an Antwerp jeweller. (2000)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6d9270e9-7733-4ee6-be75-a73c8bd65dc2/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b572d8d8-22f4-4234-afa1-2502612aa245/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227002100 +0000" stop="20261227002600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119768,7 +119822,7 @@
   <programme channel="GreatAction.uk" start="20261227002600 +0000" stop="20261227014000 +0000">
     <title lang="en">Snatch</title>
     <desc lang="en">Guy Ritchie penned crime caper with Jason Statham and Brad Pitt. Gangsters, boxing promoters, amateur thieves and dodgy bookmakers fight to retrieve a diamond stolen from an Antwerp jeweller. (2000)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6facee54-6773-4276-b3f8-7dac9d252eda/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b572d8d8-22f4-4234-afa1-2502612aa245/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227014000 +0000" stop="20261227024000 +0000">
     <title lang="en">The Avengers</title>
@@ -119856,12 +119910,12 @@
   <programme channel="GreatAction.uk" start="20261227110000 +0000" stop="20261227121000 +0000">
     <title lang="en">The Battle of Britain</title>
     <desc lang="en">World War Two documentary taking an in-depth look at one of the most pivotal battles of the war, when, after the fall of France, Britain defended its skies against Germany's Luftwaffe. (2001)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6a7b78fa-1ef7-493a-9a26-39878e9639b5/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c5c2319b-ced7-4cf1-ab3c-f6b79b58373b/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227121000 +0000" stop="20261227130600 +0000">
     <title lang="en">Tumbleweed</title>
     <desc lang="en">When a stagecoach is attacked by bandits, the man meant to protect it is blamed for its destruction. Starring Audie Murphy and Lori Nelson. (1953)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3a1f6071-0630-4d1a-8050-bde80e30a7cc/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9b8c2757-bd8f-46a1-a4c4-43418cfbe024/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227130600 +0000" stop="20261227131100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119871,12 +119925,12 @@
   <programme channel="GreatAction.uk" start="20261227131100 +0000" stop="20261227140000 +0000">
     <title lang="en">Tumbleweed</title>
     <desc lang="en">When a stagecoach is attacked by bandits, the man meant to protect it is blamed for its destruction. Starring Audie Murphy and Lori Nelson. (1953)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1a81404b-4996-4305-8cf3-6a62302e75b1/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9b8c2757-bd8f-46a1-a4c4-43418cfbe024/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227140000 +0000" stop="20261227145600 +0000">
     <title lang="en">No Name on the Bullet</title>
     <desc lang="en">When a notorious gunslinger turns up to a town and refuses to leave, the townspeople band together to try and find a cowboy that can take him on. Starring Audie Murphy and Joan Drake. (1959)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2295580c-d836-4b81-909a-2f0c10824540/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8ad4920a-404e-4c02-b332-d4949e63dafd/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227145600 +0000" stop="20261227150100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119886,12 +119940,12 @@
   <programme channel="GreatAction.uk" start="20261227150100 +0000" stop="20261227154500 +0000">
     <title lang="en">No Name on the Bullet</title>
     <desc lang="en">When a notorious gunslinger turns up to a town and refuses to leave, the townspeople band together to try and find a cowboy that can take him on. Starring Audie Murphy and Joan Drake. (1959)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c5c40ba0-8cc0-4572-bfed-b72ed30d66a0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8ad4920a-404e-4c02-b332-d4949e63dafd/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227154500 +0000" stop="20261227164100 +0000">
     <title lang="en">Zulu Dawn</title>
     <desc lang="en">All-star epic with Peter O'Toole and Burt Lancaster. Under orders to invade the Zulu nation, will Lord Chelmsford's men meet their match in the Battle of Isandlwana? Based on a true story. (1979)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/00f965df-f512-42da-b9d2-d2a71c283eee/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b23a86a4-93b5-4b03-a2cd-82b4c1de73ce/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227164100 +0000" stop="20261227164600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119901,7 +119955,7 @@
   <programme channel="GreatAction.uk" start="20261227164600 +0000" stop="20261227181500 +0000">
     <title lang="en">Zulu Dawn</title>
     <desc lang="en">All-star epic with Peter O'Toole and Burt Lancaster. Under orders to invade the Zulu nation, will Lord Chelmsford's men meet their match in the Battle of Isandlwana? Based on a true story. (1979)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/67b7d6d9-1a20-4f96-8bfa-45ab87383845/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b23a86a4-93b5-4b03-a2cd-82b4c1de73ce/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227181500 +0000" stop="20261227191300 +0000">
     <title lang="en">Inferno</title>
@@ -119921,7 +119975,7 @@
   <programme channel="GreatAction.uk" start="20261227204500 +0000" stop="20261227214100 +0000">
     <title lang="en">Gone In 60 Seconds</title>
     <desc lang="en">Full-throttle action with Nicolas Cage and Angelina Jolie. With his kid brother's life at stake, can a legendary car thief pull off the ultimate heist - stealing 50 exotic autos in one night? (2000)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/00079d17-7ca9-45c5-ab05-4e5dab23bbf6/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f3a67c17-cef8-4d2b-8a95-0d7019c2534b/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227214100 +0000" stop="20261227214600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119931,7 +119985,7 @@
   <programme channel="GreatAction.uk" start="20261227214600 +0000" stop="20261227231000 +0000">
     <title lang="en">Gone In 60 Seconds</title>
     <desc lang="en">Full-throttle action with Nicolas Cage and Angelina Jolie. With his kid brother's life at stake, can a legendary car thief pull off the ultimate heist - stealing 50 exotic autos in one night? (2000)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/af81b50d-5769-46c4-a4bb-30210dfc9d81/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f3a67c17-cef8-4d2b-8a95-0d7019c2534b/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261227231000 +0000" stop="20261228000800 +0000">
     <title lang="en">Braven</title>
@@ -119946,12 +120000,12 @@
   <programme channel="GreatAction.uk" start="20261228001300 +0000" stop="20261228011000 +0000">
     <title lang="en">Braven</title>
     <desc lang="en">Snow-clad action with Jason Momoa. A logger finds a stash of drugs in his family's remote cabin - and it's soon a brutal, kill-or-be-killed stand-off when the traffickers return to claim it... (2018)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b2e7f10d-f89e-4444-b10b-21d1f44ffa1f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/382b4e2d-59d6-498b-99f3-8355accd3d26/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261228011000 +0000" stop="20261228020800 +0000">
     <title lang="en">The Commando</title>
     <desc lang="en">Action film starring Michael Jai White. A recovering DEA agent is forced to protect his own home and family from invasion. Also starring Mickey Rourke. (2022)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bef04797-0246-4a6f-8eab-ca228c39f963/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4302d629-1fa7-4c7f-90fa-c84e1a0db300/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261228020800 +0000" stop="20261228021300 +0000">
     <title lang="en">This Week Back Then</title>
@@ -119961,7 +120015,7 @@
   <programme channel="GreatAction.uk" start="20261228021300 +0000" stop="20261228031000 +0000">
     <title lang="en">The Commando</title>
     <desc lang="en">Action film starring Michael Jai White. A recovering DEA agent is forced to protect his own home and family from invasion. Also starring Mickey Rourke. (2022)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/49ef1044-09a4-44ab-8739-421269f53f63/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4302d629-1fa7-4c7f-90fa-c84e1a0db300/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261228031000 +0000" stop="20261228035500 +0000">
     <title lang="en">The Baron</title>
@@ -120051,7 +120105,7 @@
   <programme channel="GreatAction.uk" start="20261228130000 +0000" stop="20261228135600 +0000">
     <title lang="en">Force 10 From Navarone</title>
     <desc lang="en">Explosive sequel with Harrison Ford, Robert Shaw and Edward Fox. An elite strike force assembles in WWII Yugoslavia, but do they have the daring and dynamite to deal the Nazis a brutal blow? (1978)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/843bb613-134d-4b59-82f1-b3705feb922c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/fc8e6eb2-6d2d-4892-9ad1-36728a9c69af/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261228135600 +0000" stop="20261228140100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -120061,7 +120115,7 @@
   <programme channel="GreatAction.uk" start="20261228140100 +0000" stop="20261228152500 +0000">
     <title lang="en">Force 10 From Navarone</title>
     <desc lang="en">Explosive sequel with Harrison Ford, Robert Shaw and Edward Fox. An elite strike force assembles in WWII Yugoslavia, but do they have the daring and dynamite to deal the Nazis a brutal blow? (1978)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0b695a67-ae39-4cd2-b9aa-62f250d2b346/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/fc8e6eb2-6d2d-4892-9ad1-36728a9c69af/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261228152500 +0000" stop="20261228162100 +0000">
     <title lang="en">Big Lift</title>
@@ -120309,7 +120363,7 @@
   <programme channel="GreatAction.uk" start="20261229233000 +0000" stop="20261230002600 +0000">
     <title lang="en">Universal Soldier: A New Beginning</title>
     <desc lang="en">Super-soldier showdown with Dolph Lundgren and Jean-Claude Van Damme. Reanimated, reprogrammed and rearmed, can killing machine Luc Deveraux save the world from nuclear catastrophe? (2009)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0875471a-7569-4e11-bde3-1099aeb3063c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/38e980c9-2de7-44c2-b73a-eabc21791048/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261230002600 +0000" stop="20261230003100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -120319,7 +120373,7 @@
   <programme channel="GreatAction.uk" start="20261230003100 +0000" stop="20261230013500 +0000">
     <title lang="en">Universal Soldier: A New Beginning</title>
     <desc lang="en">Super-soldier showdown with Dolph Lundgren and Jean-Claude Van Damme. Reanimated, reprogrammed and rearmed, can killing machine Luc Deveraux save the world from nuclear catastrophe? (2009)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1c6057f4-ac5e-42aa-8ab5-99aac0904157/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/38e980c9-2de7-44c2-b73a-eabc21791048/cover"/>
   </programme>
   <programme channel="GreatAction.uk" start="20261230013500 +0000" stop="20261230023500 +0000">
     <title lang="en">The Unit</title>
@@ -120980,7 +121034,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261226125000 +0000" stop="20261226134600 +0000">
     <title lang="en">The Sons Of Katie Elder</title>
     <desc lang="en">Western with John Wayne and Dean Martin. There are respects to pay and scores to settle when four brothers come home for their mother's funeral and learn the truth about their father's death. (1965)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a4e55003-97bb-4f0f-900f-926d9b9c6442/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/13c20e6d-8d0d-4948-a4ce-666cca00c26a/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261226134600 +0000" stop="20261226135100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -120990,12 +121044,12 @@
   <programme channel="GreatActionPlus1.uk" start="20261226135100 +0000" stop="20261226152000 +0000">
     <title lang="en">The Sons Of Katie Elder</title>
     <desc lang="en">Western with John Wayne and Dean Martin. There are respects to pay and scores to settle when four brothers come home for their mother's funeral and learn the truth about their father's death. (1965)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/48decb41-8f6b-43f7-97eb-ae8108757a6a/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/13c20e6d-8d0d-4948-a4ce-666cca00c26a/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261226152000 +0000" stop="20261226161500 +0000">
     <title lang="en">The Man Who Shot Liberty Valance</title>
     <desc lang="en">Classic western with James Stewart and John Wayne. A lawyer and a rancher stand up to a notorious outlaw terrorising their town, but only one will ride to fame for finally bringing him down... (1962)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/62ef9ef3-a1e7-4c58-84df-b7238d0954e9/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0cf2ebf4-e0f1-4923-806f-a76d50cd97f2/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261226161500 +0000" stop="20261226162000 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121005,12 +121059,12 @@
   <programme channel="GreatActionPlus1.uk" start="20261226162000 +0000" stop="20261226175500 +0000">
     <title lang="en">The Man Who Shot Liberty Valance</title>
     <desc lang="en">Classic western with James Stewart and John Wayne. A lawyer and a rancher stand up to a notorious outlaw terrorising their town, but only one will ride to fame for finally bringing him down... (1962)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a65aacdd-0b98-41eb-adfb-1fc9b4980e29/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0cf2ebf4-e0f1-4923-806f-a76d50cd97f2/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261226175500 +0000" stop="20261226185100 +0000">
     <title lang="en">Lawman</title>
     <desc lang="en">Action-packed western starring Burt Lancaster. When an old man is shot in his town, an uncompromising lawman vows to track down the killers and bring them to justice - dead or alive (1971).</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/08d60021-f693-4e94-a766-2f7dcb453a89/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8ff708a7-9ea0-463f-beb6-1f4c766465ac/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261226185100 +0000" stop="20261226185600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121020,12 +121074,12 @@
   <programme channel="GreatActionPlus1.uk" start="20261226185600 +0000" stop="20261226200500 +0000">
     <title lang="en">Lawman</title>
     <desc lang="en">Action-packed western starring Burt Lancaster. When an old man is shot in his town, an uncompromising lawman vows to track down the killers and bring them to justice - dead or alive (1971).</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d986fa61-678e-4339-bb2f-3457e685cafe/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8ff708a7-9ea0-463f-beb6-1f4c766465ac/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261226200500 +0000" stop="20261226210100 +0000">
     <title lang="en">Joe Kidd</title>
     <desc lang="en">Classic western with Clint Eastwood and Robert Duvall. Trouble looms in New Mexico when an ex-bounty hunter is drawn into a brutal range war - and decides to deliver his own brand of justice... (1972)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e4debccd-cea5-49a8-9b1a-68d5dd84a470/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/36cdad9d-08e9-4681-9b02-1d1768bb9e88/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261226210100 +0000" stop="20261226210600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121035,12 +121089,12 @@
   <programme channel="GreatActionPlus1.uk" start="20261226210600 +0000" stop="20261226220000 +0000">
     <title lang="en">Joe Kidd</title>
     <desc lang="en">Classic western with Clint Eastwood and Robert Duvall. Trouble looms in New Mexico when an ex-bounty hunter is drawn into a brutal range war - and decides to deliver his own brand of justice... (1972)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/9ccfea22-30d6-41f3-b71c-f763f6c8d3aa/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/36cdad9d-08e9-4681-9b02-1d1768bb9e88/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261226220000 +0000" stop="20261226225600 +0000">
     <title lang="en">Alien 3</title>
     <desc lang="en">Sci-fi sequel with Sigourney Weaver. Ripley's spaceship crash lands on a maximum-security prison planet. But she didn't come alone, and as the body count mounts, a horrifying truth emerges...(1992)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/71ad94f7-dabc-4568-9230-0c4e6913c28b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b88384e7-4c2e-4283-a67b-d58a6d6d2612/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261226225600 +0000" stop="20261226230100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121050,12 +121104,12 @@
   <programme channel="GreatActionPlus1.uk" start="20261226230100 +0000" stop="20261227002500 +0000">
     <title lang="en">Alien 3</title>
     <desc lang="en">Sci-fi sequel with Sigourney Weaver. Ripley's spaceship crash lands on a maximum-security prison planet. But she didn't come alone, and as the body count mounts, a horrifying truth emerges...(1992)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/09243bed-a883-4698-95de-434af5b019cb/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/bc020c96-8686-4e3a-88eb-e1472a9361bd/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227002500 +0000" stop="20261227012100 +0000">
     <title lang="en">Snatch</title>
     <desc lang="en">Guy Ritchie penned crime caper with Jason Statham and Brad Pitt. Gangsters, boxing promoters, amateur thieves and dodgy bookmakers fight to retrieve a diamond stolen from an Antwerp jeweller. (2000)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6d9270e9-7733-4ee6-be75-a73c8bd65dc2/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b572d8d8-22f4-4234-afa1-2502612aa245/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227012100 +0000" stop="20261227012600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121065,7 +121119,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261227012600 +0000" stop="20261227024000 +0000">
     <title lang="en">Snatch</title>
     <desc lang="en">Guy Ritchie penned crime caper with Jason Statham and Brad Pitt. Gangsters, boxing promoters, amateur thieves and dodgy bookmakers fight to retrieve a diamond stolen from an Antwerp jeweller. (2000)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6facee54-6773-4276-b3f8-7dac9d252eda/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b572d8d8-22f4-4234-afa1-2502612aa245/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227024000 +0000" stop="20261227034000 +0000">
     <title lang="en">The Avengers</title>
@@ -121153,12 +121207,12 @@
   <programme channel="GreatActionPlus1.uk" start="20261227120000 +0000" stop="20261227131000 +0000">
     <title lang="en">The Battle of Britain</title>
     <desc lang="en">World War Two documentary taking an in-depth look at one of the most pivotal battles of the war, when, after the fall of France, Britain defended its skies against Germany's Luftwaffe. (2001)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6a7b78fa-1ef7-493a-9a26-39878e9639b5/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c5c2319b-ced7-4cf1-ab3c-f6b79b58373b/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227131000 +0000" stop="20261227140600 +0000">
     <title lang="en">Tumbleweed</title>
     <desc lang="en">When a stagecoach is attacked by bandits, the man meant to protect it is blamed for its destruction. Starring Audie Murphy and Lori Nelson. (1953)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3a1f6071-0630-4d1a-8050-bde80e30a7cc/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9b8c2757-bd8f-46a1-a4c4-43418cfbe024/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227140600 +0000" stop="20261227141100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121168,12 +121222,12 @@
   <programme channel="GreatActionPlus1.uk" start="20261227141100 +0000" stop="20261227150000 +0000">
     <title lang="en">Tumbleweed</title>
     <desc lang="en">When a stagecoach is attacked by bandits, the man meant to protect it is blamed for its destruction. Starring Audie Murphy and Lori Nelson. (1953)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1a81404b-4996-4305-8cf3-6a62302e75b1/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9b8c2757-bd8f-46a1-a4c4-43418cfbe024/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227150000 +0000" stop="20261227155600 +0000">
     <title lang="en">No Name on the Bullet</title>
     <desc lang="en">When a notorious gunslinger turns up to a town and refuses to leave, the townspeople band together to try and find a cowboy that can take him on. Starring Audie Murphy and Joan Drake. (1959)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2295580c-d836-4b81-909a-2f0c10824540/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8ad4920a-404e-4c02-b332-d4949e63dafd/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227155600 +0000" stop="20261227160100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121183,12 +121237,12 @@
   <programme channel="GreatActionPlus1.uk" start="20261227160100 +0000" stop="20261227164500 +0000">
     <title lang="en">No Name on the Bullet</title>
     <desc lang="en">When a notorious gunslinger turns up to a town and refuses to leave, the townspeople band together to try and find a cowboy that can take him on. Starring Audie Murphy and Joan Drake. (1959)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c5c40ba0-8cc0-4572-bfed-b72ed30d66a0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8ad4920a-404e-4c02-b332-d4949e63dafd/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227164500 +0000" stop="20261227174100 +0000">
     <title lang="en">Zulu Dawn</title>
     <desc lang="en">All-star epic with Peter O'Toole and Burt Lancaster. Under orders to invade the Zulu nation, will Lord Chelmsford's men meet their match in the Battle of Isandlwana? Based on a true story. (1979)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/00f965df-f512-42da-b9d2-d2a71c283eee/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b23a86a4-93b5-4b03-a2cd-82b4c1de73ce/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227174100 +0000" stop="20261227174600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121198,7 +121252,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261227174600 +0000" stop="20261227191500 +0000">
     <title lang="en">Zulu Dawn</title>
     <desc lang="en">All-star epic with Peter O'Toole and Burt Lancaster. Under orders to invade the Zulu nation, will Lord Chelmsford's men meet their match in the Battle of Isandlwana? Based on a true story. (1979)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/67b7d6d9-1a20-4f96-8bfa-45ab87383845/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b23a86a4-93b5-4b03-a2cd-82b4c1de73ce/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227191500 +0000" stop="20261227201300 +0000">
     <title lang="en">Inferno</title>
@@ -121218,7 +121272,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261227214500 +0000" stop="20261227224100 +0000">
     <title lang="en">Gone In 60 Seconds</title>
     <desc lang="en">Full-throttle action with Nicolas Cage and Angelina Jolie. With his kid brother's life at stake, can a legendary car thief pull off the ultimate heist - stealing 50 exotic autos in one night? (2000)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/00079d17-7ca9-45c5-ab05-4e5dab23bbf6/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f3a67c17-cef8-4d2b-8a95-0d7019c2534b/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261227224100 +0000" stop="20261227224600 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121228,7 +121282,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261227224600 +0000" stop="20261228001000 +0000">
     <title lang="en">Gone In 60 Seconds</title>
     <desc lang="en">Full-throttle action with Nicolas Cage and Angelina Jolie. With his kid brother's life at stake, can a legendary car thief pull off the ultimate heist - stealing 50 exotic autos in one night? (2000)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/af81b50d-5769-46c4-a4bb-30210dfc9d81/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f3a67c17-cef8-4d2b-8a95-0d7019c2534b/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261228001000 +0000" stop="20261228010800 +0000">
     <title lang="en">Braven</title>
@@ -121243,12 +121297,12 @@
   <programme channel="GreatActionPlus1.uk" start="20261228011300 +0000" stop="20261228021000 +0000">
     <title lang="en">Braven</title>
     <desc lang="en">Snow-clad action with Jason Momoa. A logger finds a stash of drugs in his family's remote cabin - and it's soon a brutal, kill-or-be-killed stand-off when the traffickers return to claim it... (2018)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b2e7f10d-f89e-4444-b10b-21d1f44ffa1f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/382b4e2d-59d6-498b-99f3-8355accd3d26/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261228021000 +0000" stop="20261228030800 +0000">
     <title lang="en">The Commando</title>
     <desc lang="en">Action film starring Michael Jai White. A recovering DEA agent is forced to protect his own home and family from invasion. Also starring Mickey Rourke. (2022)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bef04797-0246-4a6f-8eab-ca228c39f963/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4302d629-1fa7-4c7f-90fa-c84e1a0db300/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261228030800 +0000" stop="20261228031300 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121258,7 +121312,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261228031300 +0000" stop="20261228041000 +0000">
     <title lang="en">The Commando</title>
     <desc lang="en">Action film starring Michael Jai White. A recovering DEA agent is forced to protect his own home and family from invasion. Also starring Mickey Rourke. (2022)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/49ef1044-09a4-44ab-8739-421269f53f63/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4302d629-1fa7-4c7f-90fa-c84e1a0db300/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261228041000 +0000" stop="20261228045500 +0000">
     <title lang="en">The Baron</title>
@@ -121348,7 +121402,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261228140000 +0000" stop="20261228145600 +0000">
     <title lang="en">Force 10 From Navarone</title>
     <desc lang="en">Explosive sequel with Harrison Ford, Robert Shaw and Edward Fox. An elite strike force assembles in WWII Yugoslavia, but do they have the daring and dynamite to deal the Nazis a brutal blow? (1978)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/843bb613-134d-4b59-82f1-b3705feb922c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/fc8e6eb2-6d2d-4892-9ad1-36728a9c69af/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261228145600 +0000" stop="20261228150100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121358,7 +121412,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261228150100 +0000" stop="20261228162500 +0000">
     <title lang="en">Force 10 From Navarone</title>
     <desc lang="en">Explosive sequel with Harrison Ford, Robert Shaw and Edward Fox. An elite strike force assembles in WWII Yugoslavia, but do they have the daring and dynamite to deal the Nazis a brutal blow? (1978)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0b695a67-ae39-4cd2-b9aa-62f250d2b346/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/fc8e6eb2-6d2d-4892-9ad1-36728a9c69af/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261228162500 +0000" stop="20261228172100 +0000">
     <title lang="en">Big Lift</title>
@@ -121606,7 +121660,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261230003000 +0000" stop="20261230012600 +0000">
     <title lang="en">Universal Soldier: A New Beginning</title>
     <desc lang="en">Super-soldier showdown with Dolph Lundgren and Jean-Claude Van Damme. Reanimated, reprogrammed and rearmed, can killing machine Luc Deveraux save the world from nuclear catastrophe? (2009)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0875471a-7569-4e11-bde3-1099aeb3063c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/38e980c9-2de7-44c2-b73a-eabc21791048/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261230012600 +0000" stop="20261230013100 +0000">
     <title lang="en">This Week Back Then</title>
@@ -121616,7 +121670,7 @@
   <programme channel="GreatActionPlus1.uk" start="20261230013100 +0000" stop="20261230023500 +0000">
     <title lang="en">Universal Soldier: A New Beginning</title>
     <desc lang="en">Super-soldier showdown with Dolph Lundgren and Jean-Claude Van Damme. Reanimated, reprogrammed and rearmed, can killing machine Luc Deveraux save the world from nuclear catastrophe? (2009)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1c6057f4-ac5e-42aa-8ab5-99aac0904157/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/38e980c9-2de7-44c2-b73a-eabc21791048/cover"/>
   </programme>
   <programme channel="GreatActionPlus1.uk" start="20261230023500 +0000" stop="20261230033500 +0000">
     <title lang="en">The Unit</title>
@@ -130051,15 +130105,15 @@
     <desc lang="en">This is Heart Dance playing the best non-stop Club Classics.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8bf7bcdf-ab11-4e23-a847-9d3d824af634/cover"/>
   </programme>
-  <programme channel="HeartDance.uk" start="20261225180000 +0000" stop="20261225220000 +0000">
-    <title lang="en">Dev's All Star Christmas</title>
-    <desc lang="en">Join Dev Griffin on Christmas Day as he's joined by a host of legendary stars!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/02b5c62e-987f-437d-92be-2b280bf3b465/cover"/>
+  <programme channel="HeartDance.uk" start="20261225190000 +0000" stop="20261225210000 +0000">
+    <title lang="en">Heart Dance</title>
+    <desc lang="en">This is Heart Dance playing the best non-stop Club Classics.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/af3acdd7-13f6-4366-99b1-a26f39c391b7/cover"/>
   </programme>
-  <programme channel="HeartDance.uk" start="20261225220000 +0000" stop="20261226010000 +0000">
-    <title lang="en">Seb Bailey</title>
-    <desc lang="en">Seb Bailey keeps you company through the night, with music to turn up the feel good!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ebcf0c2d-2697-4e94-893e-fa328655c467/cover"/>
+  <programme channel="HeartDance.uk" start="20261225210000 +0000" stop="20261225230000 +0000">
+    <title lang="en">Heart Dance</title>
+    <desc lang="en">This is Heart Dance playing the best non-stop Club Classics.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e8dce65e-3c37-4e69-ba4d-5d3774ea7e31/cover"/>
   </programme>
   <programme channel="HeartDance.uk" start="20261225230000 +0000" stop="20261226010000 +0000">
     <title lang="en">Heart Dance</title>
@@ -178387,12 +178441,12 @@
   <programme channel="Now90s.uk" start="20261228060000 +0000" stop="20261228082500 +0000">
     <title lang="en">Pat Sharp's 30 Silly Songs!</title>
     <desc lang="en">The decade where we did the Bartman, took a Trip to Trumpton &amp; had Sex on the Beach! The 90s were full of nonsense &amp; Pat Sharp was the silliest of them all!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/83fddf39-8160-427d-b316-22eac9780fd0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/a21b196f-db3d-4258-9fb6-ca709942e8ae/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261228082500 +0000" stop="20261228090000 +0000">
     <title lang="en">Dangerously Cheesy!</title>
     <desc lang="en">There's nothing quite like a cheesy good party! Loaded with a guilty pleasures &amp; songs you know every word to, these are the greatest party anthems from the 90s &amp; 00s. Fact!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/84b7e3ee-1654-45a6-bea2-051b9b69c750/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/606acb63-0af9-33ec-8d67-f1c74660b720/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261228090000 +0000" stop="20261228110000 +0000">
     <title lang="en">That's NOT My Name! 1990-1999</title>
@@ -178402,27 +178456,27 @@
   <programme channel="Now90s.uk" start="20261228110000 +0000" stop="20261228130000 +0000">
     <title lang="en">Timmy Mallett's Brilliant 90s!</title>
     <desc lang="en">Loud shirts, foam mallet &amp; 25 huge videos of the decade are ready to go as Timmy Mallett brings us his Utterly Brilliant party!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/24f46928-16a8-4589-9fd6-535970e5e24c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8f43b41e-922f-4f43-806c-b051837ba18a/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261228130000 +0000" stop="20261228143000 +0000">
     <title lang="en">Great Song, Stupid Title! Top 20</title>
     <desc lang="en">Amazing songs, nonsense titles. So, Get UR Freak On while you are Chasing Pavements on your JCB!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d5a2658e-258f-4729-a0a9-6733db273a86/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/89bc2339-a1d3-3671-a27d-3bb5aaec44fc/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261228143000 +0000" stop="20261228150000 +0000">
     <title lang="en">Dangerously Cheesy!</title>
     <desc lang="en">There's nothing quite like a cheesy good party! Loaded with a guilty pleasures &amp; songs you know every word to, these are the greatest party anthems from the 90s &amp; 00s. Fact!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8923de8d-bff4-4155-afcc-328fb219e7b0/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/606acb63-0af9-33ec-8d67-f1c74660b720/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261228150000 +0000" stop="20261228220000 +0000">
     <title lang="en">Sing It Loud! 1990-1999</title>
     <desc lang="en">These are the greatest floor-filling party tracks of the 90s. Every tune an absolute belter, hand picked by us for you. Turn it up!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c321bf19-2274-4c9e-80ec-8e734db4018b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/389b5609-278f-4aae-9931-239e276f4fca/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261228220000 +0000" stop="20261229000000 +0000">
     <title lang="en">Steps' Ultimate 90s Party!</title>
     <desc lang="en">H, Claire, Lee, Lisa &amp; Faye bring you 25 sexy videos from a classic decade of pop! With Britney, Janet, Kylie &amp; Aqua, plus a couple of anthems from Steps themselves.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b22dcbab-b19e-46b9-90d0-57377e78743c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/127481dc-ad0e-476c-b574-fd5fe271742d/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261229000000 +0000" stop="20261229040000 +0000">
     <title lang="en">Mellow Moments!</title>
@@ -178432,22 +178486,22 @@
   <programme channel="Now90s.uk" start="20261229040000 +0000" stop="20261229060000 +0000">
     <title lang="en">Non-Stop 90s No.1s!</title>
     <desc lang="en">Every track a smash hit, every video a UK chart number one. What more could you possibly need in life?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5e652d50-011c-4425-a906-22c2424744a1/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/ecd659a4-05b0-46d7-92b7-9135b104f3b7/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261229060000 +0000" stop="20261229102000 +0000">
     <title lang="en">50 Stars That Ruled The 90s!</title>
     <desc lang="en">From Britney to Madonna and Robbie to Elton, these are the 50 biggest videos from the artists that ruled the 1990s. Every video a full on smash hit!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/db7526ae-4c9b-4d37-848e-52fb392fc08e/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/44f6aea3-0fc1-4ff8-8040-88889e03c84d/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261229102000 +0000" stop="20261229110000 +0000">
     <title lang="en">Don't Stop Movin!</title>
     <desc lang="en">Let the party begin. Huge feel good anthems &amp; sing-out-loud classics - all from the decade of dance!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cfb7393a-5c35-447d-8432-e50790da6eec/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/1b209d01-d7a8-3ab9-886c-4c0880627f52/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261229110000 +0000" stop="20261229123500 +0000">
     <title lang="en">Better Known for Other Things!</title>
     <desc lang="en">Actors that can sing? Who'd have thought! Abz runs down the great and the not so great of 90s singing comedians, soapstars, TV presenters &amp; Hollywood A-listers!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2798bcf4-7ac3-4b3c-b74d-3fb3440447f1/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/ce534b2d-b701-464f-b9c4-4f57f40d1431/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261229123500 +0000" stop="20261229130000 +0000">
     <title lang="en">Sold &amp; Downloaded: The UK's Best!</title>
@@ -178457,12 +178511,12 @@
   <programme channel="Now90s.uk" start="20261229130000 +0000" stop="20261229160000 +0000">
     <title lang="en">What The Heck Kept This Off No.1?!</title>
     <desc lang="en">Three hours of brilliant tunes from 2000-09, packed with names like Kylie, Rihanna, Adele, Robbie, Taylor, Pink and more... yet they all got stuck at no.2, despite being awesome!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/ce06aeb6-0fe0-48e4-aa42-75c5fd19b695/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b3d6c1c6-418f-347d-99f6-ca9ee4abd551/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261229160000 +0000" stop="20261229190000 +0000">
     <title lang="en">The NOW Yearbook 1999</title>
     <desc lang="en">Will the dreaded Millennium Bug spoil our fun? Of course it won't as Jenny Powell brings you polished pop, dance anthems, Lou Bega's ex-girlfriends &amp; Britney in school uniform!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/491145d3-233f-4cac-a2ae-637320e8e249/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/42b0272e-f7d3-4df2-a4b6-dc94c71778c5/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261229190000 +0000" stop="20261229200000 +0000">
     <title lang="en">Sold &amp; Downloaded: The UK's Best!</title>
@@ -178472,7 +178526,7 @@
   <programme channel="Now90s.uk" start="20261229200000 +0000" stop="20261229221000 +0000">
     <title lang="en">20 Years On - 2006's Best Sellers</title>
     <desc lang="en">A complete rundown of the 30 biggest selling UK singles in 2006, all smash hits 20 years ago! Plus a song about a JCB!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a33e2457-fdf4-4b3a-88b6-ef3f1d5fbbfd/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/a1e35c5b-345b-4774-b925-1f697fa2559e/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261229221000 +0000" stop="20261230030000 +0000">
     <title lang="en">Mellow Moments!</title>
@@ -178487,17 +178541,17 @@
   <programme channel="Now90s.uk" start="20261230040000 +0000" stop="20261230060000 +0000">
     <title lang="en">Nothing But The 90s Day!</title>
     <desc lang="en">Girl Power! Boyband pin-ups, Britpop &amp; High School Heroes! We're spending a whole day with the Smash Hits &amp; Guilty Pleasures of the 1990s!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/496ca7e1-ea01-4fde-9ae2-663831a957fb/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e72decf0-969e-4151-ba6d-de1ac11f9993/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261230060000 +0000" stop="20261230081000 +0000">
     <title lang="en">I'm Going Solo! Top 25</title>
     <desc lang="en">25 massive solo hits of the 90s: From artists broke up acrimoniously, to those who took a solo stint before returning to the warm bosom of their bands!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aba57b58-9d27-4721-a73d-16dd06d55cb6/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/009216dc-5da3-4823-b67a-5118eee2af05/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261230081000 +0000" stop="20261230090000 +0000">
     <title lang="en">Nothing But The 90s Day!</title>
     <desc lang="en">Girl Power! Boyband pin-ups, Britpop &amp; High School Heroes! We're spending a whole day with the Smash Hits &amp; Guilty Pleasures of the 1990s!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d3a1bf54-8cb0-4994-a210-5d0acb067850/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e72decf0-969e-4151-ba6d-de1ac11f9993/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261230090000 +0000" stop="20261230180500 +0000">
     <title lang="en">The NOW 100 of the 90s!</title>
@@ -178507,27 +178561,27 @@
   <programme channel="Now90s.uk" start="20261230180500 +0000" stop="20261230190000 +0000">
     <title lang="en">Nothing But The 90s Day!</title>
     <desc lang="en">Girl Power! Boyband pin-ups, Britpop &amp; High School Heroes! We're spending a whole day with the Smash Hits &amp; Guilty Pleasures of the 1990s!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bb8817d2-0bc8-4bdd-9c8e-b6f5e80e40d2/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e72decf0-969e-4151-ba6d-de1ac11f9993/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261230190000 +0000" stop="20261230204000 +0000">
     <title lang="en">20 Million Sellers of the 90s!</title>
     <desc lang="en">From Elton &amp; Aqua to Celine &amp; Cher - these all sold over a million in the 90s! But only one sold over 2 million - can you guess?</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d2c2146d-a8cd-4f67-abd9-78b1c7c59e6c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/fd483f34-01f3-4f92-805b-29619b14688f/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261230204000 +0000" stop="20261230210000 +0000">
     <title lang="en">Nothing But The 90s Day!</title>
     <desc lang="en">Girl Power! Boyband pin-ups, Britpop &amp; High School Heroes! We're spending a whole day with the Smash Hits &amp; Guilty Pleasures of the 1990s!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bc3568b0-bb92-44d8-b590-4fa6c25fd761/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e72decf0-969e-4151-ba6d-de1ac11f9993/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261230210000 +0000" stop="20261230233000 +0000">
     <title lang="en">Toby's 90s BoyBands v GirlGroups!</title>
     <desc lang="en">Toby Anstis with a journey through the decade, all mapped out through the bizarre fashion and questionable dance routines of the 90s boy bands and girl groups!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/65dc296f-9a38-466e-a581-0e56ece4cbfa/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0325a780-7a3f-4075-8419-5cca76101e31/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261230233000 +0000" stop="20261231000000 +0000">
     <title lang="en">90s Mellow Moments!</title>
     <desc lang="en">Kick back and relax with some mellow moments. Chilled to perfection.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/97c8da9f-84da-492a-9d6b-1ed9efc1f145/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7ca6af05-fd2d-49f8-bf1e-87abc69987f1/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261231000000 +0000" stop="20261231030000 +0000">
     <title lang="en">Mellow Moments!</title>
@@ -178537,7 +178591,7 @@
   <programme channel="Now90s.uk" start="20261231030000 +0000" stop="20261231060000 +0000">
     <title lang="en">A Million Love Songs!</title>
     <desc lang="en">A little bit of love in the 90s from the likes of Take That, George Michael, Boyzone, Whitney Houston, Celine Dion and a load more.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5b3e86ba-0de9-4524-a2ff-99565fc31010/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/bffd016a-1a64-465b-a2a5-dff86ab96a46/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261231060000 +0000" stop="20261231144000 +0000">
     <title lang="en">NOW 100 Hits: 00s Love Songs</title>
@@ -178547,32 +178601,32 @@
   <programme channel="Now90s.uk" start="20261231144000 +0000" stop="20261231150000 +0000">
     <title lang="en">New Year's Party Warm Up!</title>
     <desc lang="en">We're kick starting our New Years Party with the best floorfillers &amp; anthems the 90s &amp; 00s had to offer!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/837e5d27-aea0-4547-a492-dc40b4d74a93/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/734b09b7-a3e7-412a-b8ef-ecbf36d4ab19/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261231150000 +0000" stop="20261231181500 +0000">
     <title lang="en">Pat Sharp's 40 Guilty Pleasures!</title>
     <desc lang="en">Songs from the 00s that you really like, but are a bit too embarrassed to admit? If that's the case then Pat Sharp urges you to have a little less shame in your musical game!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d37c59f7-f3ac-4b68-992c-893ca0f15afc/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/87a61e35-f37d-39e2-9d59-80fbde541b74/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261231181500 +0000" stop="20261231190000 +0000">
     <title lang="en">New Year's Party Warm Up!</title>
     <desc lang="en">We're kick starting our New Years Party with the best floorfillers &amp; anthems the 90s &amp; 00s had to offer!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/069c2dc6-8afd-4a77-ad2d-9d106189ed76/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/734b09b7-a3e7-412a-b8ef-ecbf36d4ab19/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261231190000 +0000" stop="20261231225000 +0000">
     <title lang="en">Easy Cheesy! 1990 - 2009</title>
     <desc lang="en">Cheese lovers unite! Relive 1990-2009 with mozzarella melodies, brie-lliant chart-toppers and the cheesiest guilty pleasures around!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/00d5d264-371f-4743-a53a-02ef6b99efc5/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/aa47234c-77bc-3115-b14c-31f318bac3ba/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261231225000 +0000" stop="20261231230000 +0000">
     <title lang="en">The New Year's Pop Party!</title>
     <desc lang="en">The biggest party songs &amp; sing-out-loud anthems from the 90s &amp; 00s to provide the perfect soundtrack to your New Year's Party!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/bf981e69-135d-480f-bc4b-a50f2411b4e8/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/d0c987e4-a97e-408d-9859-d382bf602ad8/cover"/>
   </programme>
   <programme channel="Now90s.uk" start="20261231230000 +0000" stop="20270101013000 +0000">
     <title lang="en">Jenny's New Year's Party Poppers!</title>
     <desc lang="en">Jenny raided the NOW video archives for 40 of her favourite 00s party poppers! Whatever your flavour she's definitely got this New Year's party covered!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0c8f9704-c441-455f-8f23-f7c3ac1b8343/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4ae3fe24-16ec-4a98-99d8-49a98be35b08/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261224210000 +0000" stop="20261224234000 +0000">
     <title lang="en">Nicky Horne's Not So Silent Night!</title>
@@ -178767,7 +178821,7 @@
   <programme channel="NowRock.uk" start="20261228010000 +0000" stop="20261228050000 +0000">
     <title lang="en">Soft Rock Classics! 1980-1989</title>
     <desc lang="en">Guitar heavy laid-back tracks &amp; big power ballads - but every song has a huge chorus! Expect plenty of Fleetwood Mac, Foreigner, Pat Benatar &amp; U2.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2c53a344-07b8-4bbd-ae7a-a403a16279dd/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/46adeab2-0abf-4216-8b71-0181d43909e7/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261228050000 +0000" stop="20261228060000 +0000">
     <title lang="en">The Anthems!</title>
@@ -178797,7 +178851,7 @@
   <programme channel="NowRock.uk" start="20261228090000 +0000" stop="20261228110000 +0000">
     <title lang="en">20 Years Of Noise! The Class Of 06</title>
     <desc lang="en">26 mega anthems that are 20 years old this year! All hail the great work from 2006, featuring Keane, The Arctic Monkeys, Fall Out Boy, The Zutons, My Chemical Romance &amp; loads more!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b250209d-734a-4af9-9808-8250754b5dd5/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/b9c41483-05ba-4573-9919-0fb127e70d56/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261228110000 +0000" stop="20261228144500 +0000">
     <title lang="en">50 Biggest Rock Bands of The 00s</title>
@@ -178817,7 +178871,7 @@
   <programme channel="NowRock.uk" start="20261228160000 +0000" stop="20261228191500 +0000">
     <title lang="en">Rock's Most Streamed of the 00s!</title>
     <desc lang="en">Mark Goodier with a countdown of bands and artists who've had one rock song that has been viewed over a billion times since the 00s.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e5512916-30bf-40a2-8fc0-945df765b2ab/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/5584bd01-20ef-4cf1-8206-ef9df7d3490a/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261228191500 +0000" stop="20261228200000 +0000">
     <title lang="en">The Anthems!</title>
@@ -178837,7 +178891,7 @@
   <programme channel="NowRock.uk" start="20261229000000 +0000" stop="20261229041000 +0000">
     <title lang="en">No Intro Needed: 50 Rock Classics</title>
     <desc lang="en">50 legendary rock tracks you absolutely know - but how fast can you name them? One thing's for sure: after the first riff, they'll be stuck in your head all night long!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/466d54d2-7557-49b1-9cb0-f2de1d9267db/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/d070b98a-e983-4e25-9cc8-44731ff93fbc/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261229041000 +0000" stop="20261229060000 +0000">
     <title lang="en">Rated Rock! The No.1s</title>
@@ -178877,7 +178931,7 @@
   <programme channel="NowRock.uk" start="20261229180000 +0000" stop="20261229190000 +0000">
     <title lang="en">Linkin Park: Fan Favourites</title>
     <desc lang="en">Starting in 2001, here are the biggest rock songs from Linkin Park!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1800d70f-7670-4061-bfb9-de3c8686a018/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/76615307-de2e-338c-bffa-1880dde6bcaf/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261229190000 +0000" stop="20261229203500 +0000">
     <title lang="en">All Killer: Stateside Anthems!</title>
@@ -178907,7 +178961,7 @@
   <programme channel="NowRock.uk" start="20261230060000 +0000" stop="20261230063500 +0000">
     <title lang="en">Kurt Cobain: Fan Favourites</title>
     <desc lang="en">From 1991 to 1994 - 40 minutes of the biggest rock songs from the legendary Kurt Cobain!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d51059f5-e7a5-4696-932f-0246ee5b5358/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/e6c36896-41b9-3fcb-b7f3-a7ce2712c377/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261230063500 +0000" stop="20261230070000 +0000">
     <title lang="en">The 90s: Guitars, Grunge &amp; Glory!</title>
@@ -178932,12 +178986,12 @@
   <programme channel="NowRock.uk" start="20261230190000 +0000" stop="20261230221500 +0000">
     <title lang="en">Backtrack: 1st Ladies 2015-1980</title>
     <desc lang="en">In reverse: Starting in 2015, we're going back 35 years with the power ladies who really rock! Expect Pink, Hayley Williams, Sheryl Crow, Bonnie Tyler and many more!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/02dbe508-a12a-418b-955e-4816e772f48e/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7d403b6a-1fd1-3582-868b-f9a4b832fcf6/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261230221500 +0000" stop="20261230230000 +0000">
     <title lang="en">Legendary Rock: 1980-1989</title>
     <desc lang="en">These are the legendary rock stars that made the 80s! Expect Meat Loaf, Bonnie Tyler, Queen, Bon Jovi, AC/DC, Iron Maiden &amp; loads more!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e5fa879f-56b3-4f03-9eaa-1dbb7e8e440c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/47f83b34-4363-4748-83fe-6efa740e8c0c/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261230230000 +0000" stop="20261231013000 +0000">
     <title lang="en">Carol Decker's 80s Rock Chicks!</title>
@@ -178947,12 +179001,12 @@
   <programme channel="NowRock.uk" start="20261231013000 +0000" stop="20261231030000 +0000">
     <title lang="en">What Were They Wearing? 80s Rock</title>
     <desc lang="en">Big Hair, bold looks &amp; even bigger anthems! From leather &amp; spandex to new-wave style. Expect Bon Jovi, Def Leppard, Billy Idol, Van Halen, The Cure &amp; loads more!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/21a34781-0dc3-4307-b492-621d26ef92ee/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9d7f0e61-61fc-4209-8802-1bc37069cc50/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261231030000 +0000" stop="20261231050000 +0000">
     <title lang="en">The Glam Years!</title>
     <desc lang="en">1970-79, Glam, Glitter &amp; a big slice of classic rock! From flamboyant trailblazers to stadium anthems including Bowie, Alice Cooper, T.Rex, Slade, Queen, Suzi Quatro &amp; loads more!</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/a62447a7-5421-439a-a479-2bd04082aa17/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/beb35f5b-4743-4a3f-a0b3-7f5494aeec3b/cover"/>
   </programme>
   <programme channel="NowRock.uk" start="20261231050000 +0000" stop="20261231060000 +0000">
     <title lang="en">Rated Rock! The No.1s</title>
@@ -206038,17 +206092,23 @@
   <programme channel="ReallyPlus1.uk" start="20261227190000 +0000" stop="20261227200000 +0000">
     <title lang="en">Fantasy Homes By The Sea</title>
     <desc lang="en">A married couple search for home in Brighton and Eastbourne, East Sussex. They are looking for a sea-facing Victorian property for a budget of around £380,000. S2, Ep9</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0f32fb52-70a3-4f85-a62d-051e43f1693f/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/cebb82ec-7724-4d43-9fa1-53652fb33fec/cover"/>
+    <episode-num system="xmltv_ns">1.8.0</episode-num>
+    <episode-num system="onscreen">S2E9</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261227200000 +0000" stop="20261227210000 +0000">
     <title lang="en">Fantasy Homes By The Sea</title>
     <desc lang="en">A couple searching for the ultimate getaway home explore the Algarve in Southern Portugal. They are looking for a home near a golf course for a budget of around £600,000. S2, Ep10</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3d3d74ad-a77c-4547-afa1-417fd28e162b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/8e3aa8c7-f082-366b-bb9f-03e16dfde2e7/cover"/>
+    <episode-num system="xmltv_ns">1.9.0</episode-num>
+    <episode-num system="onscreen">S2E10</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261227210000 +0000" stop="20261227220000 +0000">
     <title lang="en">Fantasy Homes By The Sea</title>
     <desc lang="en">An ambitious army veteran decides to settle down and start a B&amp;B on the North Yorkshire heritage coast in Whitby. He has £350,000 to spend on a 5-bedroom property with sea views. S6, Ep1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/f9c05879-d6a0-47e5-9aa9-5e23209c67ee/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/2e70ea70-23f4-424f-aec0-eb47627b000d/cover"/>
+    <episode-num system="xmltv_ns">5.0.0</episode-num>
+    <episode-num system="onscreen">S6E1</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261227220000 +0000" stop="20261227230000 +0000">
     <title lang="en">Long Lost Family</title>
@@ -206060,7 +206120,9 @@
   <programme channel="ReallyPlus1.uk" start="20261227230000 +0000" stop="20261228000000 +0000">
     <title lang="en">Long Lost Family UK</title>
     <desc lang="en">Davina McCall and Nicky Campbell help a professional footballer searching for his birth mother and a woman wanting to share memories with her mother. S11, Ep1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/170ca290-e664-4a57-a438-0701996be8a1/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/4cb24d4d-e2e7-4d55-a809-0a010b8cb055/cover"/>
+    <episode-num system="xmltv_ns">10.0.0</episode-num>
+    <episode-num system="onscreen">S11E1</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261228000000 +0000" stop="20261228010000 +0000">
     <title lang="en">Help! My House Is Haunted</title>
@@ -206562,7 +206624,9 @@
   <programme channel="ReallyPlus1.uk" start="20261231070000 +0000" stop="20261231080000 +0000">
     <title lang="en">Fantasy Homes By The Sea</title>
     <desc lang="en">A woman longs to move back to Merseyside after 20 years. She has £600,000 to spend on a spacious property close to her family, that she can call home again. S7, Ep16</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7d332d73-71f8-421c-abe4-534d47d0c587/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/a69256d9-a6f6-49ec-9ab9-de78f959d618/cover"/>
+    <episode-num system="xmltv_ns">6.15.0</episode-num>
+    <episode-num system="onscreen">S7E16</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231080000 +0000" stop="20261231090000 +0000">
     <title lang="en">Cruise TV with LoveitBookit</title>
@@ -206572,77 +206636,107 @@
   <programme channel="ReallyPlus1.uk" start="20261231090000 +0000" stop="20261231100000 +0000">
     <title lang="en">Who Do You Think You Are?</title>
     <desc lang="en">Josh Widdicombe. Comedian Josh Widdicombe journeys through his extraordinary family history. He discovers an ancestor's very personal access to King Charles I. S18, Ep1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7f71dffa-8af5-4499-81c3-9dc7ea427b85/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/7f24c5ad-e434-4dda-889b-20b12a5b36bb/cover"/>
+    <episode-num system="xmltv_ns">17.0.0</episode-num>
+    <episode-num system="onscreen">S18E1</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231100000 +0000" stop="20261231110000 +0000">
     <title lang="en">Who Do You Think You Are?</title>
     <desc lang="en">Pixie Lott. Singer-songwriter Pixie Lott hopes to confirm a family story that she has Italian ancestry. Plus, she wonders whether there is music in her genes! S18, Ep2</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fa0cf8d9-81be-4c29-b806-03308eccb992/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c96c9620-cfce-47a6-9a66-87c13cbf3bc6/cover"/>
+    <episode-num system="xmltv_ns">17.4.0</episode-num>
+    <episode-num system="onscreen">S18E5</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231110000 +0000" stop="20261231120000 +0000">
     <title lang="en">Who Do You Think You Are?</title>
     <desc lang="en">Joe Sugg. YouTuber Joe Sugg discovers that an ancestor was involved in electrical telegraphs. Then, he learns another survived the Great Fire of London. S18, Ep3</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/62c7bfb4-9675-48f8-b0a7-f844ce0621e1/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/9e16debe-1fc6-4b8b-9b51-45321f9838de/cover"/>
+    <episode-num system="xmltv_ns">17.5.0</episode-num>
+    <episode-num system="onscreen">S18E6</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231120000 +0000" stop="20261231130000 +0000">
     <title lang="en">Who Do You Think You Are?</title>
     <desc lang="en">Dame Judi Dench. Dame Judi Dench's ancestry journey takes her to 16th-century Denmark and nobility. Later, she discovers an exciting Shakespearean link. S18, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/2bedd5dd-80fa-4cff-bbd3-2408d1fcd645/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/cae99b30-674e-4129-9521-e3132951be6b/cover"/>
+    <episode-num system="xmltv_ns">17.1.0</episode-num>
+    <episode-num system="onscreen">S18E2</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231130000 +0000" stop="20261231140000 +0000">
     <title lang="en">Who Do You Think You Are?</title>
     <desc lang="en">Richard Osman. Author Richard Osman learns of his Brighton roots. He discovers one of his ancestors was entangled in one of Brighton's most notorious murder trials. S18, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/e56997c4-cb04-4651-ba36-99f42cf7232c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/105add41-71ec-4cfa-b032-26ba9dd0269c/cover"/>
+    <episode-num system="xmltv_ns">18.1.0</episode-num>
+    <episode-num system="onscreen">S19E2</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231140000 +0000" stop="20261231150000 +0000">
     <title lang="en">Salvage Hunters</title>
     <desc lang="en">The X Factor. Drew seeks standout items to lure more customers to his shop. In Derbyshire, he finds a Regency picture frame, and buys a pair of Danish rattan chairs in Harrogate. S12, Ep3</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/69603abf-e756-4d68-b17f-248b0f58525a/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/598a35cc-6aa5-4d59-979c-4a818bc3e7c3/cover"/>
+    <episode-num system="xmltv_ns">11.2.0</episode-num>
+    <episode-num system="onscreen">S12E3</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231150000 +0000" stop="20261231160000 +0000">
     <title lang="en">Salvage Hunters</title>
     <desc lang="en">When Opportunity Knocks. Drew is always hunting undiscovered treasures. He has a rare chance to scour the wild items at Chester Zoo. And in Leicestershire, he unearths a royal relic. S12, Ep4</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/150c95d1-fd70-4b96-b969-06989554ffe7/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/6cb0bdb5-dab8-4e71-9d64-7e4a46051b19/cover"/>
+    <episode-num system="xmltv_ns">11.3.0</episode-num>
+    <episode-num system="onscreen">S12E4</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231160000 +0000" stop="20261231170000 +0000">
     <title lang="en">Salvage Hunters</title>
     <desc lang="en">Taking Risks. Drew's business has expanded so he needs twice as many items! He visits a quirky house in Suffolk, to discover a barn full of salvage from around the globe. S12, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/630375fb-93bf-4b84-962c-4e8f3f34efa7/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/80098402-c7a2-4dad-8b33-76cba1e39c84/cover"/>
+    <episode-num system="xmltv_ns">11.4.0</episode-num>
+    <episode-num system="onscreen">S12E5</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231170000 +0000" stop="20261231180000 +0000">
     <title lang="en">Salvage Hunters</title>
     <desc lang="en">Moving With The Times. When other businesses move with the times, Drew sees a chance to buy their unwanted stuff. In Essex, he finds a rare 1930s desk from a closing department store. S12, Ep6</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/50956e73-4bde-44fd-ab9f-31efabd62ed2/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/78c99edd-c920-4dae-aa74-eaf35edd0d9e/cover"/>
+    <episode-num system="xmltv_ns">11.5.0</episode-num>
+    <episode-num system="onscreen">S12E6</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231180000 +0000" stop="20261231190000 +0000">
     <title lang="en">Salvage Hunters</title>
     <desc lang="en">Belgium. Drew is in Belgium on a continental buying adventure. He visits the flea market in Tongeren and meets a renowned dealer who lives in a huge chateau. S12, Ep7</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c8a24373-8501-4337-9e41-d95a91a85874/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/afe7f73a-4b23-4f0c-8c39-536b06980bab/cover"/>
+    <episode-num system="xmltv_ns">11.6.0</episode-num>
+    <episode-num system="onscreen">S12E7</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231190000 +0000" stop="20261231200000 +0000">
     <title lang="en">The Repair Shop</title>
     <desc lang="en">Master saddler Susie is challenged to fix up a tiny shoe. Meanwhile, electronics expert Mark repairs a 1950s vacuum cleaner. S7, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3bc64e10-b96a-46a8-af8c-e823e5bdaef3/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/ad392578-b329-421c-837f-cdadb25cf932/cover"/>
+    <episode-num system="xmltv_ns">6.4.0</episode-num>
+    <episode-num system="onscreen">S7E5</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231200000 +0000" stop="20261231210000 +0000">
     <title lang="en">The Yorkshire Auction House</title>
     <desc lang="en">Tools And Treasures From Asia. The home of Alison's late parents is a fruitful hunting ground for auction-worthy items. Plus, Mark wants to shift his collection of Asian ornaments. S4, Ep9</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5b86e2e4-121b-40b2-9508-735bf75c390c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/ee411df5-958c-3a1f-8e03-6b9ee332f410/cover"/>
+    <episode-num system="xmltv_ns">3.8.0</episode-num>
+    <episode-num system="onscreen">S4E9</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231210000 +0000" stop="20261231220000 +0000">
     <title lang="en">Antiques Road Trip</title>
     <desc lang="en">The Buddha And The Lotus. In the southwest, Tahmina and David home in on exotic antiques, including Chinese silk and Indian tea paraphernalia. Will they dazzle at auction? S30, Ep19</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/180b21bd-b46e-465e-8c3b-88cd15ef116b/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/0a34289d-46f7-41c2-8955-fc2016da8a59/cover"/>
+    <episode-num system="xmltv_ns">29.18.0</episode-num>
+    <episode-num system="onscreen">S30E19</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231220000 +0000" stop="20261231230000 +0000">
     <title lang="en">Who Do You Think You Are?</title>
     <desc lang="en">Chris and Xand van Tulleken. Twin doctors Chris and Xand van Tulleken learn about their Dutch heritage, with stories of ambition, love and a link to a shameful part of history. S19, Ep5</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cd5e8516-036f-42bb-89ef-afe0ff406a79/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/71ccde05-a3bd-3e22-9e69-ba71426c2961/cover"/>
+    <episode-num system="xmltv_ns">19.4.0</episode-num>
+    <episode-num system="onscreen">S20E5</episode-num>
   </programme>
   <programme channel="ReallyPlus1.uk" start="20261231230000 +0000" stop="20270101000000 +0000">
     <title lang="en">The Bad Skin Clinic</title>
     <desc lang="en">Faces. Karmah hides the flaky skin on his face behind a mask and hat. Tired of being stared at, Olivia is desperate to get rid of a large keloid. S7, Ep1</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/727d61f4-75da-440a-82b5-424bc1f12ce5/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/c31ca5ea-4c1d-39fa-b304-9db5a8e0be7f/cover"/>
+    <episode-num system="xmltv_ns">5.9.0</episode-num>
+    <episode-num system="onscreen">S6E10</episode-num>
   </programme>
   <programme channel="RewindTV.uk" start="20261224220500 +0000" stop="20261224234000 +0000">
     <title lang="en">The Kenny Everett Naughty Joke Box</title>
@@ -216293,6 +216387,7 @@
   </programme>
   <programme channel="SkyArts.uk" start="20261231040000 +0000" stop="20261231043000 +0000">
     <title lang="en">Sky Arts Cinema Club</title>
+    <desc lang="en">This is Sky Arts SD</desc>
     <icon src="https://images.metadata.sky.com/pd-image/889d0e6c-8cd6-4473-bf59-627e6c041725/cover"/>
     <episode-num system="xmltv_ns">0.1.0</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
@@ -224360,94 +224455,94 @@
     <icon src="https://images.metadata.sky.com/pd-image/9ae16ee8-b907-4a26-b7c3-c73a6eefe4f2/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225060000 +0000" stop="20261225070000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/abf31d4e-06ac-494f-8567-6b0d986c5201/cover"/>
+    <title lang="en">Fashion Clearance with Caroline ,</title>
+    <desc lang="en">...Caroline  . Refresh your wardrobe with stylish clothing, fabulous fashion essentials and unmissable clearance deals.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ae41649c-b0aa-4553-8f4c-ff524693841e/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225070000 +0000" stop="20261225080000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Gold Clearance with Caroline ,</title>
+    <desc lang="en">...Caroline &amp; Vikram. Dive into our Gold Clearance for the chance to adorn in luxury, with pieces that shine without dimming your savings.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/95e58163-0991-497e-9c44-040f56bf773b/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225080000 +0000" stop="20261225090000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/0642558b-7420-4508-ad70-294c5b6ad018/cover"/>
+    <title lang="en">Gold Clearance with Caroline ,</title>
+    <desc lang="en">...Caroline &amp; Vikram. Dive into our Gold Clearance for the chance to adorn in luxury, with pieces that shine without dimming your savings.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/68d98bea-8d63-4141-b202-ab3a382c5d6d/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225090000 +0000" stop="20261225100000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Gold Clearance with Caroline ,</title>
+    <desc lang="en">...Caroline &amp; Vikram. Dive into our Gold Clearance for the chance to adorn in luxury, with pieces that shine without dimming your savings.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/aebce83b-7253-43ad-ac2d-c5ece7db3312/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225100000 +0000" stop="20261225110000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1462e78e-7da7-4152-b3b6-17cb254401a7/cover"/>
+    <title lang="en">Biggest Ever Christmas Clearance ,</title>
+    <desc lang="en">...Clearance with Andrew &amp; Buddhi. Don't miss our Biggest Ever Christmas Clearance, featuring fabulous festive finds and unmissable savings.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8cae5ac7-0004-4d87-9662-d8b671dae34c/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225110000 +0000" stop="20261225120000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Ever Christmas Clearance ,</title>
+    <desc lang="en">...Clearance with Andrew &amp; Buddhi. Don't miss our Biggest Ever Christmas Clearance, featuring fabulous festive finds and unmissable savings.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/06a545ed-980d-4252-855c-c59a8369f076/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225120000 +0000" stop="20261225130000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Ever Christmas Clearance ,</title>
+    <desc lang="en">...Clearance with Andrew &amp; Buddhi. Don't miss our Biggest Ever Christmas Clearance, featuring fabulous festive finds and unmissable savings.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/090d52a4-cc2a-4116-98e2-9f2382685505/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225130000 +0000" stop="20261225140000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Ever Christmas Clearance ,</title>
+    <desc lang="en">...Clearance with Andrew &amp; Buddhi. Don't miss our Biggest Ever Christmas Clearance, featuring fabulous festive finds and unmissable savings.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/648e5f84-5716-4c0b-a1be-17199d2bac99/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225140000 +0000" stop="20261225150000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Beauty Clearance with Mark ,</title>
+    <desc lang="en">...Mark  . Discover incredible savings in our Beauty Clearance! Shop top beauty products, from skincare to makeup, at unbeatable prices.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e494ef0d-220f-4f81-ab7e-2d6494e07f42/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225150000 +0000" stop="20261225160000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/97554d7e-f64c-43a5-a789-265a1e346ce6/cover"/>
+    <title lang="en">Biggest Handbag Clearance ,</title>
+    <desc lang="en">...with Mark. From chic totes to elegant clutches, our Handbag Collection is the ultimate accessory to complement any outfit.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ecab1b68-0e43-4a03-8c1f-2a9dfb505ce9/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225160000 +0000" stop="20261225170000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d30423eb-2ccf-45d2-80c9-780df7ccf748/cover"/>
+    <title lang="en">Biggest Handbag Clearance ,</title>
+    <desc lang="en">...with Mark. From chic totes to elegant clutches, our Handbag Collection is the ultimate accessory to complement any outfit.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b644b228-acdc-4a28-a25e-e61ea5796315/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225170000 +0000" stop="20261225180000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Biggest Handbag Clearance ,</title>
+    <desc lang="en">...with Mark. From chic totes to elegant clutches, our Handbag Collection is the ultimate accessory to complement any outfit.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0c29355c-b861-4da4-8f4c-35957b446226/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225180000 +0000" stop="20261225190000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1976fba0-4cf8-4b4f-9b60-fadb0c776dc6/cover"/>
+    <title lang="en">Ring Clearance with Mark</title>
+    <desc lang="en">...Mark. Don't miss our Ring Clearance! Discover stunning rings at unbeatable prices. Tune in now to add sparkle to your collection and grab these incredible deals before they're gone!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b0eef956-486d-468c-a5c7-cca2b04c5cdb/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225190000 +0000" stop="20261225200000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/7c543155-e39b-48e5-b9be-bcb2b10e499f/cover"/>
+    <title lang="en">Ring Clearance with Mark</title>
+    <desc lang="en">...Mark. Don't miss our Ring Clearance! Discover stunning rings at unbeatable prices. Tune in now to add sparkle to your collection and grab these incredible deals before they're gone!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/800a49c5-f012-415e-9d7d-52788940938e/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225200000 +0000" stop="20261225210000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Ring Clearance with Mark</title>
+    <desc lang="en">...Mark. Don't miss our Ring Clearance! Discover stunning rings at unbeatable prices. Tune in now to add sparkle to your collection and grab these incredible deals before they're gone!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a6921d3c-cc0a-40dc-8279-06699cc2fc9d/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225210000 +0000" stop="20261225220000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c65b65f6-c4ca-43e5-abf1-9f857575a6b8/cover"/>
+    <title lang="en">Ring Clearance with Mark</title>
+    <desc lang="en">...Mark. Don't miss our Ring Clearance! Discover stunning rings at unbeatable prices. Tune in now to add sparkle to your collection and grab these incredible deals before they're gone!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/80b4616f-523d-4a63-ba65-57d58f097dd2/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225220000 +0000" stop="20261225230000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/c24fdc01-a890-4c92-9c0d-4fd9aaa69347/cover"/>
+    <title lang="en">Royal Bali Collection Clearance ,</title>
+    <desc lang="en">...Collection Clearance with Jo. Explore our Royal Bali Collection! Handcrafted, intricate designs inspired by tradition, bringing timeless elegance to your jewellery collection.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/e3791e30-fd28-41de-8bd2-c03fb859f3b1/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261225230000 +0000" stop="20261226000000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Royal Bali Collection Clearance ,</title>
+    <desc lang="en">...Collection Clearance with Jo. Explore our Royal Bali Collection! Handcrafted, intricate designs inspired by tradition, bringing timeless elegance to your jewellery collection.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8efbd433-d8e0-4a9f-a9a3-ecf1f7de2e4a/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226000000 +0000" stop="20261226010000 +0000">
     <title lang="en">TJC Trust, Joy &amp; Community</title>
