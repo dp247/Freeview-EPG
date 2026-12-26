@@ -42415,20 +42415,20 @@
     <desc lang="en">Chetan Pathak sits in and takes your calls through the night. Call 08085 909693 (calls are free from mobiles and landlines). Text 85058 (charged at your standard message rate).</desc>
     <icon src="https://images.metadata.sky.com/pd-image/c51cc4ee-d80e-48e3-a6d6-92591547edfc/cover"/>
   </programme>
-  <programme channel="BBCR5L.uk" start="20261226050000 +0000" stop="20261226053000 +0000">
+  <programme channel="BBCR5L.uk" start="20261226050000 +0000" stop="20261226060000 +0000">
+    <title lang="en">5 Live Boxing with Steve Bunce</title>
+    <desc lang="en">Carl Frampton and Barry Jones join Steve Bunce to look back on the boxing year through the ten fights that defined 2026.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/6f1f6502-4f87-4c68-ad38-0a4d1b5647ed/cover"/>
+  </programme>
+  <programme channel="BBCR5L.uk" start="20261226060000 +0000" stop="20261226063000 +0000">
     <title lang="en">Football Daily - Rick &amp; Lloyd</title>
     <desc lang="en">Voices from across 5 Live Sport share their favourite moments of 2026 with Rick &amp; Lloyd. Plus, quizzes, New Year's resolutions, and a terrifying Santa.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a2b45928-272c-48c5-ba33-2d95ddb0682b/cover"/>
   </programme>
-  <programme channel="BBCR5L.uk" start="20261226053000 +0000" stop="20261226060000 +0000">
+  <programme channel="BBCR5L.uk" start="20261226063000 +0000" stop="20261226070000 +0000">
     <title lang="en">Football Daily</title>
     <desc lang="en">Kelly Somers revisits conversations with Alan Shearer, James Trafford and Leon Goretzka in this compilation of The Football Interview.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/9068fbf8-8b45-4496-b406-298271c6c647/cover"/>
-  </programme>
-  <programme channel="BBCR5L.uk" start="20261226060000 +0000" stop="20261226070000 +0000">
-    <title lang="en">5 Live Boxing with Steve Bunce</title>
-    <desc lang="en">Carl Frampton and Barry Jones join Steve Bunce to look back on the boxing year through the ten fights that defined 2026.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6f1f6502-4f87-4c68-ad38-0a4d1b5647ed/cover"/>
   </programme>
   <programme channel="BBCR5L.uk" start="20261226070000 +0000" stop="20261226090000 +0000">
     <title lang="en">Saturday Breakfast</title>
@@ -45980,6 +45980,7 @@
   <programme channel="BBCRadioBerkshire.uk" start="20261229190000 +0000" stop="20261229220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20261229220000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -46055,7 +46056,7 @@
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Ed Adoo</title>
@@ -46088,6 +46089,7 @@
   <programme channel="BBCRadioBristol.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -46171,11 +46173,11 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261229100000 +0000" stop="20261229140000 +0000">
     <title lang="en">Paris Troy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0d9qbs7.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hxxgw6.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261229140000 +0000" stop="20261229180000 +0000">
     <title lang="en">Claire Carter</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9t0bp.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gry9gh.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261229180000 +0000" stop="20261229190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet James Blunt</title>
@@ -46206,7 +46208,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261230140000 +0000" stop="20261230180000 +0000">
     <title lang="en">Claire Carter</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9t0bp.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gry9gh.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261230180000 +0000" stop="20261230190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Mel C</title>
@@ -46237,7 +46239,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261231140000 +0000" stop="20261231180000 +0000">
     <title lang="en">Claire Carter</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9t0bp.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gry9gh.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20261231180000 +0000" stop="20261231220000 +0000">
     <title lang="en">The Best of The Make a Difference Show</title>
@@ -46260,6 +46262,7 @@
   <programme channel="BBCRadioBristol.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Kevin Philemon</title>
@@ -46292,7 +46295,7 @@
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -46347,7 +46350,7 @@
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261228140000 +0000" stop="20261228180000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261228180000 +0000" stop="20261228190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Take That</title>
@@ -46379,7 +46382,7 @@
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261229140000 +0000" stop="20261229180000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261229180000 +0000" stop="20261229190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet James Blunt</title>
@@ -46388,6 +46391,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20261229190000 +0000" stop="20261229223000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261229223000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -46411,7 +46415,7 @@
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261230140000 +0000" stop="20261230180000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261230180000 +0000" stop="20261230190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Mel C</title>
@@ -46443,7 +46447,7 @@
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261231140000 +0000" stop="20261231180000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20261231180000 +0000" stop="20261231220000 +0000">
     <title lang="en">The Best of The Make a Difference Show</title>
@@ -46457,7 +46461,7 @@
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20270101060000 +0000" stop="20270101100000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20270101100000 +0000" stop="20270101140000 +0000">
     <title lang="en">Tom Jackson</title>
@@ -46465,6 +46469,7 @@
   <programme channel="BBCRadioCambridgeshire.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCambridgeshire.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Angelle Joseph</title>
@@ -46485,7 +46490,7 @@
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261226060000 +0000" stop="20261226090000 +0000">
     <title lang="en">Neil Caddy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8ks.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8rl.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261226090000 +0000" stop="20261226100000 +0000">
     <title lang="en">The Make a Difference Show: Dolly Parton Special</title>
@@ -46497,6 +46502,7 @@
   <programme channel="BBCRadioCornwall.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -46545,11 +46551,12 @@
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261228100000 +0000" stop="20261228140000 +0000">
     <title lang="en">Neil Caddy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8ks.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8rl.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261228140000 +0000" stop="20261228180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261228180000 +0000" stop="20261228190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Take That</title>
@@ -46576,7 +46583,7 @@
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261229100000 +0000" stop="20261229140000 +0000">
     <title lang="en">Neil Caddy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8ks.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8rl.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20261229140000 +0000" stop="20261229180000 +0000">
     <title lang="en">Matt Woodley</title>
@@ -46664,7 +46671,7 @@
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioCornwall.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Tom Williams</title>
@@ -46866,7 +46873,7 @@
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">The Evening Show</title>
@@ -47832,7 +47839,7 @@
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioDerby.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Letitia George</title>
@@ -47854,7 +47861,7 @@
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261226060000 +0000" stop="20261226090000 +0000">
     <title lang="en">Neil Caddy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8ks.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8rl.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261226090000 +0000" stop="20261226100000 +0000">
     <title lang="en">The Make a Difference Show: Dolly Parton Special</title>
@@ -47866,6 +47873,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -47893,6 +47901,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261227140000 +0000" stop="20261227170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261227170000 +0000" stop="20261227180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -47923,6 +47932,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261228140000 +0000" stop="20261228180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261228180000 +0000" stop="20261228190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Take That</title>
@@ -47962,6 +47972,7 @@
   <programme channel="BBCRadioDevon.uk" start="20261229190000 +0000" stop="20261229220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20261229220000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -48029,7 +48040,7 @@
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20270101060000 +0000" stop="20270101100000 +0000">
     <title lang="en">Neil Caddy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8ks.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0llr8rl.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20270101100000 +0000" stop="20270101140000 +0000">
     <title lang="en">Michael Chequer</title>
@@ -48037,7 +48048,7 @@
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioDevon.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Tom Williams</title>
@@ -49489,6 +49500,7 @@
   <programme channel="BBCRadioGloucestershire.uk" start="20261226150000 +0000" stop="20261226170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261226170000 +0000" stop="20261226180000 +0000">
     <title lang="en">Extra Time</title>
@@ -49612,7 +49624,7 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261230180000 +0000" stop="20261230190000 +0000">
     <title lang="en">Extra Time</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ptqxbx.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0p8g99c.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20261230190000 +0000" stop="20261230220000 +0000">
     <title lang="en">Dan Pascoe</title>
@@ -49661,7 +49673,7 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20270101180000 +0000" stop="20270101190000 +0000">
     <title lang="en">Jo Durrant Songs from the Shows</title>
@@ -49949,7 +49961,7 @@
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioJersey.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">BBC Introducing</title>
@@ -50317,7 +50329,7 @@
   </programme>
   <programme channel="BBCRadioKent.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioKent.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Kamilah McInnis</title>
@@ -50407,6 +50419,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261228180000 +0000" stop="20261228190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261228190000 +0000" stop="20261228220000 +0000">
     <title lang="en">Raees Khan</title>
@@ -50438,6 +50451,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261229173000 +0000" stop="20261229190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261229190000 +0000" stop="20261229220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -50469,6 +50483,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20261230180000 +0000" stop="20261230190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20261230190000 +0000" stop="20261230220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -50518,6 +50533,7 @@
   <programme channel="BBCRadioLancashire.uk" start="20270101140000 +0000" stop="20270101193000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20270101193000 +0000" stop="20270101220000 +0000">
     <title lang="en">Emma Millen</title>
@@ -50875,6 +50891,7 @@
   <programme channel="BBCRadioLeicester.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Dean Jackson</title>
@@ -50906,6 +50923,7 @@
   <programme channel="BBCRadioLeicester.uk" start="20261227170000 +0000" stop="20261227200000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261227200000 +0000" stop="20261227220000 +0000">
     <title lang="en">Dotun Adebayo</title>
@@ -50972,6 +50990,7 @@
   <programme channel="BBCRadioLeicester.uk" start="20261229190000 +0000" stop="20261229220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20261229220000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -51047,7 +51066,7 @@
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioLeicester.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Letitia George</title>
@@ -51685,14 +51704,14 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261226120000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261226180000 +0000" stop="20261226195500 +0000">
     <title lang="en">Upload</title>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261226195500 +0000" stop="20261226223000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261226223000 +0000" stop="20261227010000 +0000">
     <title lang="en">Jim Davis</title>
@@ -51777,7 +51796,7 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261229190000 +0000" stop="20261229223000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20261229223000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -51853,7 +51872,7 @@
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioManchester.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">UK Black</title>
@@ -52079,7 +52098,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261226180000 +0000" stop="20261226190000 +0000">
     <title lang="en">The Life of Kevin Keegan: A Tribute</title>
@@ -52087,7 +52106,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261226190000 +0000" stop="20261226223000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261226223000 +0000" stop="20261227010000 +0000">
     <title lang="en">Jim Davis</title>
@@ -52140,7 +52159,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261228180000 +0000" stop="20261228200000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261228200000 +0000" stop="20261228220000 +0000">
     <title lang="en">JoJo Hatfield</title>
@@ -52171,7 +52190,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261229180000 +0000" stop="20261229200000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261229200000 +0000" stop="20261229220000 +0000">
     <title lang="en">Joel Mitchell</title>
@@ -52202,7 +52221,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261230180000 +0000" stop="20261230220000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20261230220000 +0000" stop="20261231010000 +0000">
     <title lang="en">The Late Show</title>
@@ -52247,7 +52266,7 @@
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNewcastle.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Emma Millen</title>
@@ -52281,6 +52300,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20261226140000 +0000" stop="20261226170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261226170000 +0000" stop="20261226180000 +0000">
     <title lang="en">Canary Call</title>
@@ -52338,7 +52358,7 @@
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261228140000 +0000" stop="20261228180000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261228180000 +0000" stop="20261228190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Take That</title>
@@ -52369,7 +52389,7 @@
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261229140000 +0000" stop="20261229180000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261229180000 +0000" stop="20261229190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet James Blunt</title>
@@ -52378,6 +52398,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20261229190000 +0000" stop="20261229220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261229220000 +0000" stop="20261229223000 +0000">
     <title lang="en">Canary Call</title>
@@ -52404,7 +52425,7 @@
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261230140000 +0000" stop="20261230180000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261230180000 +0000" stop="20261230190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Mel C</title>
@@ -52435,7 +52456,7 @@
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261231140000 +0000" stop="20261231180000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20261231180000 +0000" stop="20261231220000 +0000">
     <title lang="en">The Best of The Make a Difference Show</title>
@@ -52449,7 +52470,7 @@
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20270101060000 +0000" stop="20270101100000 +0000">
     <title lang="en">Amir Suleman</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw25v.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mkw1qb.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20270101100000 +0000" stop="20270101140000 +0000">
     <title lang="en">Graham Barnard</title>
@@ -52458,6 +52479,7 @@
   <programme channel="BBCRadioNorfolk.uk" start="20270101140000 +0000" stop="20270101170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioNorfolk.uk" start="20270101170000 +0000" stop="20270101180000 +0000">
     <title lang="en">Canary Call</title>
@@ -52494,6 +52516,7 @@
   <programme channel="BBCRadioNorthampton.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioNorthampton.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -52588,6 +52611,7 @@
   <programme channel="BBCRadioNorthampton.uk" start="20261229190000 +0000" stop="20261229220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioNorthampton.uk" start="20261229220000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -52665,7 +52689,7 @@
   </programme>
   <programme channel="BBCRadioNorthampton.uk" start="20270101140000 +0000" stop="20270101190000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNorthampton.uk" start="20270101190000 +0000" stop="20270101220000 +0000">
     <title lang="en">Angelle Joseph</title>
@@ -52879,7 +52903,7 @@
   </programme>
   <programme channel="BBCRadioNottingham.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioNottingham.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Letitia George</title>
@@ -53045,7 +53069,7 @@
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20261226060000 +0000" stop="20261226090000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dr23.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20261226090000 +0000" stop="20261226100000 +0000">
     <title lang="en">The Make a Difference Show: Dolly Parton Special</title>
@@ -53080,7 +53104,7 @@
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20261227100000 +0000" stop="20261227140000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dr23.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20261227140000 +0000" stop="20261227180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -53226,7 +53250,7 @@
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20270101100000 +0000" stop="20270101140000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dr23.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20270101140000 +0000" stop="20270101200000 +0000">
     <title lang="en">Football Heaven Live</title>
@@ -53424,6 +53448,7 @@
   <programme channel="BBCRadioShropshire.uk" start="20261226150000 +0000" stop="20261226180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -53477,6 +53502,7 @@
   <programme channel="BBCRadioShropshire.uk" start="20261228140000 +0000" stop="20261228180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20261228180000 +0000" stop="20261228190000 +0000">
     <title lang="en">The Make a Difference Award Winners Meet Take That</title>
@@ -53516,6 +53542,7 @@
   <programme channel="BBCRadioShropshire.uk" start="20261229190000 +0000" stop="20261229220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20261229220000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -53547,6 +53574,7 @@
   <programme channel="BBCRadioShropshire.uk" start="20261230190000 +0000" stop="20261230220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20261230220000 +0000" stop="20261231010000 +0000">
     <title lang="en">The Late Show</title>
@@ -53591,7 +53619,7 @@
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Merisha Stevenson</title>
@@ -53622,7 +53650,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -53790,7 +53818,7 @@
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Total Sport</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cv5g5c.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k9c3vz.jpg"/>
   </programme>
   <programme channel="BBCRadioSurrey.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Ed Adoo</title>
@@ -54142,6 +54170,7 @@
   <programme channel="BBCRadioThreeCounties.uk" start="20261226150000 +0000" stop="20261226170000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261226170000 +0000" stop="20261226180000 +0000">
     <title lang="en">5-0-5</title>
@@ -54240,6 +54269,7 @@
   <programme channel="BBCRadioThreeCounties.uk" start="20261229190000 +0000" stop="20261229220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20261229220000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -54318,6 +54348,7 @@
   <programme channel="BBCRadioThreeCounties.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioThreeCounties.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Angelle Joseph</title>
@@ -54338,7 +54369,7 @@
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261226060000 +0000" stop="20261226090000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dr23.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261226090000 +0000" stop="20261226100000 +0000">
     <title lang="en">The Make a Difference Show: Dolly Parton Special</title>
@@ -54350,6 +54381,7 @@
   <programme channel="BBCRadioYork.uk" start="20261226140000 +0000" stop="20261226180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261226180000 +0000" stop="20261226200000 +0000">
     <title lang="en">Upload</title>
@@ -54372,7 +54404,7 @@
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261227100000 +0000" stop="20261227140000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dr23.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261227140000 +0000" stop="20261227180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -54412,6 +54444,7 @@
   <programme channel="BBCRadioYork.uk" start="20261228190000 +0000" stop="20261228220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261228220000 +0000" stop="20261229010000 +0000">
     <title lang="en">The Late Show</title>
@@ -54444,6 +54477,7 @@
   <programme channel="BBCRadioYork.uk" start="20261229190000 +0000" stop="20261229220000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20261229220000 +0000" stop="20261230010000 +0000">
     <title lang="en">The Late Show</title>
@@ -54517,11 +54551,12 @@
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270101100000 +0000" stop="20270101140000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dr23.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Coverage of the day's local sport action</desc>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0cjf0b4.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270101180000 +0000" stop="20270101220000 +0000">
     <title lang="en">Sile Sibanda</title>
@@ -58764,7 +58799,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261226060600 +0000" stop="20261226070000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">At least 11 people have been injured in an overnight Russian ballistic missile attack on Ukraine's capital.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bf264e9c-52f5-42a3-9f3a-e927c183f26f/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261226070000 +0000" stop="20261226070600 +0000">
@@ -58774,7 +58809,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261226070600 +0000" stop="20261226080000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">The two-day ceasefire was the first of three brokered by the US to cover the holiday period.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/be140c49-b0ce-4ccd-abfc-383b3fddb185/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261226080000 +0000" stop="20261226080600 +0000">
@@ -58784,7 +58819,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20261226080600 +0000" stop="20261226090000 +0000">
     <title lang="en">Weekend</title>
-    <desc lang="en">A review of the week with the latest news.</desc>
+    <desc lang="en">Mohamed Mounir, one of Egypt's biggest stars, has died in Cairo aged 72.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5a9c7826-bbda-4c91-92c8-6248e486f3e5/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20261226090000 +0000" stop="20261226090600 +0000">
@@ -70803,69 +70838,74 @@
     <desc lang="en">Tens of thousands of Chinese citizens join the migrant trail to America. What has driven them to such desperation? And is the American Dream all it's made out to be?</desc>
     <icon src="http://img.freeviewplay.net/ecb94263e6efbef73604a9db2c52fbadb?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20261231220000 +0000" stop="20270101000000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20261231220000 +0000" stop="20261231230001 +0000">
+    <title lang="en">The Year in Review 2026: Singapore - 1/4</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/eec09c14f24f758776331bfb2e8b16fc8?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20261231230001 +0000" stop="20270101000001 +0000">
+    <title lang="en">Riot Island</title>
+    <desc lang="en">A near-deserted island is transformed into a prison without bars, holding Singapore's most hardened gangsters. Three years later, a violent riot leaves the island in flames and prison guards murdered.</desc>
+    <icon src="http://img.freeviewplay.net/e991ba7057cbccdcd83287699bddf3472?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101000000 +0000" stop="20270101020000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101020000 +0000" stop="20270101040000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101040000 +0000" stop="20270101060000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101060000 +0000" stop="20270101080000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101080000 +0000" stop="20270101100000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101100000 +0000" stop="20270101120000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Feeding A City looks at Singapore's fight for food security amidst a global pandemic. Find out how scientists, farmers, entrepreneurs and policymakers aim to create a more sustainable food future.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101120000 +0000" stop="20270101140000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A near-deserted island is transformed into a prison without bars, holding Singapore's most hardened gangsters. Three years later, a violent riot leaves the island in flames and prison guards murdered.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101140000 +0000" stop="20270101160000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101160000 +0000" stop="20270101180000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">Michelin star chef Alvin Leung and Korean Celebrity chef Matthew Chung will be visiting different home and restaurants in Korea, in search of home made traditional foods and uncovering recipes that ha</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101180000 +0000" stop="20270101200000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101200000 +0000" stop="20270101220000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270101220000 +0000" stop="20270102000000 +0000">
     <title lang="en">Understand Asia with news, current affai</title>
-    <desc lang="en">No further information...</desc>
+    <desc lang="en">A series charting the lives of students in schools in the most remote parts of Asia as they get a chance to learn unique skills as part of their learning curriculum.</desc>
     <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
   </programme>
   <programme channel="CNBCEurope.uk" start="20261225220000 +0000" stop="20261225230000 +0000">
@@ -73687,7 +73727,7 @@
     <icon src="https://images.metadata.sky.com/pd-image/1178e06d-1ebe-4764-aafb-570da57b282e/cover"/>
   </programme>
   <programme channel="CNNInternational.uk" start="20270101090000 +0000" stop="20270101100000 +0000">
-    <title lang="en">CNN Newsroom (CNNi)</title>
+    <title lang="en">CNN Newsroom</title>
     <desc lang="en">Friday, January 1, 2027 4am ET. Live context and clarity to the day's top stories from around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6a8275c7-c4cd-471e-9061-3af61df4bfcb/cover"/>
     <premiere/>
@@ -73775,7 +73815,7 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20270101190000 +0000" stop="20270101193000 +0000">
     <title lang="en">Isa Soares Tonight</title>
-    <desc lang="en">Friday, January 1, 2027 2pm ET.</desc>
+    <desc lang="en">Friday, January 1, 2027 2pm ET. Isa Soares deep dives into today's top stories with insightful conversations and reports from around the world.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/086f2dce-3176-4498-9d87-1de8beada180/cover"/>
     <premiere/>
     <episode-num system="xmltv_ns">2026.0.0</episode-num>
@@ -73793,8 +73833,8 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20270101210000 +0000" stop="20270101213000 +0000">
     <title lang="en">Quest Means Business</title>
-    <desc lang="en">Friday, January 1, 2027 4pm ET.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/df25c281-6205-44ba-bdca-062c24db9d1a/cover"/>
+    <desc lang="en">Friday, January 1, 2027 4pm ET. Richard Quest speaks to the top names in global business to bring viewers the bottom line.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ef2555f8-3094-4cd8-9802-404aa1f0fba3/cover"/>
     <premiere/>
   </programme>
   <programme channel="CNNInternational.uk" start="20270101213000 +0000" stop="20270101220000 +0000">
@@ -73806,8 +73846,8 @@
   </programme>
   <programme channel="CNNInternational.uk" start="20270101220000 +0000" stop="20270101223000 +0000">
     <title lang="en">The Lead with Jake Tapper</title>
-    <desc lang="en">Friday, January 1, 2027 5PM.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/3d87f7e4-5bc3-4fc8-bd61-4d385f7b31fb/cover"/>
+    <desc lang="en">Friday, January 1, 2027 5PM. Jake Tapper covers all the day's top stories around the country and the globe, from politics to money and sports to popular culture.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d07c2b15-c3ff-4b78-8462-d0c8a22317be/cover"/>
     <premiere/>
   </programme>
   <programme channel="CNNInternational.uk" start="20270101223000 +0000" stop="20270101230000 +0000">
@@ -108581,7 +108621,7 @@
   <programme channel="Film4.ie" start="20261231110000 +0000" stop="20261231125000 +0000">
     <title lang="en">River of No Return</title>
     <desc lang="en">(1954) Western with Robert Mitchum and Marilyn Monroe. An ex-con and a saloon singer steer a raft through hostile territory to face a showdown with her crooked fiancé. With Rory Calhoun.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/17953bec-6be5-4d8f-bf13-98ed2b918e10/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f217486a-69f6-409b-b885-9d07edf76403/cover"/>
   </programme>
   <programme channel="Film4.ie" start="20261231125000 +0000" stop="20261231130000 +0000">
     <title lang="en">Wild Horse Nine Interview Special</title>
@@ -108644,7 +108684,7 @@
   <programme channel="Film4.ie" start="20270101130000 +0000" stop="20270101163500 +0000">
     <title lang="en">The Longest Day</title>
     <desc lang="en">(1962) War drama. Darryl F Zanuck's classic Oscar-winning recreation of the Allied landings in Normandy on 6 June 1944, with an all-star British, American, German and French cast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aaf23de2-f81a-40ea-80ac-c2434b4a5a19/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/28442b97-8402-4c9e-836a-adaa0d205f8a/cover"/>
   </programme>
   <programme channel="Film4.ie" start="20270101163500 +0000" stop="20270101164500 +0000">
     <title lang="en">Wild Horse Nine Interview Special</title>
@@ -108941,7 +108981,7 @@
   <programme channel="Film4.uk" start="20261231110000 +0000" stop="20261231125000 +0000">
     <title lang="en">River of No Return</title>
     <desc lang="en">(1954) Western with Robert Mitchum and Marilyn Monroe. An ex-con and a saloon singer steer a raft through hostile territory to face a showdown with her crooked fiancé. With Rory Calhoun.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/17953bec-6be5-4d8f-bf13-98ed2b918e10/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f217486a-69f6-409b-b885-9d07edf76403/cover"/>
   </programme>
   <programme channel="Film4.uk" start="20261231125000 +0000" stop="20261231130000 +0000">
     <title lang="en">Wild Horse Nine Interview Special</title>
@@ -109004,7 +109044,7 @@
   <programme channel="Film4.uk" start="20270101130000 +0000" stop="20270101163500 +0000">
     <title lang="en">The Longest Day</title>
     <desc lang="en">(1962) War drama. Darryl F Zanuck's classic Oscar-winning recreation of the Allied landings in Normandy on 6 June 1944, with an all-star British, American, German and French cast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aaf23de2-f81a-40ea-80ac-c2434b4a5a19/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/28442b97-8402-4c9e-836a-adaa0d205f8a/cover"/>
   </programme>
   <programme channel="Film4.uk" start="20270101163500 +0000" stop="20270101164500 +0000">
     <title lang="en">Wild Horse Nine Interview Special</title>
@@ -109301,7 +109341,7 @@
   <programme channel="Film4HD.uk" start="20261231110000 +0000" stop="20261231125000 +0000">
     <title lang="en">River of No Return</title>
     <desc lang="en">(1954) Western with Robert Mitchum and Marilyn Monroe. An ex-con and a saloon singer steer a raft through hostile territory to face a showdown with her crooked fiancé. With Rory Calhoun.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/17953bec-6be5-4d8f-bf13-98ed2b918e10/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f217486a-69f6-409b-b885-9d07edf76403/cover"/>
   </programme>
   <programme channel="Film4HD.uk" start="20261231125000 +0000" stop="20261231130000 +0000">
     <title lang="en">Wild Horse Nine Interview Special</title>
@@ -109364,7 +109404,7 @@
   <programme channel="Film4HD.uk" start="20270101130000 +0000" stop="20270101163500 +0000">
     <title lang="en">The Longest Day</title>
     <desc lang="en">(1962) War drama. Darryl F Zanuck's classic Oscar-winning recreation of the Allied landings in Normandy on 6 June 1944, with an all-star British, American, German and French cast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aaf23de2-f81a-40ea-80ac-c2434b4a5a19/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/28442b97-8402-4c9e-836a-adaa0d205f8a/cover"/>
   </programme>
   <programme channel="Film4HD.uk" start="20270101163500 +0000" stop="20270101164500 +0000">
     <title lang="en">Wild Horse Nine Interview Special</title>
@@ -109661,7 +109701,7 @@
   <programme channel="Film4Plus1.uk" start="20261231120000 +0000" stop="20261231135000 +0000">
     <title lang="en">River of No Return</title>
     <desc lang="en">(1954) Western with Robert Mitchum and Marilyn Monroe. An ex-con and a saloon singer steer a raft through hostile territory to face a showdown with her crooked fiancé. With Rory Calhoun.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/17953bec-6be5-4d8f-bf13-98ed2b918e10/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/f217486a-69f6-409b-b885-9d07edf76403/cover"/>
   </programme>
   <programme channel="Film4Plus1.uk" start="20261231135000 +0000" stop="20261231140000 +0000">
     <title lang="en">Wild Horse Nine Interview Special</title>
@@ -109724,7 +109764,7 @@
   <programme channel="Film4Plus1.uk" start="20270101140000 +0000" stop="20270101173500 +0000">
     <title lang="en">The Longest Day</title>
     <desc lang="en">(1962) War drama. Darryl F Zanuck's classic Oscar-winning recreation of the Allied landings in Normandy on 6 June 1944, with an all-star British, American, German and French cast.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/aaf23de2-f81a-40ea-80ac-c2434b4a5a19/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/28442b97-8402-4c9e-836a-adaa0d205f8a/cover"/>
   </programme>
   <programme channel="Film4Plus1.uk" start="20270101173500 +0000" stop="20270101174500 +0000">
     <title lang="en">Wild Horse Nine Interview Special</title>
@@ -118769,65 +118809,70 @@
     <desc lang="en">Aerosmith's emotional 2011 Japan tour, blending powerful live performances with intimate behind-the-scenes moments after Fukushima.</desc>
     <icon src="http://img.freeviewplay.net/f94c5458fe2c78a2bdabbc6843693b5c8?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101003000 +0000" stop="20270101020000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101003000 +0000" stop="20270101015455 +0000">
+    <title lang="en">Black Eyed Peas: Live From Sydney to Veg</title>
     <desc lang="en">GFull length concert films, documentaries and classic tracks from the likes of U2, Dire Straits, Bryan Ferry, Roxy Music and The Police.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f65ff1299875cad6839595341b08bf39b?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101020000 +0000" stop="20270101040000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101015455 +0000" stop="20270101031415 +0000">
+    <title lang="en">Fall Out Boy: Boys of Zummer Chicago</title>
     <desc lang="en">GFull length concert films, documentaries and classic tracks from the likes of U2, Dire Straits, Bryan Ferry, Roxy Music and The Police.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/fea5152e67bf9bd05984c2906eafbca90?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101040000 +0000" stop="20270101060000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101031415 +0000" stop="20270101050035 +0000">
+    <title lang="en">U2 - The Best Of</title>
     <desc lang="en">Listen to the best tunes by U2.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/fcc85d9a8f183df4a7da6e18c4511f233?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101060000 +0000" stop="20270101080000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101050035 +0000" stop="20270101062820 +0000">
+    <title lang="en">The Police: Everyone Stares</title>
     <desc lang="en">GFull length concert films, documentaries and classic tracks from the likes of U2, Dire Straits, Bryan Ferry, Roxy Music and The Police.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f09584022adaca9e85b3ec20d024bc267?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101080000 +0000" stop="20270101100000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101062820 +0000" stop="20270101075913 +0000">
+    <title lang="en">The Moody Blues: Threshold of a Dream -</title>
     <desc lang="en">The Moody Blues' legendary 1970 Isle of Wight Festival performance is captured on film for the first time.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f6ec195106032891e04b18e7717c867a4?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101100000 +0000" stop="20270101120000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101075913 +0000" stop="20270101093333 +0000">
+    <title lang="en">John Mellencamp: Plain Spoken - Live Fro</title>
     <desc lang="en">John Mellencamp reflects on his career in an intimate Chicago concert film featuring live performances and personal narration.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/fc9ce5af113ac22806f994fcace77b8cb?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101120000 +0000" stop="20270101140000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101093333 +0000" stop="20270101123115 +0000">
+    <title lang="en">Various Artists: The Strat Pack Live - W</title>
     <desc lang="en">Rock legends including Joe Walsh, Gary Moore, Brian May, Hank Marvin, David Gilmour and Mike Rutherford, celebrate the Fender Stratocaster's 50th anniversary in an all-star Wembley concert for charity</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f26247b5dde22c480d633a70852c48a2b?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101140000 +0000" stop="20270101160000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101123115 +0000" stop="20270101144554 +0000">
+    <title lang="en">Peter Gabriel: Live In Athens (1987)</title>
     <desc lang="en">Peter Gabriel's acclaimed 1987 Athens concerts, filmed during the So tour, capturing a landmark live performance in full flight.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f4d5579b5c2d42ec76d2119df771f1106?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101160000 +0000" stop="20270101180000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101144554 +0000" stop="20270101170712 +0000">
+    <title lang="en">Take That: The Circus Live</title>
     <desc lang="en">Relive Take That's record-breaking Circus Live tour, featuring the band's biggest live production.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f3ed6b989323aae4349f3a5db5e493e22?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101180000 +0000" stop="20270101200000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101170712 +0000" stop="20270101191438 +0000">
+    <title lang="en">The Who: Live in Hyde Park (2015)</title>
     <desc lang="en">The Who's spectacular 2015 Hyde Park concert, celebrating 50 years with 65,000 fans.</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f8da0a35aee5dfb1ff74444d3d01ee98b?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101200000 +0000" stop="20270101220000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101191438 +0000" stop="20270101204642 +0000">
+    <title lang="en">Aerosmith: The Best Of</title>
     <desc lang="en">Some of Aerosmith's biggest hits and the videos which come with them. Includes Dream On, Dude (Looks Like A Lady), Livin' on The Edge and I Don't Want To Miss A Thing</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/fd258e336643baf1aa13ebb96434c96c9?w=800"/>
   </programme>
-  <programme channel="GIGS.uk" start="20270101220000 +0000" stop="20270102000000 +0000">
-    <title lang="en">GIGS</title>
+  <programme channel="GIGS.uk" start="20270101204642 +0000" stop="20270101224510 +0000">
+    <title lang="en">Dire Straits</title>
     <desc lang="en">Best of Dire Straits...</desc>
-    <icon src="http://img.freeviewplay.net/f9b64385ac47efd510d6a286e633b9e68?w=800"/>
+    <icon src="http://img.freeviewplay.net/f2574300b108387f0f797b0e793146821?w=800"/>
+  </programme>
+  <programme channel="GIGS.uk" start="20270101224510 +0000" stop="20270102001821 +0000">
+    <title lang="en">Alice Cooper: Welcome To My Nightmare (1</title>
+    <desc lang="en">Welcome To My Nightmare features hits and classic songs, including I'm Eighteen, School's Out, Only Women Bleed, No More Mr. Nice Guy and the trademark title track. The nightmare vividly comes to life</desc>
+    <icon src="http://img.freeviewplay.net/f5f075448d88da7cc4950465bc8e05b43?w=800"/>
   </programme>
   <programme channel="GemsTV.uk" start="20261225220000 +0000" stop="20261225230000 +0000">
     <title lang="en">Deal of the Day</title>
@@ -168034,13 +168079,6 @@
     <episode-num system="xmltv_ns">10.22.0</episode-num>
     <episode-num system="onscreen">S11E23</episode-num>
   </programme>
-  <programme channel="More4.uk" start="20261230113500 +0000" stop="20261230121000 +0000">
-    <title lang="en">Four in a Bed</title>
-    <desc lang="en">Kerry and Nicola hope to wow their rivals with their geodome tents and see-through pods at their glamping site, Camp Katur, in Kirklington. But some of their guests are not happy campers...</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/6fbe09ed-73fd-4289-bed8-131bd2809b2c/cover"/>
-    <episode-num system="xmltv_ns">10.23.0</episode-num>
-    <episode-num system="onscreen">S11E24</episode-num>
-  </programme>
   <programme channel="More4.uk" start="20261230121000 +0000" stop="20261230124000 +0000">
     <title lang="en">Four in a Bed</title>
     <desc lang="en">It's the final day of the competition and the rival B&amp;Bers meet for the last time to find out how much they've been paid, before the winner is announced.</desc>
@@ -168061,13 +168099,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/2a907ad5-4d2f-3c5f-9f26-71b51f4b914f/cover"/>
     <episode-num system="xmltv_ns">2012.11.0</episode-num>
     <episode-num system="onscreen">S2013E12</episode-num>
-  </programme>
-  <programme channel="More4.uk" start="20261230134000 +0000" stop="20261230141500 +0000">
-    <title lang="en">Come Dine with Me</title>
-    <desc lang="en">Lincolnshire. Farmer Chris Moore hosts a beetroot bonanza, injecting the root vegetable into every part of his night, while also shocking his guests with his hidden talents. (Ep3/5)</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/cf205f10-b0da-3dd5-96e0-1a7c1c83be6b/cover"/>
-    <episode-num system="xmltv_ns">2012.12.0</episode-num>
-    <episode-num system="onscreen">S2013E13</episode-num>
   </programme>
   <programme channel="More4.uk" start="20261230141500 +0000" stop="20261230145000 +0000">
     <title lang="en">Come Dine with Me</title>
@@ -226131,94 +226162,94 @@
     <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226060000 +0000" stop="20261226070000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Fashion and Accessories Clearance</title>
+    <desc lang="en">Clearance with Andy H. From breathable linens and soft knits to structured tote bags that carry your world, our clearance selection focuses on quality craftsmanship, now available at clearance prices.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ae31e072-9687-469b-b91b-2e2dd178f2e8/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226070000 +0000" stop="20261226080000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Moissanite Clearance with ,</title>
+    <desc lang="en">...Andy H &amp; Vikram. This stone offers a truly flawless shine, these stunning stones are ethically sources and expertly crafted in to stunning designs. Tune in for amazing quality and unbeatable value.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/8413707c-087b-4933-8222-54cce8066fe1/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226080000 +0000" stop="20261226090000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Moissanite Clearance with ,</title>
+    <desc lang="en">...Andy H &amp; Vikram. This stone offers a truly flawless shine, these stunning stones are ethically sources and expertly crafted in to stunning designs. Tune in for amazing quality and unbeatable value.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/30e9e850-63b4-4942-8683-9e3c05a83505/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226090000 +0000" stop="20261226100000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Ethiopian Opal Clearance ,</title>
+    <desc lang="en">...with Andy H &amp; Vikram. With striking colour play and an unlimited variation of colours, the opal is one of the world's most beautiful gemstones. Indulge yourself with our versatile opal collection.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/908e50a4-2d5f-4661-881b-5db60fa05090/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226100000 +0000" stop="20261226110000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Rachel Galley Clearance with ,</title>
+    <desc lang="en">...with Andrew &amp; Buddhi. Discover distinctive jewellery, contemporary designs and timeless elegance in our Rachel Galley clearance event.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/b64ab33c-54fc-41e6-8d15-35bc0cb1ffed/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226110000 +0000" stop="20261226120000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Rachel Galley Clearance with ,</title>
+    <desc lang="en">...with Andrew &amp; Buddhi. Discover distinctive jewellery, contemporary designs and timeless elegance in our Rachel Galley clearance event.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/00ccec13-6a93-488c-8cb3-2c7068ef4e21/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226120000 +0000" stop="20261226130000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Gold Clearance with Andrew ,</title>
+    <desc lang="en">...Andrew &amp; Buddhi. Dive into our Gold Clearance for the chance to adorn in luxury, with pieces that shine without dimming your savings.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/24c028fe-38cf-4d84-9519-87297b2d1d31/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226130000 +0000" stop="20261226140000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Boxing Day Sale with Andrew ,</title>
+    <desc lang="en">...with Andrew &amp; Buddhi. Celebrate our Boxing Day Sale with sparkling jewellery, fabulous fashion, beauty essentials and unmissable deals.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/04cfbcee-b92a-48b9-b729-23443dd8cc55/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226140000 +0000" stop="20261226150000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Beauty Clearance with Mark ,</title>
+    <desc lang="en">...Mark   . Discover incredible savings in our Beauty Clearance! Shop top beauty products, from skincare to makeup, at unbeatable prices.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9ed6c316-78d8-4f0b-ac67-07b3fe1ab12a/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226150000 +0000" stop="20261226160000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Beauty Clearance with Mark ,</title>
+    <desc lang="en">...Mark   . Discover incredible savings in our Beauty Clearance! Shop top beauty products, from skincare to makeup, at unbeatable prices.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/19f75668-68d5-41c0-ab56-eba4e538b4c4/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226160000 +0000" stop="20261226170000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Beauty Clearance with Mark ,</title>
+    <desc lang="en">...Mark   . Discover incredible savings in our Beauty Clearance! Shop top beauty products, from skincare to makeup, at unbeatable prices.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/0420db4c-4d80-49cd-8b89-07191460c327/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226170000 +0000" stop="20261226180000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Beauty Clearance with Mark ,</title>
+    <desc lang="en">...Mark   . Discover incredible savings in our Beauty Clearance! Shop top beauty products, from skincare to makeup, at unbeatable prices.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/d76c0ce7-86b6-42b3-a957-fbc18e700201/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226180000 +0000" stop="20261226190000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Emerald Clearance with Jo ,</title>
+    <desc lang="en">...Jo &amp; Tony. Uncover stunning savings with our Emerald Clearance! Discover beautiful emerald jewellery at unbeatable prices. Tune in now to add elegance to your collection and save big!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/95ca7171-8951-4eaa-9630-80ddbc3084f0/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Diamond Clearance with Jo ,</title>
+    <desc lang="en">...Jo &amp; Tony. Unveil dazzling diamond jewellery at unbeatable prices. Seize the opportunity to own exquisite diamonds for less. Shop now and sparkle with incredible savings!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/f07a5a81-460c-480d-b8cc-7a844f3e8761/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226200000 +0000" stop="20261226210000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Diamond Clearance with Jo ,</title>
+    <desc lang="en">...Jo &amp; Tony. Unveil dazzling diamond jewellery at unbeatable prices. Seize the opportunity to own exquisite diamonds for less. Shop now and sparkle with incredible savings!</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/9aa2abc0-d924-4135-8677-5fbb0b5ce9b2/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226210000 +0000" stop="20261226220000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">9K Gold Clearance with Jo</title>
+    <desc lang="en">...with Jo. Golden opportunities await, offering you the chance to adorn yourself with luxurious pieces that won't break the bank.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/f92980b2-418a-4d3e-82a4-38b747045b92/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226220000 +0000" stop="20261226230000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Silver Clearance with Derek ,</title>
+    <desc lang="en">...Derek   . Timeless elegance on sale! Stunning silver jewellery at prices that shine brighter than ever.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/3468a24d-d8bd-4349-b918-c525296aa05d/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261226230000 +0000" stop="20261227000000 +0000">
-    <title lang="en">TJC Trust, Joy &amp; Community</title>
-    <desc lang="en">At TJC, it's all about Trust, Joy, and Community. Tune in for the best bargains and place your order anytime on 0800 298 4444.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/8c39d179-284b-4aa0-a84c-188e40a9728e/cover"/>
+    <title lang="en">Moissanite Clearance with ,</title>
+    <desc lang="en">...Derek. This stone offers a truly flawless shine, these stunning stones are ethically sources and expertly crafted in to stunning designs. Tune in for amazing quality and unbeatable value.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/a2afbb16-dacd-445d-a30b-e70c5a2608c2/cover"/>
   </programme>
   <programme channel="TJC.uk" start="20261227000000 +0000" stop="20261227010000 +0000">
     <title lang="en">TJC Trust, Joy &amp; Community</title>
