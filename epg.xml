@@ -5212,7 +5212,7 @@
   <programme channel="5Drama.uk" start="20270101060000 +0000" stop="20270101063000 +0000">
     <title lang="en">Operation Smile</title>
     <desc lang="en">Shop by phone from the comfort of your home.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/29cacbaf-7d89-4b09-afd6-36675446ab42/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/68d00ed9-ae0d-437f-8cb5-789e769ca14b/cover"/>
   </programme>
   <programme channel="5Drama.uk" start="20270101063000 +0000" stop="20270101070000 +0000">
     <title lang="en">Teleshopping</title>
@@ -5387,7 +5387,7 @@
   <programme channel="5Drama.uk" start="20270102053000 +0000" stop="20270102060000 +0000">
     <title lang="en">MotionSolution Mat</title>
     <desc lang="en">Shop by phone from the comfort of your home.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5df074c1-ebe4-423c-92b3-02bea736da2a/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/41e2914a-8bb0-410a-a7de-aa2206f9dc10/cover"/>
   </programme>
   <programme channel="5Drama.uk" start="20270102060000 +0000" stop="20270102063000 +0000">
     <title lang="en">Teleshopping</title>
@@ -5396,7 +5396,7 @@
   <programme channel="5Drama.uk" start="20270102063000 +0000" stop="20270102070000 +0000">
     <title lang="en">Operation Smile</title>
     <desc lang="en">Shop by phone from the comfort of your home.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/fe90aec7-9fea-458a-91c4-7e44ceb22693/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/68d00ed9-ae0d-437f-8cb5-789e769ca14b/cover"/>
   </programme>
   <programme channel="5Drama.uk" start="20270102070000 +0000" stop="20270102080000 +0000">
     <title lang="en">LoveitBookit</title>
@@ -5596,7 +5596,7 @@
   <programme channel="5Drama.uk" start="20270103060000 +0000" stop="20270103063000 +0000">
     <title lang="en">Operation Smile</title>
     <desc lang="en">Shop by phone from the comfort of your home.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/1fbff80b-66af-4c4a-b218-5820d5caa1f3/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/68d00ed9-ae0d-437f-8cb5-789e769ca14b/cover"/>
   </programme>
   <programme channel="5Drama.uk" start="20270103063000 +0000" stop="20270103070000 +0000">
     <title lang="en">Teleshopping</title>
@@ -11141,7 +11141,7 @@
   <programme channel="5USA.uk" start="20270104040000 +0000" stop="20270104043000 +0000">
     <title lang="en">Smart Air Boost</title>
     <desc lang="en">SmartAir BOOST. Give your heating a boost! SmartAir Boost is the heat redistributor designed to help reduce energy wastage and save you money. Order from www.highstreettv.com.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5fde4f03-03a1-4b1c-b3ba-9afb0f4bbf0c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/cdee7e83-df6f-3600-982d-b411dedbfeb0/cover"/>
   </programme>
   <programme channel="5USA.uk" start="20270104043000 +0000" stop="20270104050000 +0000">
     <title lang="en">Teleshopping</title>
@@ -12264,7 +12264,7 @@
   <programme channel="5USAPlus1.uk" start="20270104050000 +0000" stop="20270104053000 +0000">
     <title lang="en">Smart Air Boost</title>
     <desc lang="en">SmartAir BOOST. Give your heating a boost! SmartAir Boost is the heat redistributor designed to help reduce energy wastage and save you money. Order from www.highstreettv.com.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/5fde4f03-03a1-4b1c-b3ba-9afb0f4bbf0c/cover"/>
+    <icon src="https://images.metadata.sky.com/pd-image/cdee7e83-df6f-3600-982d-b411dedbfeb0/cover"/>
   </programme>
   <programme channel="5USAPlus1.uk" start="20270104053000 +0000" stop="20270104060000 +0000">
     <title lang="en">Teleshopping</title>
@@ -12738,6 +12738,16 @@
     <title lang="en">This is 5 USA +1</title>
     <desc lang="en">This is 5 USA +1</desc>
     <icon src="https://images.metadata.sky.com/pd-image/0dbaf58c-1bd6-4519-ad36-b8e6bb4e578f/cover"/>
+  </programme>
+  <programme channel="5USAPlus1.uk" start="20270107060000 +0000" stop="20270107063000 +0000">
+    <title lang="en">This is 5 USA +1</title>
+    <desc lang="en">This is 5 USA +1</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/f22f87f8-2ac7-4e02-a909-5f30f63176a1/cover"/>
+  </programme>
+  <programme channel="5USAPlus1.uk" start="20270107063000 +0000" stop="20270107070000 +0000">
+    <title lang="en">This is 5 USA +1</title>
+    <desc lang="en">This is 5 USA +1</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/7264ae42-fa95-4172-be85-5e5bf46ebe97/cover"/>
   </programme>
   <programme channel="5USAPlus1.uk" start="20270107070000 +0000" stop="20270107100000 +0000">
     <title lang="en">Must Have Ideas</title>
@@ -18949,9 +18959,6 @@
     <title lang="en">This is BBC Four</title>
     <desc lang="en">Programmes start at 7.00pm.</desc>
   </programme>
-  <programme channel="BBCFourHD.uk" start="20270102053000 +0000" stop="20270102113000 +0000">
-    <title lang="en">..programmes start at 7.00pm</title>
-  </programme>
   <programme channel="BBCFourHD.uk" start="20270102113000 +0000" stop="20270102173000 +0000">
     <title lang="en">..programmes start at 7.00pm</title>
   </programme>
@@ -19441,15 +19448,10 @@
     <desc lang="en">Four astronauts. One historic mission. Watch as the crew of Artemis II wave goodbye to earth, their family and friends to make a mark in the story of space travel.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/6b007b76-2f47-42f9-a9c3-50193b3339a3/cover"/>
   </programme>
-  <programme channel="BBCNews.uk" start="20270101090000 +0000" stop="20270101093000 +0000">
+  <programme channel="BBCNews.uk" start="20270101090000 +0000" stop="20270101100000 +0000">
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/bc56c419-ef49-45a9-b90e-1a8b70bdffa7/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20270101093000 +0000" stop="20270101100000 +0000">
-    <title lang="en">The President's Path</title>
-    <desc lang="en">A look back on the second half of 2026. Including the death of Lindsey Graham, the UN General Assembly, the war with Iran and disastrous midterm election results for President Trump.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/60ae242d-3199-423f-b016-ca123539db94/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20270101100000 +0000" stop="20270101103000 +0000">
     <title lang="en">BBC News</title>
@@ -19465,11 +19467,6 @@
     <title lang="en">BBC News</title>
     <desc lang="en">The latest news from the BBC.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/ede5be7e-d876-487d-aec4-49c2af2e595c/cover"/>
-  </programme>
-  <programme channel="BBCNews.uk" start="20270101113000 +0000" stop="20270101120000 +0000">
-    <title lang="en">Talking Movies</title>
-    <desc lang="en">Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of artificial intelligence and increased studio consolidation.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/25daff78-e01a-4065-9c5a-f976cbff510b/cover"/>
   </programme>
   <programme channel="BBCNews.uk" start="20270101120000 +0000" stop="20270101123000 +0000">
     <title lang="en">BBC News</title>
@@ -44618,7 +44615,7 @@
   </programme>
   <programme channel="BBCR5L.uk" start="20270102050000 +0000" stop="20270102060000 +0000">
     <title lang="en">Football Daily</title>
-    <desc lang="en">John Murray, Ian Dennis &amp; Ali Bruce-Ball talk football, travel &amp; language as they lift the lid on life as 5 Live commentators.</desc>
+    <desc lang="en">Ian Dennis, Alistair Bruce-Ball and Vicki Sparks look at the big events and stories to come in 2027, including the women's World Cup in Brazil.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a18281cc-0b5d-410c-8836-ee611f454e86/cover"/>
   </programme>
   <programme channel="BBCR5L.uk" start="20270102060000 +0000" stop="20270102090000 +0000">
@@ -44951,10 +44948,15 @@
     <desc lang="en">Live ball-by-ball cricket commentary from ABC Sport of Brisbane Heat v Hobart Hurricanes in the Big Bash League at the Gabba.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5ec79ea6-fb66-45a6-9092-44cc4ad01f28/cover"/>
   </programme>
-  <programme channel="BBCR5SX.uk" start="20270101120000 +0000" stop="20270101190000 +0000">
+  <programme channel="BBCR5SX.uk" start="20270101120000 +0000" stop="20270101194000 +0000">
     <title lang="en">This Is Sports Extra</title>
     <desc lang="en">This is BBC Radio 5 Sports Extra - bringing you even more live commentaries from the world's greatest sporting events. Listen on BBC Sounds.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/54cf4c0e-a9df-4f77-a881-8064643e127d/cover"/>
+  </programme>
+  <programme channel="BBCR5SX.uk" start="20270101194000 +0000" stop="20270101220000 +0000">
+    <title lang="en">Rugby Union</title>
+    <desc lang="en">Live rugby union commentary from BBC Radio Gloucestershire of Gloucester v Bristol Bears in the PREM.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/69e5c580-fb23-4c27-bf3f-cc07eee8379b/cover"/>
   </programme>
   <programme channel="BBCR5SX.uk" start="20270101220000 +0000" stop="20270102000000 +0000">
     <title lang="en">This Is Sports Extra</title>
@@ -45603,7 +45605,7 @@
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20270101070000 +0000" stop="20270101100000 +0000">
     <title lang="en">Asian Network Breakfast with Vallisa</title>
-    <desc lang="en">Wake up with Vallisa and Asian Network Breakfast.</desc>
+    <desc lang="en">Happy New Year! Wake up with Vallisa and Asian Network Breakfast. Vallisa has got you covered with You Selecta &amp; Popcorn Puzzle! Can you guess the movie?</desc>
     <icon src="https://images.metadata.sky.com/pd-image/5a562608-26ab-400f-9e69-213b71b2e8b3/cover"/>
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20270101100000 +0000" stop="20270101110000 +0000">
@@ -45628,7 +45630,7 @@
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20270101160000 +0000" stop="20270101170000 +0000">
     <title lang="en">Bollywood Sing-Along Anthems</title>
-    <desc lang="en">Nikita Kanda plays the best feel-good Bollywood anthems to get you singing!</desc>
+    <desc lang="en">Nikita has put together an hour of her Ultimate Bollywood get ready with me playlist! She's ready for a girls night, family motive or even just a causal trip to the shops!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/a755c680-8a34-4437-9c6f-a7e5ed93eb48/cover"/>
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20270101170000 +0000" stop="20270101180000 +0000">
@@ -45828,7 +45830,7 @@
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20270103080000 +0000" stop="20270103090000 +0000">
     <title lang="en">Bollywood Sing-Along Anthems</title>
-    <desc lang="en">Nikita Kanda plays the best feel-good Bollywood anthems to get you singing!</desc>
+    <desc lang="en">Nikita has put together an hour of her Ultimate Bollywood get ready with me playlist! She's ready for a girls night, family motive or even just a causal trip to the shops!</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d2c4a477-77f6-49fb-86b0-fc5811f22e35/cover"/>
   </programme>
   <programme channel="BBCRAsianNetwork.uk" start="20270103090000 +0000" stop="20270103100000 +0000">
@@ -47988,7 +47990,7 @@
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20270102100000 +0000" stop="20270102140000 +0000">
     <title lang="en">Katie Tyler</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lmfbvs.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ltlln1.jpg"/>
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20270102140000 +0000" stop="20270102180000 +0000">
     <title lang="en">Total Sport</title>
@@ -48015,7 +48017,7 @@
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20270103100000 +0000" stop="20270103140000 +0000">
     <title lang="en">Katie Tyler</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0lmfbvs.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ltlln1.jpg"/>
   </programme>
   <programme channel="BBCRadioBerkshire.uk" start="20270103140000 +0000" stop="20270103180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -48167,7 +48169,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20270102100000 +0000" stop="20270102140000 +0000">
     <title lang="en">Paris Troy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hxxgw6.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0krz8ch.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20270102140000 +0000" stop="20270102180000 +0000">
     <title lang="en">Sport</title>
@@ -48194,7 +48196,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20270103100000 +0000" stop="20270103140000 +0000">
     <title lang="en">Paris Troy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hxxgw6.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0krz8ch.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20270103140000 +0000" stop="20270103180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -48220,7 +48222,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20270104140000 +0000" stop="20270104180000 +0000">
     <title lang="en">Paris Troy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hxxgw6.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0krz8ch.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20270104180000 +0000" stop="20270104190000 +0000">
     <title lang="en">Sound of the City</title>
@@ -48247,7 +48249,7 @@
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20270105140000 +0000" stop="20270105180000 +0000">
     <title lang="en">Paris Troy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hxxgw6.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0krz8ch.jpg"/>
   </programme>
   <programme channel="BBCRadioBristol.uk" start="20270105180000 +0000" stop="20270105190000 +0000">
     <title lang="en">The Scrum</title>
@@ -48742,7 +48744,7 @@
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20270103100000 +0000" stop="20270103140000 +0000">
     <title lang="en">Fiona Sadler</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kmc.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0k51.jpg"/>
   </programme>
   <programme channel="BBCRadioCumbria.uk" start="20270103140000 +0000" stop="20270103180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -48949,7 +48951,7 @@
   </programme>
   <programme channel="BBCRadioCymru.uk" start="20270102083000 +0000" stop="20270102090000 +0000">
     <title lang="en">Ar y Marc</title>
-    <desc lang="en">Dylan Jones sy'n cyfweld â Pennaeth Datblygu Como 1907 Osian Roberts. Dylan interviews Osian Roberts.</desc>
+    <desc lang="en">Dylan Jones sy'n cyfweld â Phennaeth Datblygu Como 1907 Osian Roberts. Dylan interviews Osian Roberts.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8d4f14cb-ec42-4320-8955-30894fb3b9ab/cover"/>
   </programme>
   <programme channel="BBCRadioCymru.uk" start="20270102090000 +0000" stop="20270102110000 +0000">
@@ -49019,7 +49021,7 @@
   </programme>
   <programme channel="BBCRadioCymru.uk" start="20270103123000 +0000" stop="20270103130000 +0000">
     <title lang="en">Bwrw Golwg</title>
-    <desc lang="en">John Roberts a'i westeion yn trafod materion moesol a chrefyddol. John Roberts and guests discuss ethics and religion.</desc>
+    <desc lang="en">John Roberts a'i westeion yn trafod y pynciau moesol a chrefyddol sy'n debygol o godi yn 2027.  John Roberts and guests discuss the moral and religious questions facing us in 2027.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/8a2dae16-2d56-44b6-9299-f9da4b72a4b3/cover"/>
   </programme>
   <programme channel="BBCRadioCymru.uk" start="20270103130000 +0000" stop="20270103140000 +0000">
@@ -51385,7 +51387,7 @@
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20270102100000 +0000" stop="20270102140000 +0000">
     <title lang="en">Paris Troy</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hxxgw6.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0krz8ch.jpg"/>
   </programme>
   <programme channel="BBCRadioGloucestershire.uk" start="20270102140000 +0000" stop="20270102150000 +0000">
     <title lang="en">Sport: Pre-match</title>
@@ -52171,7 +52173,7 @@
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20270103100000 +0000" stop="20270103140000 +0000">
     <title lang="en">Fiona Sadler</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0kmc.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0mb0k51.jpg"/>
   </programme>
   <programme channel="BBCRadioLancashire.uk" start="20270103140000 +0000" stop="20270103180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -54599,7 +54601,7 @@
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20270101100000 +0000" stop="20270101140000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fp4cxf.jpg"/>
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20270101140000 +0000" stop="20270101200000 +0000">
     <title lang="en">Football Heaven Live</title>
@@ -54623,7 +54625,7 @@
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20270102100000 +0000" stop="20270102140000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fp4cxf.jpg"/>
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20270102140000 +0000" stop="20270102180000 +0000">
     <title lang="en">Total Sport</title>
@@ -54650,7 +54652,7 @@
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20270103100000 +0000" stop="20270103140000 +0000">
     <title lang="en">Micky P Kerr</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pllzdt.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pmf223.jpg"/>
   </programme>
   <programme channel="BBCRadioSheffield.uk" start="20270103140000 +0000" stop="20270103180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -55079,7 +55081,7 @@
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20270104180000 +0000" stop="20270104190000 +0000">
     <title lang="en">Sports Hour</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0h927g5.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hyb42j.jpg"/>
   </programme>
   <programme channel="BBCRadioShropshire.uk" start="20270104190000 +0000" stop="20270104220000 +0000">
     <title lang="en">Mya Khan</title>
@@ -55804,7 +55806,7 @@
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270101100000 +0000" stop="20270101140000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fp4cxf.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270101140000 +0000" stop="20270101180000 +0000">
     <title lang="en">Sport</title>
@@ -55828,7 +55830,7 @@
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270102100000 +0000" stop="20270102140000 +0000">
     <title lang="en">Dixie</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0l0dqvx.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0fp4cxf.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270102140000 +0000" stop="20270102180000 +0000">
     <title lang="en">Sport</title>
@@ -55855,7 +55857,7 @@
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270103100000 +0000" stop="20270103140000 +0000">
     <title lang="en">Micky P Kerr</title>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pllzdt.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0pmf223.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270103140000 +0000" stop="20270103180000 +0000">
     <title lang="en">The Make a Difference Show</title>
@@ -55971,7 +55973,7 @@
   <programme channel="BBCRadioYork.uk" start="20270107180000 +0000" stop="20270107190000 +0000">
     <title lang="en">Sport</title>
     <desc lang="en">Updates on the afternoon's events, featuring local and national sporting developments</desc>
-    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0k5vpfd.jpg"/>
+    <icon src="https://images.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0g3jwrr.jpg"/>
   </programme>
   <programme channel="BBCRadioYork.uk" start="20270107190000 +0000" stop="20270107200000 +0000">
     <title lang="en">Upload</title>
@@ -60601,7 +60603,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20270101050600 +0000" stop="20270101060000 +0000">
     <title lang="en">Newsday</title>
-    <desc lang="en">Live news, business and sport from around the world.</desc>
+    <desc lang="en">Spectacular firework shows in cities like London and Nairobi.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/d1b6bfac-8fb7-494b-be55-865f6ff00faf/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20270101060000 +0000" stop="20270101060600 +0000">
@@ -60611,7 +60613,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20270101060600 +0000" stop="20270101070000 +0000">
     <title lang="en">Newsday</title>
-    <desc lang="en">Live news, business and sport from around the world.</desc>
+    <desc lang="en">It comes just a few days after the US strikes on Cuba.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/e0523aaa-6c67-4f87-8ee1-dea8763963df/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20270101070000 +0000" stop="20270101070600 +0000">
@@ -60621,7 +60623,7 @@
   </programme>
   <programme channel="BBCWorldService.uk" start="20270101070600 +0000" stop="20270101080000 +0000">
     <title lang="en">Newsday</title>
-    <desc lang="en">Live news, business and sport from around the world.</desc>
+    <desc lang="en">It comes just days since it was attacked by the the US.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f98e875a-09b3-45c9-bb74-5ffff1cb16a2/cover"/>
   </programme>
   <programme channel="BBCWorldService.uk" start="20270101080000 +0000" stop="20270101080600 +0000">
@@ -72636,10 +72638,20 @@
     <desc lang="en">Coming Clean About Green</desc>
     <icon src="http://img.freeviewplay.net/e97d75690f63db20a1023c9871fe61d25?w=800"/>
   </programme>
-  <programme channel="CNAInternational.sg" start="20270105220000 +0000" stop="20270106000000 +0000">
-    <title lang="en">Understand Asia with news, current affai</title>
+  <programme channel="CNAInternational.sg" start="20270105220000 +0000" stop="20270105230002 +0000">
+    <title lang="en">East Asia Tonight 2026/2027 - Tue 05/01/</title>
     <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e189cf00907727dfe61a94708a5d544d9?w=800"/>
+    <icon src="http://img.freeviewplay.net/e5020f7ca0c1cd4a321c992c7141cfb89?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20270105230002 +0000" stop="20270105233015 +0000">
+    <title lang="en">Pepper in Hornbills Land (2021)</title>
+    <desc lang="en">Treasure follows Mong anak Rengan, a Julau pepper farmer, showcasing the dedication and challenges of Sarawak's pepper industry, including pests, diseases, and price instability. Rituals like Gawai La</desc>
+    <icon src="http://img.freeviewplay.net/ef2d96a85298b5c2f772d83bebe9fd5e8?w=800"/>
+  </programme>
+  <programme channel="CNAInternational.sg" start="20270105233015 +0000" stop="20270106000003 +0000">
+    <title lang="en">Pepper in Hornbills Land (2021)</title>
+    <desc lang="en">Treasure follows Mong anak Rengan, a Julau pepper farmer, showcasing the dedication and challenges of Sarawak's pepper industry, including pests, diseases, and price instability. Rituals like Gawai La</desc>
+    <icon src="http://img.freeviewplay.net/ef2d96a85298b5c2f772d83bebe9fd5e8?w=800"/>
   </programme>
   <programme channel="CNAInternational.sg" start="20270106000003 +0000" stop="20270106010018 +0000">
     <title lang="en">Asia Tonight 2026/2027 - Tue 05/01/2027</title>
@@ -100720,10 +100732,15 @@
     <desc lang="en">A news bulletin delivering breaking headlines, in-depth reports, and sharp analysis of the days top global and regional stories.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f5721faf-5fd7-4952-9fd4-4fa2d4244ad3/cover"/>
   </programme>
-  <programme channel="DMNewsEnglish.uk" start="20270101000000 +0000" stop="20270101010000 +0000">
-    <title lang="en">News at Midnight</title>
-    <desc lang="en">A news bulletin delivering breaking headlines, in-depth reports, and sharp analysis of the days top global and regional stories.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/b8192007-624a-460e-8f6b-f1af4f0c3a77/cover"/>
+  <programme channel="DMNewsEnglish.uk" start="20261231232000 +0000" stop="20270101000000 +0000">
+    <title lang="en">Newsroom with Sana</title>
+    <desc lang="en">Newsroom with Sana takes you inside the biggest stories of the day with breaking news live updates and meaningful context. Sana presents verified information expert insights and on the reporting</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/766ba35a-3b36-4c01-8a9c-694147517334/cover"/>
+  </programme>
+  <programme channel="DMNewsEnglish.uk" start="20270101000000 +0000" stop="20270101001500 +0000">
+    <title lang="en">New Year Celebration 2027</title>
+    <desc lang="en">2027 New Year Celebration around the world</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/365233f3-9fb5-4266-949d-23498983f046/cover"/>
   </programme>
   <programme channel="DMNewsEnglish.uk" start="20270101010000 +0000" stop="20270101011500 +0000">
     <title lang="en">News at 1</title>
@@ -141425,275 +141442,345 @@
     <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
     <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
   </programme>
-  <programme channel="HobbyMaker.uk" start="20270104050000 +0000" stop="20270104070000 +0000">
+  <programme channel="HobbyMaker.uk" start="20270104050000 +0000" stop="20270104060000 +0000">
+    <title lang="en">HobbyMaker REPEATS</title>
+    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
+    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270104060000 +0000" stop="20270104070000 +0000">
     <title lang="en">HobbyMaker REPEATS</title>
     <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
     <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104070000 +0000" stop="20270104080000 +0000">
-    <title lang="en">Shopping Quarter Round Up</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/eff36ff85f7d6122a93a552f809209b47?w=800"/>
+    <title lang="en">HobbyMaker REPEATS</title>
+    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
+    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104080000 +0000" stop="20270104090000 +0000">
-    <title lang="en">Sewing Street LIVE</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e45c6bd6463ea29b859fcbe53e86b383b?w=800"/>
+    <title lang="en">New Year New Hobby - Crochet &amp;...</title>
+    <desc lang="en">...Knitting: Make 2027 the year you pick up a new creative hobby with our crochet and knitting essentials! Whether you're a complete beginner or looking to develop your skills.</desc>
+    <icon src="http://img.freeviewplay.net/e02584d4bf865a3c790d0d8dadbe07f04?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104090000 +0000" stop="20270104100000 +0000">
-    <title lang="en">Sewing Street LIVE</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e45c6bd6463ea29b859fcbe53e86b383b?w=800"/>
+    <title lang="en">The Quag-Quilt Bag</title>
+    <desc lang="en">Jennie Rayment joins us and demos The Quag-Quilt Bag.</desc>
+    <icon src="http://img.freeviewplay.net/ebe3ac476c3e8c53e8f7c69709da6fe35?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104100000 +0000" stop="20270104110000 +0000">
-    <title lang="en">Sewing Street LIVE</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e45c6bd6463ea29b859fcbe53e86b383b?w=800"/>
+    <title lang="en">New Hobby New Year - Bag Making...</title>
+    <desc lang="en">...Essentials: Fancy trying something a little different this year? Discover the bag-making essentials you need to get started.</desc>
+    <icon src="http://img.freeviewplay.net/ee71e4c3007c21fb137e3879341421f90?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104110000 +0000" stop="20270104120000 +0000">
-    <title lang="en">Sewing Street</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/ece1cd047ab21db89a3b4d0f32ae5548d?w=800"/>
+    <title lang="en">Fiskars &amp; Vlieseline</title>
+    <desc lang="en">Join Jennie Rayment for her second hour on Sewing Street, demonstrating the best of Fiskars Sewing Tools &amp; Vlieseline products.</desc>
+    <icon src="http://img.freeviewplay.net/e86cd6d13b644a89ff871e7234d3b855e?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104120000 +0000" stop="20270104130000 +0000">
-    <title lang="en">Sewing Street</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/ece1cd047ab21db89a3b4d0f32ae5548d?w=800"/>
+    <title lang="en">Sewing Machines</title>
+    <desc lang="en">Find the perfect machine to bring your sewing ideas to life! Whether you're just starting out or looking to upgrade your current setup.</desc>
+    <icon src="http://img.freeviewplay.net/ed0ae0aa07015db35abb128b773ca1c06?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104130000 +0000" stop="20270104140000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104140000 +0000" stop="20270104150000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104150000 +0000" stop="20270104160000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104160000 +0000" stop="20270104170000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104170000 +0000" stop="20270104180000 +0000">
-    <title lang="en">Primal Living</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e4e1ac12b6a3cd2f7a3502dfa2b14fcaa?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104180000 +0000" stop="20270104190000 +0000">
-    <title lang="en">Primal Living</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e4e1ac12b6a3cd2f7a3502dfa2b14fcaa?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104190000 +0000" stop="20270104200000 +0000">
-    <title lang="en">Gemporia Homewares</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e2a5ceb27c4eff5fe9de237e11bfd3afc?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104200000 +0000" stop="20270104210000 +0000">
-    <title lang="en">Gemporia Homewares</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e2a5ceb27c4eff5fe9de237e11bfd3afc?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104210000 +0000" stop="20270104220000 +0000">
-    <title lang="en">Luxury Jewellery</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e6f1fbafa9eea38c771a13d510639e8b1?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104220000 +0000" stop="20270104230000 +0000">
-    <title lang="en">Gem Collector</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e567af15c479c4ea114cd123321eba580?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270104230000 +0000" stop="20270105000000 +0000">
-    <title lang="en">Silent Auctions</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e6086c216aad539762e4c3847e3ef13ba?w=800"/>
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
-  <programme channel="HobbyMaker.uk" start="20270105000000 +0000" stop="20270105040000 +0000">
-    <title lang="en">Shopping Quarter Round Up</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/eff36ff85f7d6122a93a552f809209b47?w=800"/>
+  <programme channel="HobbyMaker.uk" start="20270105000000 +0000" stop="20270105010000 +0000">
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
   </programme>
-  <programme channel="HobbyMaker.uk" start="20270105040000 +0000" stop="20270105080000 +0000">
-    <title lang="en">Shopping Quarter Round Up</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/eff36ff85f7d6122a93a552f809209b47?w=800"/>
+  <programme channel="HobbyMaker.uk" start="20270105010000 +0000" stop="20270105020000 +0000">
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270105020000 +0000" stop="20270105030000 +0000">
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270105030000 +0000" stop="20270105040000 +0000">
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270105040000 +0000" stop="20270105050000 +0000">
+    <title lang="en">Manager's Specials</title>
+    <desc lang="en">Our managers have been busy bargain hunting. They're back from the warehouse with delightful deals on craft supplies, gifts and more at exclusive prices. Let the savings begin!</desc>
+    <icon src="http://img.freeviewplay.net/efc6b602f00d1d94098076ef4766851cf?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270105050000 +0000" stop="20270105060000 +0000">
+    <title lang="en">HobbyMaker REPEATS</title>
+    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
+    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270105060000 +0000" stop="20270105070000 +0000">
+    <title lang="en">HobbyMaker REPEATS</title>
+    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
+    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270105070000 +0000" stop="20270105080000 +0000">
+    <title lang="en">HobbyMaker REPEATS</title>
+    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
+    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105080000 +0000" stop="20270105090000 +0000">
-    <title lang="en">Sewing Street LIVE</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e45c6bd6463ea29b859fcbe53e86b383b?w=800"/>
+    <title lang="en">New Year New Hobby - Fat...</title>
+    <desc lang="en">...Quarter Fabrics: Discover a world of creative possibilities with our beautiful selection of fat quarters and pre-cut fabrics!</desc>
+    <icon src="http://img.freeviewplay.net/e0bfac3fa7505b5697b3f64a75417eabf?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105090000 +0000" stop="20270105100000 +0000">
-    <title lang="en">Sewing Street LIVE</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e45c6bd6463ea29b859fcbe53e86b383b?w=800"/>
+    <title lang="en">Aurora Alderwood Quilt</title>
+    <desc lang="en">Emily Merritt, our fabulous 2026 Search for a Star winner, joins us for her first show. Emily will be demonstrating the Aurora Quilt from Alderwood Studio.</desc>
+    <icon src="http://img.freeviewplay.net/eeab2756d5f0f27569cdca58386de069d?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105100000 +0000" stop="20270105110000 +0000">
-    <title lang="en">Sewing Street LIVE</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e45c6bd6463ea29b859fcbe53e86b383b?w=800"/>
+    <title lang="en">Sewing Room Tools</title>
+    <desc lang="en">Refresh your sewing space with a fantastic selection of practical tools and clever accessories to make every project a little easier.</desc>
+    <icon src="http://img.freeviewplay.net/ea2031eb650460937c4c650e625aa3d10?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105110000 +0000" stop="20270105120000 +0000">
-    <title lang="en">Sewing Street</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/ece1cd047ab21db89a3b4d0f32ae5548d?w=800"/>
+    <title lang="en">Eulalia Meijer Wildflower Glade...</title>
+    <desc lang="en">...Quilt: Emily Merritt joins us for a second hour, demonstrating the gorgeous Eulalia Meijer Wildflower Glade Quilt kit.</desc>
+    <icon src="http://img.freeviewplay.net/eb0ee3a6c6eb02340a031abdfa9b8fe5f?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105120000 +0000" stop="20270105130000 +0000">
-    <title lang="en">Sewing Street</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/ece1cd047ab21db89a3b4d0f32ae5548d?w=800"/>
+    <title lang="en">Mannequins &amp; Dressmaking Supplies</title>
+    <desc lang="en">Take your dressmaking projects to the next level with a fantastic selection of mannequins and essential supplies. From achieving the perfect fit to adding finishing touches.</desc>
+    <icon src="http://img.freeviewplay.net/e8eb93b10c8381e5b36c6d05200d23041?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105130000 +0000" stop="20270105140000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Singer Momento</title>
+    <desc lang="en">Spend less time cutting and more time crafting! Introducing the Singer Momento - a one-of-a-kind craft cutting machine, NEW to HobbyMaker.</desc>
+    <icon src="http://img.freeviewplay.net/e11f1483ed2fd41f83378ff4113d387db?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105140000 +0000" stop="20270105150000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Singer Momento</title>
+    <desc lang="en">Spend less time cutting and more time crafting! Introducing the Singer Momento - a one-of-a-kind craft cutting machine, NEW to HobbyMaker.</desc>
+    <icon src="http://img.freeviewplay.net/e11f1483ed2fd41f83378ff4113d387db?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105150000 +0000" stop="20270105160000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Hunkydory</title>
+    <desc lang="en">Packed full of tall elegant images, these Simply Beautiful Bookmark Toppers are the perfect collection to bring a world of creativity to your crafting.</desc>
+    <icon src="http://img.freeviewplay.net/ee07cab8b4f561db4df6f402a1b60d86a?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105160000 +0000" stop="20270105170000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Jamie Rodgers Designs</title>
+    <desc lang="en">Settle down with a cuppa and join us as we explore the latest from Jamie Rodgers Designs. Enjoy an hour packed with crafty inspiration, helpful demos and fantastic deals!</desc>
+    <icon src="http://img.freeviewplay.net/eb1d47d78622e0cdf9f790e3eb13af498?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105170000 +0000" stop="20270105180000 +0000">
-    <title lang="en">Primal Living</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e4e1ac12b6a3cd2f7a3502dfa2b14fcaa?w=800"/>
+    <title lang="en">Hunkydory</title>
+    <desc lang="en">It's time for the latest Crafting with Hunkydory magazine. Jam packed with 100 pages of projects and inspiration using all the latest launches, plus fabulous free gifts.</desc>
+    <icon src="http://img.freeviewplay.net/ee07cab8b4f561db4df6f402a1b60d86a?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105180000 +0000" stop="20270105190000 +0000">
-    <title lang="en">Primal Living</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e4e1ac12b6a3cd2f7a3502dfa2b14fcaa?w=800"/>
+    <title lang="en">Spellbinders</title>
+    <desc lang="en">Spellbinders have been providing tools, inspiration, and creative support for many years, working with some of the best designers in the business. Tune in for the latest release.</desc>
+    <icon src="http://img.freeviewplay.net/e588f68a328480905470f8951cdc3cbf7?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105190000 +0000" stop="20270105200000 +0000">
-    <title lang="en">Gemporia Homewares</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e2a5ceb27c4eff5fe9de237e11bfd3afc?w=800"/>
+    <title lang="en">Jamie Rodgers Designs</title>
+    <desc lang="en">Settle down with a cuppa and join us as we explore the latest from Jamie Rodgers Designs. Enjoy an hour packed with crafty inspiration, helpful demos and fantastic deals!</desc>
+    <icon src="http://img.freeviewplay.net/eb1d47d78622e0cdf9f790e3eb13af498?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105200000 +0000" stop="20270105210000 +0000">
-    <title lang="en">Gemporia Homewares</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e2a5ceb27c4eff5fe9de237e11bfd3afc?w=800"/>
+    <title lang="en">Spellbinders</title>
+    <desc lang="en">Spellbinders have been providing tools, inspiration, and creative support for many years, working with some of the best designers in the business. Tune in for the latest release.</desc>
+    <icon src="http://img.freeviewplay.net/e588f68a328480905470f8951cdc3cbf7?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105210000 +0000" stop="20270105220000 +0000">
-    <title lang="en">Luxury Jewellery</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e6f1fbafa9eea38c771a13d510639e8b1?w=800"/>
+    <title lang="en">Singer Momento</title>
+    <desc lang="en">Spend less time cutting and more time crafting! Introducing the Singer Momento - a one-of-a-kind craft cutting machine, NEW to HobbyMaker.</desc>
+    <icon src="http://img.freeviewplay.net/e11f1483ed2fd41f83378ff4113d387db?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105220000 +0000" stop="20270105230000 +0000">
-    <title lang="en">Gem Collector</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e567af15c479c4ea114cd123321eba580?w=800"/>
+    <title lang="en">Singer Momento</title>
+    <desc lang="en">Spend less time cutting and more time crafting! Introducing the Singer Momento - a one-of-a-kind craft cutting machine, NEW to HobbyMaker.</desc>
+    <icon src="http://img.freeviewplay.net/e11f1483ed2fd41f83378ff4113d387db?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270105230000 +0000" stop="20270106000000 +0000">
-    <title lang="en">Silent Auctions</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e6086c216aad539762e4c3847e3ef13ba?w=800"/>
+    <title lang="en">Hunkydory</title>
+    <desc lang="en">Packed full of tall elegant images, these Simply Beautiful Bookmark Toppers are the perfect collection to bring a world of creativity to your crafting.</desc>
+    <icon src="http://img.freeviewplay.net/ee07cab8b4f561db4df6f402a1b60d86a?w=800"/>
   </programme>
-  <programme channel="HobbyMaker.uk" start="20270106000000 +0000" stop="20270106040000 +0000">
-    <title lang="en">Shopping Quarter Round Up</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/eff36ff85f7d6122a93a552f809209b47?w=800"/>
+  <programme channel="HobbyMaker.uk" start="20270106000000 +0000" stop="20270106010000 +0000">
+    <title lang="en">Jamie Rodgers Designs</title>
+    <desc lang="en">Settle down with a cuppa and join us as we explore the latest from Jamie Rodgers Designs. Enjoy an hour packed with crafty inspiration, helpful demos and fantastic deals!</desc>
+    <icon src="http://img.freeviewplay.net/eb1d47d78622e0cdf9f790e3eb13af498?w=800"/>
   </programme>
-  <programme channel="HobbyMaker.uk" start="20270106040000 +0000" stop="20270106080000 +0000">
-    <title lang="en">Shopping Quarter Round Up</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/eff36ff85f7d6122a93a552f809209b47?w=800"/>
+  <programme channel="HobbyMaker.uk" start="20270106010000 +0000" stop="20270106020000 +0000">
+    <title lang="en">Hunkydory</title>
+    <desc lang="en">It's time for the latest Crafting with Hunkydory magazine. Jam packed with 100 pages of projects and inspiration using all the latest launches, plus fabulous free gifts.</desc>
+    <icon src="http://img.freeviewplay.net/ee07cab8b4f561db4df6f402a1b60d86a?w=800"/>
   </programme>
-  <programme channel="HobbyMaker.uk" start="20270106080000 +0000" stop="20270106090000 +0000">
-    <title lang="en">Sewing Street LIVE</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e45c6bd6463ea29b859fcbe53e86b383b?w=800"/>
+  <programme channel="HobbyMaker.uk" start="20270106020000 +0000" stop="20270106030000 +0000">
+    <title lang="en">Spellbinders</title>
+    <desc lang="en">Spellbinders have been providing tools, inspiration, and creative support for many years, working with some of the best designers in the business. Tune in for the latest release.</desc>
+    <icon src="http://img.freeviewplay.net/e588f68a328480905470f8951cdc3cbf7?w=800"/>
   </programme>
-  <programme channel="HobbyMaker.uk" start="20270106090000 +0000" stop="20270106100000 +0000">
-    <title lang="en">Sewing Street LIVE</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e45c6bd6463ea29b859fcbe53e86b383b?w=800"/>
+  <programme channel="HobbyMaker.uk" start="20270106030000 +0000" stop="20270106040000 +0000">
+    <title lang="en">Jamie Rodgers Designs</title>
+    <desc lang="en">Settle down with a cuppa and join us as we explore the latest from Jamie Rodgers Designs. Enjoy an hour packed with crafty inspiration, helpful demos and fantastic deals!</desc>
+    <icon src="http://img.freeviewplay.net/eb1d47d78622e0cdf9f790e3eb13af498?w=800"/>
   </programme>
-  <programme channel="HobbyMaker.uk" start="20270106100000 +0000" stop="20270106110000 +0000">
-    <title lang="en">Sewing Street LIVE</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e45c6bd6463ea29b859fcbe53e86b383b?w=800"/>
+  <programme channel="HobbyMaker.uk" start="20270106040000 +0000" stop="20270106050000 +0000">
+    <title lang="en">Spellbinders</title>
+    <desc lang="en">Spellbinders have been providing tools, inspiration, and creative support for many years, working with some of the best designers in the business. Tune in for the latest release.</desc>
+    <icon src="http://img.freeviewplay.net/e588f68a328480905470f8951cdc3cbf7?w=800"/>
   </programme>
-  <programme channel="HobbyMaker.uk" start="20270106110000 +0000" stop="20270106120000 +0000">
-    <title lang="en">Sewing Street</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/ece1cd047ab21db89a3b4d0f32ae5548d?w=800"/>
+  <programme channel="HobbyMaker.uk" start="20270106050000 +0000" stop="20270106060000 +0000">
+    <title lang="en">HobbyMaker REPEATS</title>
+    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
+    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270106060000 +0000" stop="20270106070000 +0000">
+    <title lang="en">HobbyMaker REPEATS</title>
+    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
+    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270106070000 +0000" stop="20270106080000 +0000">
+    <title lang="en">HobbyMaker REPEATS</title>
+    <desc lang="en">Catch up on another afternoon of fun and crafting on Hobbymaker! Some items may have sold out since original broadcast.</desc>
+    <icon src="http://img.freeviewplay.net/e247a7cc7a1121c62b367d2192e68ef57?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270106080000 +0000" stop="20270106083000 +0000">
+    <title lang="en">Fabric Bundles Under £10</title>
+    <desc lang="en">Treat yourself to something lovely for your fabric stash without breaking the bank! Discover a fantastic selection of fabric bundles, all under £10.</desc>
+    <icon src="http://img.freeviewplay.net/efdffb16b23e806e37298ad8f2366317f?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270106083000 +0000" stop="20270106093000 +0000">
+    <title lang="en">Pre-Printed Stitcheries with...</title>
+    <desc lang="en">...Sew Enchanting: Marie Mayor will be bringing us brand new cushion kits and lap quilts, with pre-printed stitcheries.</desc>
+    <icon src="http://img.freeviewplay.net/e8e303f1b0fc0047d5cedeff71aa4b56b?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270106093000 +0000" stop="20270106103000 +0000">
+    <title lang="en">Sewing Room Tools</title>
+    <desc lang="en">Refresh your sewing space with a fantastic selection of practical tools and clever accessories to make every project a little easier.</desc>
+    <icon src="http://img.freeviewplay.net/ea2031eb650460937c4c650e625aa3d10?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270106103000 +0000" stop="20270106113000 +0000">
+    <title lang="en">Quilt Kits with Sew Enchanting</title>
+    <desc lang="en">Marie Mayor will be bringing us brand new quilts kits including a new Elizabeth Hartman quilt, not to be missed!</desc>
+    <icon src="http://img.freeviewplay.net/e96d83324302ceefb2196825bf0d5de21?w=800"/>
+  </programme>
+  <programme channel="HobbyMaker.uk" start="20270106113000 +0000" stop="20270106120000 +0000">
+    <title lang="en">Marathon Embroidery Thread Bundles</title>
+    <desc lang="en">Stock up on colour and creativity with a fantastic selection of Marathon Embroidery thread bundles!</desc>
+    <icon src="http://img.freeviewplay.net/ebf95bf945ae667a30bf7c44305481bdc?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106120000 +0000" stop="20270106130000 +0000">
-    <title lang="en">Sewing Street</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/ece1cd047ab21db89a3b4d0f32ae5548d?w=800"/>
+    <title lang="en">Brother Embroidery Machines</title>
+    <desc lang="en">Add a little extra creativity to your sewing with Brother embroidery machines, designed to bring beautiful designs and intricate details to life.</desc>
+    <icon src="http://img.freeviewplay.net/e666f9ed8bcc4d4739bacacc607d18a1c?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106130000 +0000" stop="20270106140000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Carnation Crafts</title>
+    <desc lang="en">Create beautifully detailed designs with this premium collection of cutting dies. Add unique dimension to your own clever creations with the distinctive hand-drawn artwork.</desc>
+    <icon src="http://img.freeviewplay.net/e04acb1d8d618d65f9ebf3faaca089afe?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106140000 +0000" stop="20270106150000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">AALL &amp; Create</title>
+    <desc lang="en">Based in the UK, AALL &amp; Create is your one-stop shop for mixed media inspiration and essentials.</desc>
+    <icon src="http://img.freeviewplay.net/ebc5b89d3ed0f5e2fefe9a705b9cb9c91?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106150000 +0000" stop="20270106160000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Sentimentally Yours</title>
+    <desc lang="en">A crafter for over 20 years, Sentimentally Yours is the brand of Phill Martin - offering beautiful crafting products for all abilities - and often selling out quickly.</desc>
+    <icon src="http://img.freeviewplay.net/e0179da3c673731ccd98bedd79efb85f0?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106160000 +0000" stop="20270106170000 +0000">
-    <title lang="en">JewelleryMaker Plus Recorded Demos</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e76349f8ec5a359f3baf25a3386847916?w=800"/>
+    <title lang="en">Carnation Crafts</title>
+    <desc lang="en">Create beautifully detailed designs with this premium collection of cutting dies. Add unique dimension to your own clever creations with the distinctive hand-drawn artwork.</desc>
+    <icon src="http://img.freeviewplay.net/e04acb1d8d618d65f9ebf3faaca089afe?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106170000 +0000" stop="20270106180000 +0000">
-    <title lang="en">Primal Living</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e4e1ac12b6a3cd2f7a3502dfa2b14fcaa?w=800"/>
+    <title lang="en">Sentimentally Yours</title>
+    <desc lang="en">A crafter for over 20 years, Sentimentally Yours is the brand of Phill Martin - offering beautiful crafting products for all abilities - and often selling out quickly.</desc>
+    <icon src="http://img.freeviewplay.net/e0179da3c673731ccd98bedd79efb85f0?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106180000 +0000" stop="20270106190000 +0000">
-    <title lang="en">Primal Living</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e4e1ac12b6a3cd2f7a3502dfa2b14fcaa?w=800"/>
+    <title lang="en">AALL &amp; Create</title>
+    <desc lang="en">Based in the UK, AALL &amp; Create is your one-stop shop for mixed media inspiration and essentials.</desc>
+    <icon src="http://img.freeviewplay.net/ebc5b89d3ed0f5e2fefe9a705b9cb9c91?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106190000 +0000" stop="20270106200000 +0000">
-    <title lang="en">Gemporia Homewares</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e2a5ceb27c4eff5fe9de237e11bfd3afc?w=800"/>
+    <title lang="en">HobbyMaker Deals</title>
+    <desc lang="en">Grab a cuppa, settle in and join us for 60 minutes of exclusive offers.</desc>
+    <icon src="http://img.freeviewplay.net/e36a8377080f0f181c940630b55ffb9a3?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106200000 +0000" stop="20270106210000 +0000">
-    <title lang="en">Gemporia Homewares</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e2a5ceb27c4eff5fe9de237e11bfd3afc?w=800"/>
+    <title lang="en">Amy Dodd Designs</title>
+    <desc lang="en">Amy's back with her latest USB! Join her as she shares her expertise and demonstrates how to create impressive designs with her selection of wonderful SVG files.</desc>
+    <icon src="http://img.freeviewplay.net/e03268ed6e6264ebd804d60663d027df6?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106210000 +0000" stop="20270106220000 +0000">
-    <title lang="en">Luxury Jewellery</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e6f1fbafa9eea38c771a13d510639e8b1?w=800"/>
+    <title lang="en">Carnation Crafts</title>
+    <desc lang="en">Create beautifully detailed designs with this premium collection of cutting dies. Add unique dimension to your own clever creations with the distinctive hand-drawn artwork.</desc>
+    <icon src="http://img.freeviewplay.net/e04acb1d8d618d65f9ebf3faaca089afe?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106220000 +0000" stop="20270106230000 +0000">
-    <title lang="en">Gem Collector</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e567af15c479c4ea114cd123321eba580?w=800"/>
+    <title lang="en">AALL &amp; Create</title>
+    <desc lang="en">Based in the UK, AALL &amp; Create is your one-stop shop for mixed media inspiration and essentials.</desc>
+    <icon src="http://img.freeviewplay.net/ebc5b89d3ed0f5e2fefe9a705b9cb9c91?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270106230000 +0000" stop="20270107000000 +0000">
-    <title lang="en">Silent Auctions</title>
-    <desc lang="en">No further information...</desc>
-    <icon src="http://img.freeviewplay.net/e6086c216aad539762e4c3847e3ef13ba?w=800"/>
+    <title lang="en">Sentimentally Yours</title>
+    <desc lang="en">A crafter for over 20 years, Sentimentally Yours is the brand of Phill Martin - offering beautiful crafting products for all abilities - and often selling out quickly.</desc>
+    <icon src="http://img.freeviewplay.net/e0179da3c673731ccd98bedd79efb85f0?w=800"/>
   </programme>
   <programme channel="HobbyMaker.uk" start="20270107000000 +0000" stop="20270107010000 +0000">
     <title lang="en">Carnation Crafts</title>
@@ -168093,10 +168180,25 @@
     <title lang="en">Teleshopping</title>
     <desc lang="en">Shopping from home.</desc>
   </programme>
-  <programme channel="ITV4.uk" start="20270103060000 +0000" stop="20270103063000 +0000">
+  <programme channel="ITV4.uk" start="20270103060000 +0000" stop="20270103062500 +0000">
     <title lang="en">World of Sport</title>
     <desc lang="en">Petrol Heads: Richard Henwood delves into the ITV Sport archives to take a look back at James Hunt, Barry Sheene, and a spectacular crash by Kelvin Burt.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f02a98b4-6a48-4f75-84f0-1038fbe947c1/cover"/>
+  </programme>
+  <programme channel="ITV4.uk" start="20270103062500 +0000" stop="20270103065500 +0000">
+    <title lang="en">New: Auto Mundial</title>
+    <desc lang="en">The latest news and reviews from the world of cars.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/282bb43a-c4f2-44e2-afbf-d076f9aff4be/cover"/>
+    <premiere/>
+    <episode-num system="xmltv_ns">2023.0.0</episode-num>
+    <episode-num system="onscreen">S2024E1</episode-num>
+  </programme>
+  <programme channel="ITV4.uk" start="20270103065500 +0000" stop="20270103073000 +0000">
+    <title lang="en">Motorsport Mundial</title>
+    <desc lang="en">This programme brings you up to date with the latest action from the world of motorsport and features race coverage, insights, and behind-the-scenes footage from the best series.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/2aa29cb6-add1-4fc6-8ea0-358e28458b11/cover"/>
+    <episode-num system="xmltv_ns">2025.51.0</episode-num>
+    <episode-num system="onscreen">S2026E52</episode-num>
   </programme>
   <programme channel="ITV4.uk" start="20270103073000 +0000" stop="20270103083500 +0000">
     <title lang="en">Space: 1999</title>
@@ -169005,10 +169107,18 @@
     <title lang="en">Teleshopping</title>
     <desc lang="en">Shopping from home.</desc>
   </programme>
-  <programme channel="ITV4Plus1.uk" start="20270103070000 +0000" stop="20270103073000 +0000">
+  <programme channel="ITV4Plus1.uk" start="20270103070000 +0000" stop="20270103072500 +0000">
     <title lang="en">World of Sport</title>
     <desc lang="en">Petrol Heads: Richard Henwood delves into the ITV Sport archives to take a look back at James Hunt, Barry Sheene, and a spectacular crash by Kelvin Burt.</desc>
     <icon src="https://images.metadata.sky.com/pd-image/f02a98b4-6a48-4f75-84f0-1038fbe947c1/cover"/>
+  </programme>
+  <programme channel="ITV4Plus1.uk" start="20270103072500 +0000" stop="20270103075500 +0000">
+    <title lang="en">New: Auto Mundial</title>
+    <desc lang="en">The latest news and reviews from the world of cars.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/282bb43a-c4f2-44e2-afbf-d076f9aff4be/cover"/>
+    <premiere/>
+    <episode-num system="xmltv_ns">2023.0.0</episode-num>
+    <episode-num system="onscreen">S2024E1</episode-num>
   </programme>
   <programme channel="ITV4Plus1.uk" start="20270103075500 +0000" stop="20270103083000 +0000">
     <title lang="en">Motorsport Mundial</title>
